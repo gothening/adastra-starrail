@@ -1,0 +1,121 @@
+{
+  "id": "express_welt",
+  "title": "瓦尔特",
+  "description": "可重复原创中文闲谈；无命令、任务、奖励或剧情状态",
+  "start": "start",
+  "entries": [
+    {
+      "id": "start",
+      "speaker": {
+        "text": "瓦尔特"
+      },
+      "text": {
+        "text": "不用着急。先看清脚下的方块，再决定下一步。"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "如何面对远行？"
+          },
+          "target": "topic_0"
+        },
+        {
+          "text": {
+            "text": "空间站该怎样规划？"
+          },
+          "target": "topic_1"
+        },
+        {
+          "text": {
+            "text": "你也喜欢造东西？"
+          },
+          "target": "topic_2"
+        },
+        {
+          "text": {
+            "text": "先聊到这里。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "topic_0",
+      "speaker": {
+        "text": "瓦尔特"
+      },
+      "text": {
+        "text": "带好补给，也给返程留下一盏灯。勇气与准备并不矛盾。"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "再聊一个话题。"
+          },
+          "target": "start"
+        },
+        {
+          "text": {
+            "text": "下次再聊。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "topic_1",
+      "speaker": {
+        "text": "瓦尔特"
+      },
+      "text": {
+        "text": "把氧气、能源和通路分开考虑。让故障有边界，比一味堆叠机器更可靠。"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "再聊一个话题。"
+          },
+          "target": "start"
+        },
+        {
+          "text": {
+            "text": "下次再聊。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "topic_2",
+      "speaker": {
+        "text": "瓦尔特"
+      },
+      "text": {
+        "text": "从一小块模型开始，慢慢把想法变成能看见的形状。这个世界很适合这样的练习。"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "再聊一个话题。"
+          },
+          "target": "start"
+        },
+        {
+          "text": {
+            "text": "下次再聊。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "goodbye",
+      "speaker": {
+        "text": "瓦尔特"
+      },
+      "text": {
+        "text": "愿你的下一段旅程平安顺利。"
+      }
+    }
+  ]
+}

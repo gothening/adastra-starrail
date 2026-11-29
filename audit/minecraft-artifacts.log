@@ -1,0 +1,27 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :createMinecraftArtifacts
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':createMinecraftArtifacts'.
+> Error while evaluating property 'artifactManifestEntries' of task ':createMinecraftArtifacts'.
+   > Could not resolve all artifacts for configuration ':neoFormRuntimeExternalTools'.
+      > Could not resolve it.unimi.dsi:fastutil:8.3.1.
+        Required by:
+            root project 'adastra_starrail' > net.neoforged:neoform-runtime:2.0.31 > io.codechicken:DiffPatch:2.0.0.36
+         > Could not resolve it.unimi.dsi:fastutil:8.3.1.
+            > Could not get resource 'https://libraries.minecraft.net/it/unimi/dsi/fastutil/8.3.1/fastutil-8.3.1.pom'.
+               > Could not GET 'https://libraries.minecraft.net/it/unimi/dsi/fastutil/8.3.1/fastutil-8.3.1.pom'.
+> Task :createMinecraftArtifacts FAILED
+                  > Connect to libraries.minecraft.net:443 [libraries.minecraft.net/198.18.0.153, libraries.minecraft.net/2001:2:0:0:0:0:0:87] failed: Read timed out
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+1 actionable task: 1 executed
+> Run with --scan to generate a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 3m 30s

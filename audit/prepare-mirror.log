@@ -1,0 +1,27 @@
+PASS verified Mojang client_mappings 2244b6f072256667bcd9a73df124d6c58de77992
+PASS verified Mojang server_mappings 03f8985492bda0afc0898465341eb0acef35f570
+curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed
+curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed
+Traceback (most recent call last):
+  File "D:\Ad_Astra\tools\prepare_mojang_mirror.py", line 33, in <module>
+    results=dict(pool.map(fetch,original['downloads'].items()))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\14453\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\14453\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\14453\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\14453\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\14453\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Ad_Astra\tools\prepare_mojang_mirror.py", line 27, in fetch
+    subprocess.run(['curl.exe','--proxy',args.proxy,'--fail','--location','--silent','--show-error','--retry','2','--max-time','180',url,'-o',str(destination)],check=True)
+  File "C:\Users\14453\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['curl.exe', '--proxy', 'http://127.0.0.1:7897', '--fail', '--location', '--silent', '--show-error', '--retry', '2', '--max-time', '180', 'https://bmclapi2.bangbang93.com/v1/objects/30c73b1c5da787909b2f73340419fdf13b9def88/client.jar', '-o', 'D:\\Ad_Astra\\audit\\build-mirror\\client.jar']' returned non-zero exit status 35.

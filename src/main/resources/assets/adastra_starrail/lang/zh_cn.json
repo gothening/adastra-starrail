@@ -1,0 +1,6 @@
+{
+  "item.adastra_starrail.train_component": "列车生成组件（创造/管理员）",
+  "block.adastra_starrail.express_door": "星穹列车门",
+  "block.adastra_starrail.sofa": "列车沙发",
+  "entity.adastra_starrail.express_npc": "列车乘员"
+}

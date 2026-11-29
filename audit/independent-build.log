@@ -1,0 +1,84 @@
+PASS verified Mojang server_mappings 03f8985492bda0afc0898465341eb0acef35f570
+PASS verified Mojang client_mappings 2244b6f072256667bcd9a73df124d6c58de77992
+PASS verified Mojang client 30c73b1c5da787909b2f73340419fdf13b9def88
+PASS verified Mojang server 59353fb40c36d304f2035d51e7d6e6baa98dc05c
+Serve this directory on loopback port 27885
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Task :createMinecraftArtifacts
+Loaded 145 artifacts from D:\Ad_Astra\build\tmp\createMinecraftArtifacts\nfrt_artifact_manifest.properties
+*** Started working on downloadJson
+  DL    http://127.0.0.1:27885/version_manifest.json
+  DL    http://127.0.0.1:27885/version.json
+ DONE  Completed downloadJson in 0.28s
+*** Started working on downloadClientMappings
+*** Started working on downloadServer
+*** Started working on downloadClient
+  DL    http://127.0.0.1:27885/server.jar
+  DL    http://127.0.0.1:27885/client.jar
+  DL    http://127.0.0.1:27885/client_mappings.txt
+ DONE  Completed downloadClientMappings in 0.19s
+*** Started working on mergeMappings
+ RUN   Running external tool net.neoforged.installertools:installertools:2.1.2:fatjar
+ DONE  Completed downloadClient in 0.35s
+*** Started working on stripClient
+ DONE  Completed downloadServer in 0.54s
+*** Started working on extractServer
+ RUN   Running external tool net.neoforged.installertools:installertools:2.1.2:fatjar
+ DONE  Completed extractServer in 0.94s
+*** Started working on stripServer
+ DONE  Completed mergeMappings in 2.47s
+ DONE  Completed stripServer in 2.22s
+ DONE  Completed stripClient in 3.66s
+*** Started working on merge
+ RUN   Running external tool net.neoforged:mergetool:2.0.3:fatjar
+ DONE  Completed merge in 4.29s
+*** Started working on rename
+ RUN   Running external tool net.neoforged:AutoRenamingTool:2.0.3:all
+ DONE  Completed rename in 7.00s
+*** Started working on decompile
+ RUN   Running external tool org.vineflower:vineflower:1.10.1
+ DONE  Completed decompile in 27.72s
+*** Started working on inject
+ DONE  Completed inject in 3.75s
+*** Started working on patch
+ RUN   Running external tool io.codechicken:DiffPatch:2.0.0.36:all
+ DONE  Completed patch in 6.42s
+*** Started working on applyNeoforgePatches
+ RUN   Running external tool io.codechicken:DiffPatch:2.0.0.36:all
+ DONE  Completed applyNeoforgePatches in 3.57s
+*** Started working on transformSources
+ RUN   Running external tool net.neoforged.jst:jst-cli-bundle:2.0.11
+ DONE  Completed transformSources in 7.66s
+*** Started working on recompile
+ 110 items on the compile classpath
+ 0 items on the sourcepath
+*** Started working on sourcesWithNeoForge
+ Compiling 5364 source files
+ DONE  Completed sourcesWithNeoForge in 6.80s
+Copied 0 resource files
+ DONE  Completed recompile in 36.48s
+*** Started working on compiledWithNeoForge
+ DONE  Completed compiledWithNeoForge in 11.26s
+*** Started working on sourcesAndCompiledWithNeoForge
+ DONE  Completed sourcesAndCompiledWithNeoForge in 2.67s
+Total runtime: 119.24s
+
+
+> Task :compileJava
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+
+> Task :processResources
+> Task :classes
+> Task :jarJar NO-SOURCE
+> Task :jar
+> Task :sourcesJar
+> Task :assemble
+
+[Incubating] Problems report is available at: file:///D:/Ad_Astra/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 2m 25s
+5 actionable tasks: 5 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.2.1/userguide/configuration_cache_enabling.html

@@ -1,0 +1,78 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+group = 'dev.adastra.starrail'
+version = '0.2.1'
+base { archivesName = 'adastra_starrail' }
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+neoForge {
+    version = '21.1.236'
+    runs {
+        client { client(); gameDirectory = file('run/client') }
+        clientTwo { client(); gameDirectory = file('run/client-two'); programArguments.addAll('--username', 'ExpressTesterTwo') }
+        server {
+            server()
+            gameDirectory = file('run/independent-server')
+            programArgument '--nogui'
+            if (project.hasProperty('serverChecks')) {
+                systemProperty 'adastra_starrail.testMode', 'true'
+                systemProperty 'adastra_starrail.stopAfterTests', 'true'
+            }
+        }
+        gameTestServer { type = 'gameTestServer'; gameDirectory = file('run/gametest'); systemProperty 'neoforge.enabledGameTestNamespaces', 'adastra_starrail' }
+    }
+    mods { adastra_starrail { sourceSet sourceSets.main } }
+}
+repositories {
+    maven { name='VerifiedLocalMojangArtifacts';url=uri('libs/maven');metadataSources {artifact()} }
+    mavenCentral()
+}
+// Mojang's repository also answers for Central groups; a network timeout there must not
+// prevent Central from resolving normal tools (e.g. DiffPatch's fastutil dependency).
+repositories.configureEach { repo ->
+    if (repo instanceof org.gradle.api.artifacts.repositories.MavenArtifactRepository && repo.url.host == 'libraries.minecraft.net') {
+        repo.content { includeGroup 'com.mojang' }
+    }
+}
+dependencies {
+    implementation files('libs/adastra-1.21.1-1.16.26-neoforge.jar', 'libs/VNDialog-1.0.6-1.21.1.jar', 'libs/resourcefullib-neoforge-1.21-3.0.12.jar')
+    runtimeOnly files('libs/resourcefulconfig-neoforge-1.21-3.0.11.jar', 'libs/common-storage-lib-neoforge-1.21.1-0.0.10.jar')
+    if (project.hasProperty('withWaystones')) runtimeOnly fileTree(dir: 'libs/optional', include: '*.jar')
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.release = 21 }
+// The only test source is TrainLayoutCheck, a main()-based harness, so there is nothing for
+// JUnit to discover; Gradle 9 treats that as a misconfiguration unless told otherwise.
+tasks.named('test', Test) { useJUnitPlatform(); failOnNoDiscoveredTests = false }
+tasks.named('jar', Jar) { manifest.attributes('Implementation-Version': project.version) }
+sourceSets {
+    // TrainLayoutCheck reads TrainModel/BoundingBox, so the test source set needs the mod's
+    // Minecraft classpath; moddev only wires it into main.
+    test {
+        compileClasspath += sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.runtimeClasspath
+    }
+    qa {
+        java.srcDir 'tests/game/java'
+        resources.srcDir 'tests/game/resources'
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+    }
+}
+tasks.register('clientCheckJar', Jar) {
+    dependsOn tasks.named('qaClasses')
+    from sourceSets.qa.output
+    destinationDirectory = layout.buildDirectory.dir('qa')
+    archiveFileName = 'express_client_checks.jar'
+}
+// NFRT creates additional repositories late in configuration. Apply the same policy last.
+if (project.hasProperty('preferLocalMojang')) afterEvaluate {
+    repositories.removeAll { repo -> repo instanceof org.gradle.api.artifacts.repositories.MavenArtifactRepository && repo.url.host == 'libraries.minecraft.net' }
+}
+if (project.hasProperty('launcherManifestUrl')) neoFormRuntime.launcherManifestUrl = project.property('launcherManifestUrl')

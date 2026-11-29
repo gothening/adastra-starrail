@@ -1,0 +1,762 @@
+[
+  {
+    "path": ".gitignore",
+    "size": 71,
+    "sha256": "735e167a9bc8e1cb0769812c63af93cf844f2203ce9f2aa1c5579ff2f262f413"
+  },
+  {
+    "path": "AUDIT_REPORT.md",
+    "size": 11680,
+    "sha256": "a7dcee131a1fa3a9acfe1bf60f321128d8db54c1388d053c327ce5abb7d1634c"
+  },
+  {
+    "path": "Ad_Astra_StarRail_Development_Docs/ACCEPTANCE_TESTS.md",
+    "size": 3101,
+    "sha256": "61793e97ab4222c9ea0888c64749d7474e7fbb6fd5d7dcb5e6b6474c964adfc3"
+  },
+  {
+    "path": "Ad_Astra_StarRail_Development_Docs/AGENT_INSTRUCTIONS.md",
+    "size": 3359,
+    "sha256": "fc7ab8a38c0f122451283cbbfcda3a657e0140dba1a7dfdead34d77f4b7b74ec"
+  },
+  {
+    "path": "Ad_Astra_StarRail_Development_Docs/ASSET_SPEC.md",
+    "size": 1607,
+    "sha256": "6f2a021e99a2caf34e4cf0a0c31bd8e0b8eee24bbb1bc92f1c90433a29b31ecd"
+  },
+  {
+    "path": "Ad_Astra_StarRail_Development_Docs/ASTRAL_EXPRESS_SPEC.md",
+    "size": 8275,
+    "sha256": "e5ce8b026a1f856f5cf6da8e1c702460c2a7f60eb42aa50681562d34460a6c0a"
+  },
+  {
+    "path": "Ad_Astra_StarRail_Development_Docs/IMPLEMENTATION_PLAN.md",
+    "size": 1948,
+    "sha256": "0ac6d10f97304b769fdf8d8d23a801eafec4aa76ec176b6bb930ab841bb719d6"
+  },
+  {
+    "path": "Ad_Astra_StarRail_Development_Docs/README.md",
+    "size": 233,
+    "sha256": "5e158f68a5417dc2051aeed3d427d03c5c381b1586e175615b8b7d4432007505"
+  },
+  {
+    "path": "Ad_Astra_StarRail_Development_Docs/TECHNICAL_ARCHITECTURE.md",
+    "size": 3189,
+    "sha256": "fc58345f5c9e768317540c510e5101686ad0df715f02c0d811e6686085d6d424"
+  },
+  {
+    "path": "DEPENDENCY_API_MATRIX.md",
+    "size": 5682,
+    "sha256": "6423814188552f49717f736c193a162c4ab195d1183062ce2098095b9437aa88"
+  },
+  {
+    "path": "IMPLEMENTATION_BLOCKERS.md",
+    "size": 3671,
+    "sha256": "75cd751c59aad9da24222c7d18d6eb6aac9164170700d7440959cc37e29b7534"
+  },
+  {
+    "path": "KNOWN_ISSUES.md",
+    "size": 746,
+    "sha256": "04fd4610f178e03cbd4c616155ed7f954c27ca050a5a5045b3d3fac07ea5ad9d"
+  },
+  {
+    "path": "MIXIN_JUSTIFICATION.md",
+    "size": 4554,
+    "sha256": "980ef68ef1ce56d6316d0751dadc003d417c08fd1d3f83d2fbad88697ab613fb"
+  },
+  {
+    "path": "README.md",
+    "size": 1654,
+    "sha256": "6cb61b03f3a999cdb26498e5d9820b603cffcc7b7032be45f45a5dbc362793f2"
+  },
+  {
+    "path": "TEST_REPORT.md",
+    "size": 2219,
+    "sha256": "1a335a8d9df0e9d30e9d9a5444f9ce6e1b73e1770351638f2b3c8d4560e97a3d"
+  },
+  {
+    "path": "assets-src/npc/dan_heng.bbmodel",
+    "size": 8472,
+    "sha256": "1fc3d13a10081e9c67eff7ce6c7ca16291baa90310d6e9bede4ebf4451976570"
+  },
+  {
+    "path": "assets-src/npc/himeko.bbmodel",
+    "size": 9768,
+    "sha256": "8a7c56816247767a04ffcabe2a1577371c0c41bcb0fdc98ad8629fd19dc5586b"
+  },
+  {
+    "path": "assets-src/npc/march_7th.bbmodel",
+    "size": 9774,
+    "sha256": "f1a54b62f4de567356a0ab3af47e4d008b31d311253299f58513b07154fd7d41"
+  },
+  {
+    "path": "assets-src/npc/pom_pom.bbmodel",
+    "size": 11048,
+    "sha256": "8da60d3677e5c65d9838fb2d2b47fe2ef54dab9ac0dcfc28bbf04bdf1b667129"
+  },
+  {
+    "path": "assets-src/npc/welt.bbmodel",
+    "size": 8479,
+    "sha256": "df03be38759ee903abe8a24fc5d61fbddebc3eb5ee0f5ca2f0ec74f72fcf39fa"
+  },
+  {
+    "path": "assets-src/train/docked_coach.bbmodel",
+    "size": 162597,
+    "sha256": "b3cd82504d9c400858ed18deb3c8a3ea74b7bf8b2f7c51310fbcd51602e76ab5"
+  },
+  {
+    "path": "audit/asset-tests.log",
+    "size": 661,
+    "sha256": "70497390ac878028726f666a026dcc458eea3a8ee516f601c2293646838e3f9f"
+  },
+  {
+    "path": "audit/client-ExpressOne.log",
+    "size": 21429,
+    "sha256": "406175056f16c22ffab0a90dd6e090c3bc20a72cea4a6aab50c43771fd81c577"
+  },
+  {
+    "path": "audit/client-ExpressSolo.log",
+    "size": 25903,
+    "sha256": "438ec116d22191f9355104ec96e2fced3007c1cc0d6ae97e089490008d99ca29"
+  },
+  {
+    "path": "audit/client-ExpressTwo.log",
+    "size": 20658,
+    "sha256": "806e0d70135f0f9a13409d8227743fc217cc198e1dcb22815b85f2ad58a532ab"
+  },
+  {
+    "path": "audit/client-assets.log",
+    "size": 482,
+    "sha256": "b1b6fd4b80dbb16803ee84ae2da3254231084c882cb5a1cba36504ce0a4ebf8a"
+  },
+  {
+    "path": "audit/client-libraries.log",
+    "size": 16,
+    "sha256": "1f59e5b83cf736b117c0489f462b0fb64bdee3b39226fa38c79bdaf7ab3a64de"
+  },
+  {
+    "path": "audit/connection-threads.log",
+    "size": 83190,
+    "sha256": "b2096cf4d930984a080e53e0412941df437bf0359ac45dd85d6ac041cab7ef2b"
+  },
+  {
+    "path": "audit/core-tests.log",
+    "size": 599,
+    "sha256": "0f47702f1b6b5ebec88533213538429a3573278dddcad4012184b131b715edcd"
+  },
+  {
+    "path": "audit/dedicated-server-first.log",
+    "size": 5823,
+    "sha256": "ae826268a9b552c89add41c447b9931958c3cde552fa0684684425c72d6ba027"
+  },
+  {
+    "path": "audit/dedicated-server-retest.log",
+    "size": 36776,
+    "sha256": "ee979b359a4c75f06f25d089082085b08d4b2a709dd7793fed4eb62def741385"
+  },
+  {
+    "path": "audit/dedicated-server-tests.log",
+    "size": 22181,
+    "sha256": "eee797ee11de640927d48f2c0ce9761ffcfd61f264ba37a1c11a4111cd374f50"
+  },
+  {
+    "path": "audit/dialogue-fix-build.log",
+    "size": 690,
+    "sha256": "cfc480795795e1bda02df21de85d592602f530199d37d15b3212a05b55f21086"
+  },
+  {
+    "path": "audit/evidence/adastra-javap.txt",
+    "size": 50719,
+    "sha256": "04af93f613e85cbdd5b9c5b768e7e77ccab084ca81a463ca6c3564fd57697d8e"
+  },
+  {
+    "path": "audit/evidence/vndialog-javap.txt",
+    "size": 278521,
+    "sha256": "85242949a33dbc52b655f3fb10e0aa9a9689be8caa0c1cbe4d2ebae9096354a0"
+  },
+  {
+    "path": "audit/evidence/vndialog-models.txt",
+    "size": 160423,
+    "sha256": "4fc32956106541e73c1300cbd6e0be3e2e4d4d330f193ea47e9b096cc0e74f9c"
+  },
+  {
+    "path": "audit/evidence/waystones-independent-api.txt",
+    "size": 6662,
+    "sha256": "c2d4fd4c6109a4accbe6196f09611c8afbd7636cc92d119421f7855861dc4a41"
+  },
+  {
+    "path": "audit/gradle-bootstrap.log",
+    "size": 6131,
+    "sha256": "4084411f3d88b5924634f5f384a468603ee275b03691526b1118c4ee45223a25"
+  },
+  {
+    "path": "audit/independent-asset-tests.log",
+    "size": 661,
+    "sha256": "70d749907fc044f63361786ed95e6bd1e6c4e4a57061331693fe1e976167a962"
+  },
+  {
+    "path": "audit/independent-build.log",
+    "size": 3844,
+    "sha256": "9805b4ed8e4f34a4ac4fbb2102ae1968e9624d0c9986ff0f23b1bc4c96fe529c"
+  },
+  {
+    "path": "audit/independent-core-tests.log",
+    "size": 599,
+    "sha256": "0f47702f1b6b5ebec88533213538429a3573278dddcad4012184b131b715edcd"
+  },
+  {
+    "path": "audit/independent-dedicated.log",
+    "size": 38759,
+    "sha256": "e2a77b9badcf0ed528e04fe6106f51dbeb43d47ff9e066dc31dbe9c7f7b15079"
+  },
+  {
+    "path": "audit/independent-install.log",
+    "size": 39056,
+    "sha256": "31dc6db86dbe0293e3e2040a0f77798ee468283332ce68b31203940ea5b063f1"
+  },
+  {
+    "path": "audit/independent-rebuild.log",
+    "size": 679,
+    "sha256": "fd25c60556f0debfdfbbf4d4e4db4b4b986cc6eb2bd1f6cd9e56c71210f96103"
+  },
+  {
+    "path": "audit/independent-server-prepare.log",
+    "size": 348,
+    "sha256": "8cf531c6ffb99540b4b31985f3ae779c0811f9694c7c2b733742a21a6c81167d"
+  },
+  {
+    "path": "audit/install-offline-client.log",
+    "size": 594258,
+    "sha256": "36b8ecdfffb19d8e989edbc95ff53d0b60f852ac5e789ba481ff9fe42464656c"
+  },
+  {
+    "path": "audit/install-offline-server.log",
+    "size": 444560,
+    "sha256": "b7b6bde82988a510c71bc9dacc0fe2614c9dd2a338b9dfe36533d7f08860461c"
+  },
+  {
+    "path": "audit/local-build.log",
+    "size": 507,
+    "sha256": "e2dce67c8cd40ed6ee79b8b821f29c3249d75f46f390d1d0852222b1246a724d"
+  },
+  {
+    "path": "audit/minecraft-1.21.1.json",
+    "size": 38408,
+    "sha256": "3636c26c20f1f0b7472ebef1a624ba1a6a2c4b003858c13224929898b5321437"
+  },
+  {
+    "path": "audit/minecraft-artifacts-central.log",
+    "size": 3607,
+    "sha256": "a275d507e579915949ef9201c787789f738a702705968096a6ea517aace771d6"
+  },
+  {
+    "path": "audit/minecraft-artifacts-localmojang.log",
+    "size": 1451,
+    "sha256": "aa2e36d619699448d310f7a059a086a1b781b150c0c113563d0b3818268876c3"
+  },
+  {
+    "path": "audit/minecraft-artifacts-proxy.log",
+    "size": 1705,
+    "sha256": "2b38e3b71e9167d5c1db88dc9d81d491b3a19d036d5f4b447696eb9495d1155e"
+  },
+  {
+    "path": "audit/minecraft-artifacts-repositories.log",
+    "size": 1705,
+    "sha256": "4791f281ca7c2d9ca2ceaa9acdeeeec0a4a9b128d7a8792966da7b7f9b4bd4b6"
+  },
+  {
+    "path": "audit/minecraft-artifacts.log",
+    "size": 1622,
+    "sha256": "0bf21cd0c2a0a85aac064f167b09b03180f8873ba28c0e8a515ca2c90abf3c60"
+  },
+  {
+    "path": "audit/multiplayer.log",
+    "size": 13508,
+    "sha256": "e23bc26edd5536f84031b2b57068336f09e2e3b7ae7888d9509803d5d1d4cbdb"
+  },
+  {
+    "path": "audit/prepare-mirror.log",
+    "size": 2371,
+    "sha256": "e20887ca1af4866bdd37451c7ff01124fe3006849a1df15799b8e13950f69c88"
+  },
+  {
+    "path": "audit/qa-build.log",
+    "size": 784,
+    "sha256": "8c11ab489194d5ee910fb3d1a7362c0f9786c0676fcbb1b0d38faa6687d642e7"
+  },
+  {
+    "path": "audit/qa-retest-build.log",
+    "size": 740,
+    "sha256": "2da9860d7d109f9efa83998ed28af068dd002b19a6fa992bedb59807d3838654"
+  },
+  {
+    "path": "audit/real-multiplayer.log",
+    "size": 20938,
+    "sha256": "9a26b64a1801a230000795bc30ee3dadfc7b9d065138d50c941d4922d1c9cbe0"
+  },
+  {
+    "path": "audit/server-stage.log",
+    "size": 59,
+    "sha256": "ea6376622443490607f546b39657800d32ef9d23b02ca4a3b11683e6038d82bc"
+  },
+  {
+    "path": "audit/singleplayer-before-ui-fix.log",
+    "size": 26674,
+    "sha256": "6b45466e773167403d231d56a846d1112682554b1407a9dcf54d33e23acf74a5"
+  },
+  {
+    "path": "audit/standard-restart.log",
+    "size": 19303,
+    "sha256": "ae167b03fa1c4185f0114fd7417841522c2c583b22cdc5704875796361357733"
+  },
+  {
+    "path": "audit/waystones.log",
+    "size": 25694,
+    "sha256": "7ebde7380900c1bd67df32fe97c2c9e87fc9713cbcaacb6b0f88ec29c44ac8cd"
+  },
+  {
+    "path": "build.gradle",
+    "size": 3323,
+    "sha256": "3c4433d0902c5645c2e769fffb37a2a4561548cb82049898b6817ddb05d8df60"
+  },
+  {
+    "path": "dist/adastra_starrail-0.1.0-dev-sources.jar",
+    "size": 57299,
+    "sha256": "8418b0af070a3a4ebde1967a27ed5d4678e0fb0f509981ef891a023218676e92"
+  },
+  {
+    "path": "dist/adastra_starrail-0.1.0-dev.jar",
+    "size": 125421,
+    "sha256": "7d9d5b10c16d3af20afa87a79240f483c291fc5088a4a72008bc15a495e980f3"
+  },
+  {
+    "path": "gradle.properties",
+    "size": 218,
+    "sha256": "6cca32ec8dd1583735402e04ea2c592b16e981313632845d97a450b7acae6343"
+  },
+  {
+    "path": "gradle/wrapper/gradle-wrapper.jar",
+    "size": 45633,
+    "sha256": "423cb469ccc0ecc31f0e4e1c309976198ccb734cdcbb7029d4bda0f18f57e8d9"
+  },
+  {
+    "path": "gradle/wrapper/gradle-wrapper.properties",
+    "size": 252,
+    "sha256": "3dcbdb4dfb28942c2b58865da0c7653ad7fe363210223605e6790fca356f439b"
+  },
+  {
+    "path": "gradlew",
+    "size": 8733,
+    "sha256": "b187b4c52e749f5760afdd6fadc31b2a98ad35fb249bf0dff03b72650f320409"
+  },
+  {
+    "path": "gradlew.bat",
+    "size": 2843,
+    "sha256": "94102713eb8fb22d032397924c0f38ab2da783ba60d07054339f1190a0c4e2cd"
+  },
+  {
+    "path": "handoff/HANDOFF.md",
+    "size": 3971,
+    "sha256": "84e04ccd245d73c8cc96b4da4a75ef45442347685eb8ba389a814ffc7bce8706"
+  },
+  {
+    "path": "handoff/download-sources.json",
+    "size": 3753,
+    "sha256": "1d3103afc4071f19cac1981b1ae714a911a454ad6e125a59a38c06b889d54262"
+  },
+  {
+    "path": "handoff/metadata/asset-index-17.json",
+    "size": 449557,
+    "sha256": "d197dd36d3d8bd75292b47e3d0478a5187e2f89ad1f033ed65b168a183c22ee9"
+  },
+  {
+    "path": "handoff/metadata/jdk-index.json",
+    "size": 2730,
+    "sha256": "d342890165fca13d3c1b4b62a518ac6d60d75da6395a329dfa02aeae74d7a91a"
+  },
+  {
+    "path": "handoff/metadata/minecraft-1.21.1.json",
+    "size": 38408,
+    "sha256": "3636c26c20f1f0b7472ebef1a624ba1a6a2c4b003858c13224929898b5321437"
+  },
+  {
+    "path": "handoff/resource-checks.json",
+    "size": 4091,
+    "sha256": "ad544434621dc7a6c70497217e633af001cced64f8327b0df1ca30b7e4bd344e"
+  },
+  {
+    "path": "handoff/verify_package.ps1",
+    "size": 590,
+    "sha256": "4b7e100c6d5b301e0c35779d200d65a3f82549a2644d783597039d046a4bd743"
+  },
+  {
+    "path": "libs/VNDialog-1.0.6-1.21.1.jar",
+    "size": 1209440,
+    "sha256": "743bd04532c77a33877c54c22a3f564444ccd1e05b07df62951a83ff810386cb"
+  },
+  {
+    "path": "libs/adastra-1.21.1-1.16.26-neoforge.jar",
+    "size": 7301791,
+    "sha256": "b8d1441e284db2e1e8ce5ffe739452633c90725312e476db8d8a0a4b64126856"
+  },
+  {
+    "path": "run/ExpressOne/screenshots/dialogue.png",
+    "size": 822361,
+    "sha256": "be176db811304d9a2699d61e41c10dca00b2a504f21ae3b9323cc619db07cf6e"
+  },
+  {
+    "path": "run/ExpressOne/screenshots/train.png",
+    "size": 903139,
+    "sha256": "2c1d0a9c0933f1c7059997020f3e83f1a3cc99b0fc88d2c3ff17864a3c7b36d5"
+  },
+  {
+    "path": "run/ExpressSolo/screenshots/dialogue.png",
+    "size": 139774,
+    "sha256": "009d270d685c18c1924bea98fb83026fbdf60d731d4a7250de85c30ae51d4722"
+  },
+  {
+    "path": "run/ExpressSolo/screenshots/train.png",
+    "size": 152258,
+    "sha256": "d7b268ea2112715310e56d75a27b9aeb8e57008f11618aa95565fb512cf4f8ef"
+  },
+  {
+    "path": "run/ExpressTwo/screenshots/dialogue.png",
+    "size": 130831,
+    "sha256": "5533b628fffd195595789d6b4f81828070eb472a4315f22f8c23df08296e8319"
+  },
+  {
+    "path": "run/ExpressTwo/screenshots/train.png",
+    "size": 132664,
+    "sha256": "9eb4ca545178c126efb7d54ac74ae265780405754f56d4a46e754159b940d00c"
+  },
+  {
+    "path": "settings.gradle",
+    "size": 176,
+    "sha256": "1ff06ef6b502f035b59d1747141d81b32e721bda064239a5ee839a8e3b34461d"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/StarRail.java",
+    "size": 2381,
+    "sha256": "274c9301aeedbdf23a5a0b2b5549c38ba4cfb46fdd3abfc6faf47605244b4782"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/client/ClientSetup.java",
+    "size": 1253,
+    "sha256": "577cb6443004b67b2b70896c528fd56091cf401d5b389b48587bb0c54b438b9d"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/client/render/NpcModel.java",
+    "size": 1591,
+    "sha256": "8e85aee1cad97264fb9ac797c943b8c67f5565552101733dc0c3453b41488ebd"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/client/render/NpcRenderer.java",
+    "size": 1333,
+    "sha256": "4206b5ceb28f03d98191085fe811e8bbc0246a057157e50be3dc500981ec94f2"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/client/render/SpaceSky.java",
+    "size": 3535,
+    "sha256": "114351dbf6b3a6217c38dc09e81941babb38f5f1214c08f862ab6d3d3c529126"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/client/screen/ExpressDialogueScreen.java",
+    "size": 3560,
+    "sha256": "bc341e0d6ca1f29298cf979fea99cee435d6c40e7cc9d7372a5b94c6c4a1da08"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/common/compat/waystones/WaystonesBridge.java",
+    "size": 3917,
+    "sha256": "136c6232cc742ea04cbe87fe51438136661a28e5cb876c4eb79ffef08a1ade8a"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/common/dialogue/DialogueNetwork.java",
+    "size": 2245,
+    "sha256": "93e6eb433ab8ac1122ca22f1a4c12d371d962d8e155a669bdc6c73b6b6715e10"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/common/dialogue/DialogueService.java",
+    "size": 5611,
+    "sha256": "9ef86c2d385262a553dd34cbeceb901d796a76bcbc43b9c3a57f6eeb7efdf29d"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/common/npc/ExpressNpc.java",
+    "size": 3270,
+    "sha256": "3aef3e8d2184693c65ecb748519e69f281178d1c3e36d40a54d318ff86f0adaa"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/common/npc/TrainScene.java",
+    "size": 3133,
+    "sha256": "fbc0b50b72b307d76848952c604621a8543b32facc4c7effe72c5699259e1c04"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/common/protection/TrainRules.java",
+    "size": 4637,
+    "sha256": "7b65dd655fc75543553d40d6eaccd3a1bbe745cc37519b48787d93ee1a662f8e"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/common/registry/ModContent.java",
+    "size": 9099,
+    "sha256": "29e2b32bec25d401451aa11a36fddbc8660177ab93ecb4cd7210fc895188f4d6"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/common/station/StationIntegration.java",
+    "size": 3845,
+    "sha256": "8f2a86e0d75f154370ac1e3b5ecd63c4a9fca0b8e23daa949747372e085c7a08"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/common/structure/Blueprint.java",
+    "size": 5200,
+    "sha256": "c786ce57998e04af824a957d9517158901480c75b582eb3a7aa224a7a5b8eb3c"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/common/structure/GridRotation.java",
+    "size": 572,
+    "sha256": "331c6d99cee97bd369a0f3360ddabcc9452e6211baa62896705d828ad2923241"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/common/structure/PlacementTransaction.java",
+    "size": 2034,
+    "sha256": "8fa83c9d664dd6566b7a7f4624b97a28eb65c592de787b19549ac02138ee1ee0"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/common/structure/StructureService.java",
+    "size": 8014,
+    "sha256": "2ce337f89b2c48dd4b9196080a90e04000243e68f0e32d2dcac48a47a7a41424"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/common/travel/ExpressData.java",
+    "size": 1441,
+    "sha256": "dc6f9cf421210a32695b88dbf9be24fc9d924cbda03a57f26b315749ce60fe47"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/common/travel/TravelService.java",
+    "size": 11436,
+    "sha256": "c4be4dea85a749793cb11fb989bfba454217b120140b3b653d6119862b99a663"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/mixin/StationConstructionMixin.java",
+    "size": 1921,
+    "sha256": "39e1e26e72013afa3e0b9cf9bda58466249ce83fa42eee172832a5670e2d3794"
+  },
+  {
+    "path": "src/main/java/dev/adastra/starrail/testing/ServerChecks.java",
+    "size": 26581,
+    "sha256": "601f4d96111b4a771aa98b8111b30c2729d68bffd6fe2ecf6cfb2c4636161f12"
+  },
+  {
+    "path": "src/main/resources/META-INF/neoforge.mods.toml",
+    "size": 948,
+    "sha256": "089c1c4e236d09202c5536a23e1dc1dcb22bc5438b3afbdd0177fc2230dc32f3"
+  },
+  {
+    "path": "src/main/resources/adastra_starrail.mixins.json",
+    "size": 178,
+    "sha256": "2aab005bd6716d556fcdeb02a4cfc7511fecec4f7c966383fce3903337d03ca0"
+  },
+  {
+    "path": "src/main/resources/assets/adastra_starrail/blockstates/express_door.json",
+    "size": 430,
+    "sha256": "41e74a479041d598203765e8ab1fcb2ffad5e055d55dfea5db7aa32ab8ba39a1"
+  },
+  {
+    "path": "src/main/resources/assets/adastra_starrail/blockstates/sofa.json",
+    "size": 398,
+    "sha256": "449bd3db436ef896363289c2a64bb30810b2351f4de72d3958d62c5856524c9b"
+  },
+  {
+    "path": "src/main/resources/assets/adastra_starrail/lang/en_us.json",
+    "size": 258,
+    "sha256": "121ff553cf2159f16a772c0144b0d61faea493b1509180a56be9f58e80a163d3"
+  },
+  {
+    "path": "src/main/resources/assets/adastra_starrail/lang/zh_cn.json",
+    "size": 262,
+    "sha256": "9662aeeffd34a1d7f3ab666f655f84316d4d8bd7c07b91ed54f9d5c50b9347e8"
+  },
+  {
+    "path": "src/main/resources/assets/adastra_starrail/models/block/express_door.json",
+    "size": 664,
+    "sha256": "5b935aa1e703ca64616baf40f91376af507e72abd0bc6799bf5b6f9977bd9a99"
+  },
+  {
+    "path": "src/main/resources/assets/adastra_starrail/models/block/sofa.json",
+    "size": 1194,
+    "sha256": "9029758eb683053836c151b97e8acb44d21bed563b15db2be251017dd93ed497"
+  },
+  {
+    "path": "src/main/resources/assets/adastra_starrail/models/item/express_door.json",
+    "size": 57,
+    "sha256": "b6c62096c60209d766c0e67273b8e635fae8d1594bb15b780dbbe5fc6c785d37"
+  },
+  {
+    "path": "src/main/resources/assets/adastra_starrail/models/item/sofa.json",
+    "size": 49,
+    "sha256": "cb9ac3efae640d538e36a7c80eb1cbd731bedf4a01c5950accdf7c16fa1e7f44"
+  },
+  {
+    "path": "src/main/resources/assets/adastra_starrail/models/item/train_component.json",
+    "size": 110,
+    "sha256": "501e3d78ccf66fc62d028edf5590dbc4179d95cdbf4b35e57d09534d3296732d"
+  },
+  {
+    "path": "src/main/resources/assets/adastra_starrail/sounds.json",
+    "size": 89,
+    "sha256": "a30d0623a5d1095c34f3aaa7bb4d69c70c891f4719838e7caa73136db7fa6fb3"
+  },
+  {
+    "path": "src/main/resources/assets/adastra_starrail/textures/entity/dan_heng.png",
+    "size": 247,
+    "sha256": "d86b2823e22ac2ff9e0aa37f6315f6f9f775027aa04818a38a919d3511b3c76c"
+  },
+  {
+    "path": "src/main/resources/assets/adastra_starrail/textures/entity/himeko.png",
+    "size": 250,
+    "sha256": "419145ae62afba53c8f9ff8664a75a01797dbadbd088fc45d88352db387793ca"
+  },
+  {
+    "path": "src/main/resources/assets/adastra_starrail/textures/entity/march_7th.png",
+    "size": 252,
+    "sha256": "1c2ac3ba27571e636834c52d7cd9e0e2ce0ffd31e17449e0fdcc9948a1029da9"
+  },
+  {
+    "path": "src/main/resources/assets/adastra_starrail/textures/entity/pom_pom.png",
+    "size": 249,
+    "sha256": "694e2a92e1817d04c49e1e8fd4955d556c2daa1cba3c0b2af1c121f715cad508"
+  },
+  {
+    "path": "src/main/resources/assets/adastra_starrail/textures/entity/welt.png",
+    "size": 255,
+    "sha256": "faa1f987bc365eafdc9be46888c09b2be48dc047c8d7b70caff07b523d5827d7"
+  },
+  {
+    "path": "src/main/resources/data/adastra_starrail/blueprints/dock.json",
+    "size": 9936,
+    "sha256": "07889350611fca4600438dccde1fce4a9ed9d91187461a5735968a35f41b3922"
+  },
+  {
+    "path": "src/main/resources/data/adastra_starrail/blueprints/train.json",
+    "size": 18757,
+    "sha256": "f233c25fc3725c570b9a75aec9ee37d41b8a24e78f7dd617bf30cf65216f3448"
+  },
+  {
+    "path": "src/main/resources/data/adastra_starrail/dimension/astral_express.json",
+    "size": 273,
+    "sha256": "0cb7e8e7fd1d49304075391aaec65a481cc544907cf653bb90c5aa3b54f4f3f6"
+  },
+  {
+    "path": "src/main/resources/data/adastra_starrail/dimension_type/astral_express.json",
+    "size": 518,
+    "sha256": "2dc672347c431cbb764a4343586650bce60ccfdbd8156fcb0694691ba3688807"
+  },
+  {
+    "path": "src/main/resources/data/dialog/dialogs/express_dan_heng.json",
+    "size": 2696,
+    "sha256": "e92752eb724806497d315130c4d0b5a1cd430b5ef2e2d51a96df619b6cd54f75"
+  },
+  {
+    "path": "src/main/resources/data/dialog/dialogs/express_himeko.json",
+    "size": 2787,
+    "sha256": "4584b103c3f65a0824adb75c885d38d8edfb66ec1ef0769c31e8307eb37db722"
+  },
+  {
+    "path": "src/main/resources/data/dialog/dialogs/express_march_7th.json",
+    "size": 2811,
+    "sha256": "5244e7990bf06e14d6b09e9bdfb17046fd4295e594dff58735297cddab00ac7e"
+  },
+  {
+    "path": "src/main/resources/data/dialog/dialogs/express_pom_pom.json",
+    "size": 2749,
+    "sha256": "cbead782265904ab2edcefbe1b45c5e767655662204e32eacecc684beeffc841"
+  },
+  {
+    "path": "src/main/resources/data/dialog/dialogs/express_welt.json",
+    "size": 2728,
+    "sha256": "310e41ae94767ef1cddbb755b3f0b57b16166793a9deed139e7f5e01149a9e5d"
+  },
+  {
+    "path": "src/main/resources/pack.mcmeta",
+    "size": 78,
+    "sha256": "3a17f69a4484dd6659fa3fd1dc03944f4059faa551b0d91f1ea95c0033d71b0c"
+  },
+  {
+    "path": "tests/CoreRegression.java",
+    "size": 5162,
+    "sha256": "105f8f178d2b8617ca4adabeac5a80e66d7dfb866158abc57e373678d110bdfc"
+  },
+  {
+    "path": "tests/game/java/dev/adastra/checks/CheckClient.java",
+    "size": 5291,
+    "sha256": "398f3a27942c30df9e410f120a9a9fb1af1bb3e6d4beed1b14537013389524be"
+  },
+  {
+    "path": "tests/game/java/dev/adastra/checks/CheckServer.java",
+    "size": 2264,
+    "sha256": "a9d9fd043282625e34c9d3d156bc129377199830d83e558fd00773591ebf71cf"
+  },
+  {
+    "path": "tests/game/resources/META-INF/neoforge.mods.toml",
+    "size": 164,
+    "sha256": "19825f993b30896fb3641fbd5e076d6c38defd1fce1189648b95f15ab516f5ed"
+  },
+  {
+    "path": "tools/build_verified.ps1",
+    "size": 1005,
+    "sha256": "6dc6f212bd7fbf8e2e4ed90b488eb815b843be9a856327308536b80c2a932d3c"
+  },
+  {
+    "path": "tools/detect_environment.ps1",
+    "size": 4557,
+    "sha256": "ae85a7c922175caea6b16d66bf3e9bea25c3ee9a273a1485eead58f619a31d3f"
+  },
+  {
+    "path": "tools/generate_assets.py",
+    "size": 16022,
+    "sha256": "c2c62bbc7c94da0b14b1d51923a5d67a7880a49b13d593033577ce030ff22ceb"
+  },
+  {
+    "path": "tools/install_verified.py",
+    "size": 3053,
+    "sha256": "26a05d58775fd25377536866c87d8714057882da22ab3e0e34a2854192bc4e7a"
+  },
+  {
+    "path": "tools/launch_test_client.py",
+    "size": 3291,
+    "sha256": "0db431b8eb401beda6e589ed4f837115568ff0c6cc5256471b549a7f9d4f27fd"
+  },
+  {
+    "path": "tools/package_handoff.py",
+    "size": 3852,
+    "sha256": "0b684f8bc94534b494ac10945df075948653e8d88020fb92bddb9a85d1b39d5b"
+  },
+  {
+    "path": "tools/prepare_client.py",
+    "size": 3550,
+    "sha256": "c63c20608afd0af1a5a08294aa216eb8b66733b7c9245092d097f331936442bd"
+  },
+  {
+    "path": "tools/prepare_mojang_mirror.py",
+    "size": 2709,
+    "sha256": "66884b3e7bf5ca2057cf61b853072a619db00e06521ecc38dca3cd13bca36127"
+  },
+  {
+    "path": "tools/prepare_server.py",
+    "size": 3312,
+    "sha256": "b07d10649186cb661c139a508ab4cdf4a78c7ec1c8c296a1d5016ff8f3b519e7"
+  },
+  {
+    "path": "tools/run_test_server.py",
+    "size": 2166,
+    "sha256": "3b511571162e47b7819c603e27eff1c49e5a1de5ce375f4df6535d3825a41f09"
+  },
+  {
+    "path": "tools/test_core.ps1",
+    "size": 830,
+    "sha256": "34df2ba5781d8141d8da8d6c9c23fcfd645767eb95a2d3880fc6fcd8b96e2adf"
+  },
+  {
+    "path": "tools/validate_assets.py",
+    "size": 3322,
+    "sha256": "14c7bfcec241eed1ed6c2c373064f2a38825fdd1ecd33879772660d1ee578388"
+  }
+]

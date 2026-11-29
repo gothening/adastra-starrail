@@ -1,0 +1,84 @@
+[
+  {
+    "name": "resourcefullib-neoforge-1.21-3.0.12.jar",
+    "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/x99nCLTm/resourcefullib-neoforge-1.21-3.0.12.jar",
+    "hashes": {
+      "sha512": "a9d20e345faa9bcb297bd95ac9524205834804d1bb13518397dd4f7f62b352b08c3339ee7f7870d3669078ceeb33d5c31ea527aecce4b31d62ec1ff7d8b562c8",
+      "sha1": "24389c8e48ff0e8594e4686b750c494c66a5f8df"
+    },
+    "size": 484332
+  },
+  {
+    "name": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+    "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/lSbyRD6v/resourcefulconfig-neoforge-1.21-3.0.11.jar",
+    "hashes": {
+      "sha1": "6bf2b6ea9c071c00a2abcdc552667fb6f7d21031",
+      "sha512": "8e4ccc37732b3f5190e7e98df34dbc1339fe614494fcabf1aeaeab9ad8e5993522964b51be31882000c08c48a6d0096b5458364415bb81f2b2b775a7daf2eb87"
+    },
+    "size": 341009
+  },
+  {
+    "name": "common-storage-lib-neoforge-1.21.1-0.0.10.jar",
+    "url": "https://cdn.modrinth.com/data/RgLrNK7l/versions/SCkdlli6/common-storage-lib-neoforge-1.21.1-0.0.10.jar",
+    "hashes": {
+      "sha512": "e4e2a7bc066c9032c0172428b1012fdd3b0dfcb75ee11bf044db61318906b61d3dbd0ff84a4f4b50403da5fdad4b349d65e02d4be48c55551f0da7ed993e27ff",
+      "sha1": "e0ba85038480d50a3816d5920014bfcccdbe7329"
+    },
+    "size": 309860
+  },
+  {
+    "name": "waystones-neoforge-1.21.1-21.1.37.jar",
+    "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/az73Oero/waystones-neoforge-1.21.1-21.1.37.jar",
+    "hashes": {
+      "sha1": "ffada9b8b212102d7bdd006f773ac0b29c5b815c",
+      "sha512": "d9e90a81376393b4aecd19f527dc68f44908ed0f5cb26b2e3236cdc0373b661225a5365cd448c622c112460a6d005480c14349aa6b1050138f2582261b355595"
+    },
+    "size": 1201931
+  },
+  {
+    "name": "balm-neoforge-1.21.1-21.0.63.jar",
+    "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/Yl3tIBea/balm-neoforge-1.21.1-21.0.63.jar",
+    "hashes": {
+      "sha512": "36c8e23702ffada79f944e4bad5e9c4538fb4a8804e970dfb738e1da21065fc4ddb7a75636d327d0cb567f3e0e6c5c7a560d2f28fd070bc768aeeb849e2087fb",
+      "sha1": "f0b85246a422373cc724affeaedbe2c08e88d67f"
+    },
+    "size": 782380
+  },
+  {
+    "name": "Temurin JDK 21 (Windows x64)",
+    "metadata": "handoff/metadata/jdk-index.json",
+    "source": "https://api.adoptium.net/v3/assets/latest/21/hotspot?architecture=x64&image_type=jdk&os=windows&vendor=eclipse",
+    "note": "Existing independent JDK 21 may be reused."
+  },
+  {
+    "name": "Gradle 9.2.1",
+    "url": "https://services.gradle.org/distributions/gradle-9.2.1-bin.zip",
+    "checksum_url": "https://services.gradle.org/distributions/gradle-9.2.1-bin.zip.sha256"
+  },
+  {
+    "name": "NeoForge 21.1.236 installer",
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.236/neoforge-21.1.236-installer.jar",
+    "sha256": "d28391536577dac1613a617216fec6f5c6b7fa6d439e27ca55e833b027f5a5cf",
+    "note": "Installer profile contains transitive artifact URLs and SHA-1 hashes."
+  },
+  {
+    "name": "Minecraft 1.21.1",
+    "metadata": "handoff/metadata/minecraft-1.21.1.json",
+    "asset_index": "handoff/metadata/asset-index-17.json"
+  },
+  {
+    "name": "Python 3 and requests",
+    "source": "https://www.python.org/downloads/windows/",
+    "requests_source": "https://pypi.org/project/requests/",
+    "note": "Helper tools only. Detect first and request approval for installation."
+  },
+  {
+    "name": "Gradle transitive build dependencies",
+    "sources": [
+      "https://plugins.gradle.org/m2/",
+      "https://repo.maven.apache.org/maven2/",
+      "https://maven.neoforged.net/releases/"
+    ],
+    "note": "Resolve offline first, then explain missing dependencies and obtain download approval."
+  }
+]

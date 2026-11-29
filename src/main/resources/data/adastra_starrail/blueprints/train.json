@@ -1,0 +1,1361 @@
+{
+  "version": 1,
+  "size": [
+    17,
+    7,
+    57
+  ],
+  "fills": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        0,
+        56
+      ],
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "from": [
+        0,
+        6,
+        0
+      ],
+      "to": [
+        16,
+        6,
+        56
+      ],
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "from": [
+        0,
+        1,
+        0
+      ],
+      "to": [
+        0,
+        5,
+        56
+      ],
+      "block": "minecraft:gray_concrete"
+    },
+    {
+      "from": [
+        16,
+        1,
+        0
+      ],
+      "to": [
+        16,
+        5,
+        56
+      ],
+      "block": "minecraft:gray_concrete"
+    },
+    {
+      "from": [
+        1,
+        1,
+        0
+      ],
+      "to": [
+        15,
+        5,
+        0
+      ],
+      "block": "minecraft:red_concrete"
+    },
+    {
+      "from": [
+        1,
+        1,
+        56
+      ],
+      "to": [
+        15,
+        5,
+        56
+      ],
+      "block": "minecraft:red_concrete"
+    },
+    {
+      "from": [
+        7,
+        0,
+        1
+      ],
+      "to": [
+        9,
+        0,
+        55
+      ],
+      "block": "minecraft:red_concrete"
+    },
+    {
+      "from": [
+        0,
+        2,
+        4
+      ],
+      "to": [
+        0,
+        4,
+        17
+      ],
+      "block": "minecraft:glass"
+    },
+    {
+      "from": [
+        16,
+        2,
+        4
+      ],
+      "to": [
+        16,
+        4,
+        17
+      ],
+      "block": "minecraft:glass"
+    },
+    {
+      "from": [
+        0,
+        2,
+        23
+      ],
+      "to": [
+        0,
+        4,
+        33
+      ],
+      "block": "minecraft:glass"
+    },
+    {
+      "from": [
+        16,
+        2,
+        23
+      ],
+      "to": [
+        16,
+        4,
+        33
+      ],
+      "block": "minecraft:glass"
+    },
+    {
+      "from": [
+        0,
+        2,
+        39
+      ],
+      "to": [
+        0,
+        4,
+        45
+      ],
+      "block": "minecraft:glass"
+    },
+    {
+      "from": [
+        16,
+        2,
+        39
+      ],
+      "to": [
+        16,
+        4,
+        45
+      ],
+      "block": "minecraft:glass"
+    },
+    {
+      "from": [
+        0,
+        2,
+        51
+      ],
+      "to": [
+        0,
+        4,
+        53
+      ],
+      "block": "minecraft:glass"
+    },
+    {
+      "from": [
+        16,
+        2,
+        51
+      ],
+      "to": [
+        16,
+        4,
+        53
+      ],
+      "block": "minecraft:glass"
+    },
+    {
+      "from": [
+        1,
+        1,
+        20
+      ],
+      "to": [
+        15,
+        5,
+        20
+      ],
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "from": [
+        7,
+        1,
+        20
+      ],
+      "to": [
+        9,
+        3,
+        20
+      ],
+      "block": "minecraft:air"
+    },
+    {
+      "from": [
+        1,
+        1,
+        36
+      ],
+      "to": [
+        15,
+        5,
+        36
+      ],
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "from": [
+        7,
+        1,
+        36
+      ],
+      "to": [
+        9,
+        3,
+        36
+      ],
+      "block": "minecraft:air"
+    },
+    {
+      "from": [
+        1,
+        1,
+        48
+      ],
+      "to": [
+        15,
+        5,
+        48
+      ],
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "from": [
+        7,
+        1,
+        48
+      ],
+      "to": [
+        9,
+        3,
+        48
+      ],
+      "block": "minecraft:air"
+    },
+    {
+      "from": [
+        7,
+        6,
+        3
+      ],
+      "to": [
+        9,
+        6,
+        3
+      ],
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "from": [
+        7,
+        6,
+        9
+      ],
+      "to": [
+        9,
+        6,
+        9
+      ],
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "from": [
+        7,
+        6,
+        15
+      ],
+      "to": [
+        9,
+        6,
+        15
+      ],
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "from": [
+        7,
+        6,
+        21
+      ],
+      "to": [
+        9,
+        6,
+        21
+      ],
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "from": [
+        7,
+        6,
+        27
+      ],
+      "to": [
+        9,
+        6,
+        27
+      ],
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "from": [
+        7,
+        6,
+        33
+      ],
+      "to": [
+        9,
+        6,
+        33
+      ],
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "from": [
+        7,
+        6,
+        39
+      ],
+      "to": [
+        9,
+        6,
+        39
+      ],
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "from": [
+        7,
+        6,
+        45
+      ],
+      "to": [
+        9,
+        6,
+        45
+      ],
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "from": [
+        7,
+        6,
+        51
+      ],
+      "to": [
+        9,
+        6,
+        51
+      ],
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "from": [
+        0,
+        1,
+        1
+      ],
+      "to": [
+        0,
+        1,
+        55
+      ],
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "from": [
+        0,
+        5,
+        1
+      ],
+      "to": [
+        0,
+        5,
+        55
+      ],
+      "block": "minecraft:cut_copper"
+    },
+    {
+      "from": [
+        0,
+        2,
+        5
+      ],
+      "to": [
+        0,
+        4,
+        5
+      ],
+      "block": "minecraft:dark_oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "from": [
+        0,
+        2,
+        11
+      ],
+      "to": [
+        0,
+        4,
+        11
+      ],
+      "block": "minecraft:dark_oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "from": [
+        0,
+        2,
+        17
+      ],
+      "to": [
+        0,
+        4,
+        17
+      ],
+      "block": "minecraft:dark_oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "from": [
+        0,
+        2,
+        23
+      ],
+      "to": [
+        0,
+        4,
+        23
+      ],
+      "block": "minecraft:dark_oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "from": [
+        0,
+        2,
+        29
+      ],
+      "to": [
+        0,
+        4,
+        29
+      ],
+      "block": "minecraft:dark_oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "from": [
+        0,
+        2,
+        35
+      ],
+      "to": [
+        0,
+        4,
+        35
+      ],
+      "block": "minecraft:dark_oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "from": [
+        0,
+        2,
+        41
+      ],
+      "to": [
+        0,
+        4,
+        41
+      ],
+      "block": "minecraft:dark_oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "from": [
+        0,
+        2,
+        47
+      ],
+      "to": [
+        0,
+        4,
+        47
+      ],
+      "block": "minecraft:dark_oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "from": [
+        0,
+        2,
+        53
+      ],
+      "to": [
+        0,
+        4,
+        53
+      ],
+      "block": "minecraft:dark_oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "from": [
+        16,
+        1,
+        1
+      ],
+      "to": [
+        16,
+        1,
+        55
+      ],
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "from": [
+        16,
+        5,
+        1
+      ],
+      "to": [
+        16,
+        5,
+        55
+      ],
+      "block": "minecraft:cut_copper"
+    },
+    {
+      "from": [
+        16,
+        2,
+        5
+      ],
+      "to": [
+        16,
+        4,
+        5
+      ],
+      "block": "minecraft:dark_oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "from": [
+        16,
+        2,
+        11
+      ],
+      "to": [
+        16,
+        4,
+        11
+      ],
+      "block": "minecraft:dark_oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "from": [
+        16,
+        2,
+        17
+      ],
+      "to": [
+        16,
+        4,
+        17
+      ],
+      "block": "minecraft:dark_oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "from": [
+        16,
+        2,
+        23
+      ],
+      "to": [
+        16,
+        4,
+        23
+      ],
+      "block": "minecraft:dark_oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "from": [
+        16,
+        2,
+        29
+      ],
+      "to": [
+        16,
+        4,
+        29
+      ],
+      "block": "minecraft:dark_oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "from": [
+        16,
+        2,
+        35
+      ],
+      "to": [
+        16,
+        4,
+        35
+      ],
+      "block": "minecraft:dark_oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "from": [
+        16,
+        2,
+        41
+      ],
+      "to": [
+        16,
+        4,
+        41
+      ],
+      "block": "minecraft:dark_oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "from": [
+        16,
+        2,
+        47
+      ],
+      "to": [
+        16,
+        4,
+        47
+      ],
+      "block": "minecraft:dark_oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "from": [
+        16,
+        2,
+        53
+      ],
+      "to": [
+        16,
+        4,
+        53
+      ],
+      "block": "minecraft:dark_oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    {
+      "from": [
+        1,
+        4,
+        8
+      ],
+      "to": [
+        1,
+        4,
+        8
+      ],
+      "block": "minecraft:lantern",
+      "properties": {
+        "hanging": "true"
+      }
+    },
+    {
+      "from": [
+        15,
+        4,
+        8
+      ],
+      "to": [
+        15,
+        4,
+        8
+      ],
+      "block": "minecraft:lantern",
+      "properties": {
+        "hanging": "true"
+      }
+    },
+    {
+      "from": [
+        1,
+        4,
+        16
+      ],
+      "to": [
+        1,
+        4,
+        16
+      ],
+      "block": "minecraft:lantern",
+      "properties": {
+        "hanging": "true"
+      }
+    },
+    {
+      "from": [
+        15,
+        4,
+        16
+      ],
+      "to": [
+        15,
+        4,
+        16
+      ],
+      "block": "minecraft:lantern",
+      "properties": {
+        "hanging": "true"
+      }
+    },
+    {
+      "from": [
+        1,
+        4,
+        24
+      ],
+      "to": [
+        1,
+        4,
+        24
+      ],
+      "block": "minecraft:lantern",
+      "properties": {
+        "hanging": "true"
+      }
+    },
+    {
+      "from": [
+        15,
+        4,
+        24
+      ],
+      "to": [
+        15,
+        4,
+        24
+      ],
+      "block": "minecraft:lantern",
+      "properties": {
+        "hanging": "true"
+      }
+    },
+    {
+      "from": [
+        1,
+        4,
+        32
+      ],
+      "to": [
+        1,
+        4,
+        32
+      ],
+      "block": "minecraft:lantern",
+      "properties": {
+        "hanging": "true"
+      }
+    },
+    {
+      "from": [
+        15,
+        4,
+        32
+      ],
+      "to": [
+        15,
+        4,
+        32
+      ],
+      "block": "minecraft:lantern",
+      "properties": {
+        "hanging": "true"
+      }
+    },
+    {
+      "from": [
+        1,
+        4,
+        40
+      ],
+      "to": [
+        1,
+        4,
+        40
+      ],
+      "block": "minecraft:lantern",
+      "properties": {
+        "hanging": "true"
+      }
+    },
+    {
+      "from": [
+        15,
+        4,
+        40
+      ],
+      "to": [
+        15,
+        4,
+        40
+      ],
+      "block": "minecraft:lantern",
+      "properties": {
+        "hanging": "true"
+      }
+    },
+    {
+      "from": [
+        1,
+        4,
+        52
+      ],
+      "to": [
+        1,
+        4,
+        52
+      ],
+      "block": "minecraft:lantern",
+      "properties": {
+        "hanging": "true"
+      }
+    },
+    {
+      "from": [
+        15,
+        4,
+        52
+      ],
+      "to": [
+        15,
+        4,
+        52
+      ],
+      "block": "minecraft:lantern",
+      "properties": {
+        "hanging": "true"
+      }
+    },
+    {
+      "from": [
+        2,
+        1,
+        11
+      ],
+      "to": [
+        5,
+        1,
+        11
+      ],
+      "block": "adastra_starrail:sofa",
+      "properties": {
+        "facing": "south"
+      }
+    },
+    {
+      "from": [
+        11,
+        1,
+        11
+      ],
+      "to": [
+        14,
+        1,
+        11
+      ],
+      "block": "adastra_starrail:sofa",
+      "properties": {
+        "facing": "south"
+      }
+    },
+    {
+      "from": [
+        2,
+        1,
+        17
+      ],
+      "to": [
+        5,
+        1,
+        17
+      ],
+      "block": "adastra_starrail:sofa",
+      "properties": {
+        "facing": "south"
+      }
+    },
+    {
+      "from": [
+        11,
+        1,
+        17
+      ],
+      "to": [
+        14,
+        1,
+        17
+      ],
+      "block": "adastra_starrail:sofa",
+      "properties": {
+        "facing": "south"
+      }
+    },
+    {
+      "from": [
+        2,
+        1,
+        26
+      ],
+      "to": [
+        5,
+        1,
+        26
+      ],
+      "block": "adastra_starrail:sofa",
+      "properties": {
+        "facing": "south"
+      }
+    },
+    {
+      "from": [
+        11,
+        1,
+        26
+      ],
+      "to": [
+        14,
+        1,
+        26
+      ],
+      "block": "adastra_starrail:sofa",
+      "properties": {
+        "facing": "south"
+      }
+    },
+    {
+      "from": [
+        2,
+        1,
+        32
+      ],
+      "to": [
+        5,
+        1,
+        32
+      ],
+      "block": "adastra_starrail:sofa",
+      "properties": {
+        "facing": "south"
+      }
+    },
+    {
+      "from": [
+        11,
+        1,
+        32
+      ],
+      "to": [
+        14,
+        1,
+        32
+      ],
+      "block": "adastra_starrail:sofa",
+      "properties": {
+        "facing": "south"
+      }
+    },
+    {
+      "from": [
+        8,
+        1,
+        0
+      ],
+      "to": [
+        8,
+        2,
+        0
+      ],
+      "block": "adastra_starrail:express_door",
+      "properties": {
+        "facing": "south"
+      }
+    },
+    {
+      "from": [
+        3,
+        1,
+        41
+      ],
+      "to": [
+        5,
+        1,
+        43
+      ],
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "from": [
+        12,
+        1,
+        38
+      ],
+      "to": [
+        14,
+        3,
+        38
+      ],
+      "block": "minecraft:bookshelf"
+    },
+    {
+      "from": [
+        3,
+        1,
+        51
+      ],
+      "to": [
+        5,
+        1,
+        53
+      ],
+      "block": "minecraft:white_wool"
+    },
+    {
+      "from": [
+        11,
+        1,
+        51
+      ],
+      "to": [
+        13,
+        1,
+        53
+      ],
+      "block": "minecraft:white_wool"
+    }
+  ],
+  "support": "manual origin below must be sturdy; automatic shared dimension: none",
+  "door": [
+    8,
+    1,
+    0
+  ],
+  "safe_point": [
+    8.5,
+    1,
+    3.5
+  ],
+  "legal_region": [
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      16,
+      6,
+      56
+    ]
+  ],
+  "npc_anchors": {
+    "himeko": [
+      4.5,
+      1,
+      13.5
+    ],
+    "welt": [
+      12.5,
+      1,
+      14.5
+    ],
+    "march_7th": [
+      4.5,
+      1,
+      27.5
+    ],
+    "dan_heng": [
+      12.5,
+      1,
+      40.5
+    ],
+    "pom_pom": [
+      8.5,
+      1,
+      7.5
+    ]
+  },
+  "rooms": [
+    "entrance",
+    "parlor",
+    "passenger lounge",
+    "archive",
+    "rest compartment"
+  ],
+  "waystone_reservation": [
+    2,
+    1,
+    4
+  ],
+  "asset_status": "original functional prototype; final reference layout and high-detail art not supplied",
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "rotation": "quarter turns about origin on Y; positive X rotates to positive Z",
+  "reservation": "every cell inside size, including air; declared preserve cells read-only",
+  "collision": "native block collision at each transformed placement",
+  "sofa_seats": [
+    [
+      2,
+      1,
+      11
+    ],
+    [
+      3,
+      1,
+      11
+    ],
+    [
+      4,
+      1,
+      11
+    ],
+    [
+      5,
+      1,
+      11
+    ],
+    [
+      11,
+      1,
+      11
+    ],
+    [
+      12,
+      1,
+      11
+    ],
+    [
+      13,
+      1,
+      11
+    ],
+    [
+      14,
+      1,
+      11
+    ],
+    [
+      2,
+      1,
+      17
+    ],
+    [
+      3,
+      1,
+      17
+    ],
+    [
+      4,
+      1,
+      17
+    ],
+    [
+      5,
+      1,
+      17
+    ],
+    [
+      11,
+      1,
+      17
+    ],
+    [
+      12,
+      1,
+      17
+    ],
+    [
+      13,
+      1,
+      17
+    ],
+    [
+      14,
+      1,
+      17
+    ],
+    [
+      2,
+      1,
+      26
+    ],
+    [
+      3,
+      1,
+      26
+    ],
+    [
+      4,
+      1,
+      26
+    ],
+    [
+      5,
+      1,
+      26
+    ],
+    [
+      11,
+      1,
+      26
+    ],
+    [
+      12,
+      1,
+      26
+    ],
+    [
+      13,
+      1,
+      26
+    ],
+    [
+      14,
+      1,
+      26
+    ],
+    [
+      2,
+      1,
+      32
+    ],
+    [
+      3,
+      1,
+      32
+    ],
+    [
+      4,
+      1,
+      32
+    ],
+    [
+      5,
+      1,
+      32
+    ],
+    [
+      11,
+      1,
+      32
+    ],
+    [
+      12,
+      1,
+      32
+    ],
+    [
+      13,
+      1,
+      32
+    ],
+    [
+      14,
+      1,
+      32
+    ]
+  ]
+}

@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="express_checks"
+version="1"
+displayName="Isolated Express acceptance checks"

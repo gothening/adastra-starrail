@@ -1,0 +1,9 @@
+PASS 19 resource JSON files parse
+PASS dock: full extents, safe point, native waystone reservation, reachable rooms/NPC anchors
+PASS train: full extents, safe point, native waystone reservation, reachable rooms/NPC anchors
+PASS express_dan_heng: reachable repeatable branches, no commands/rewards
+PASS express_himeko: reachable repeatable branches, no commands/rewards
+PASS express_march_7th: reachable repeatable branches, no commands/rewards
+PASS express_pom_pom: reachable repeatable branches, no commands/rewards
+PASS express_welt: reachable repeatable branches, no commands/rewards
+PASS five editable Blockbench prototypes and no survival recipes

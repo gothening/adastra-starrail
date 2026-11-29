@@ -1,0 +1,170 @@
+[14:42:10.909] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher running: args [--gameDir, D:/Ad_Astra/run/ExpressOne, --assetsDir, D:/Ad_Astra/run/independent-assets, --assetIndex, 17, --version, neoforge-21.1.236, --accessToken, ‚ùÑ‚ùÑ‚ùÑ‚ùÑ‚ùÑ‚ùÑ‚ùÑ‚ùÑ, --uuid, cd1eb3f5-ba2a-3d88-8db2-25c8d3751c9a, --username, ExpressOne, --userType, legacy, --width, 960, --height, 540, --fml.neoForgeVersion, 21.1.236, --fml.fmlVersion, 4.0.43, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient, --quickPlayMultiplayer, 127.0.0.1:25585] 
+[14:42:10.912] [main/INFO] [Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.13+9-LTS 
+[14:42:10.913] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.13 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0 
+[14:42:11.030] [main/INFO] [loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow 
+[14:42:11.190] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6 
+[14:42:11.356] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6 
+[14:42:11.419] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/D:/Ad_Astra/run/independent-server/libraries/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar%23165!/ Service=ModLauncher Env=CLIENT 
+[14:42:11.520] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: NVIDIA GeForce RTX 4060 Laptop GPU/PCIe/SSE2 GL version 4.6.0 NVIDIA 621.01, NVIDIA Corporation 
+[14:42:11.671] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.236:client] 
+[14:42:11.690] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.236-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[D:\Ad_Astra\run\independent-server\libraries\net\neoforged\neoforge\21.1.236\neoforge-21.1.236-universal.jar]], reader: mod manifest] 
+[14:42:11.704] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "adastra-1.21.1-1.16.26-neoforge.jar" [locator: {mods folder locator at D:\Ad_Astra\run\ExpressOne\mods}, reader: mod manifest] 
+[14:42:11.711] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "adastra_starrail-0.1.0-dev.jar" [locator: {mods folder locator at D:\Ad_Astra\run\ExpressOne\mods}, reader: mod manifest] 
+[14:42:11.716] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "common-storage-lib-neoforge-1.21.1-0.0.10.jar" [locator: {mods folder locator at D:\Ad_Astra\run\ExpressOne\mods}, reader: mod manifest] 
+[14:42:11.721] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "express_client_checks.jar" [locator: {mods folder locator at D:\Ad_Astra\run\ExpressOne\mods}, reader: mod manifest] 
+[14:42:11.725] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "resourcefulconfig-neoforge-1.21-3.0.11.jar" [locator: {mods folder locator at D:\Ad_Astra\run\ExpressOne\mods}, reader: mod manifest] 
+[14:42:11.731] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "resourcefullib-neoforge-1.21-3.0.12.jar" [locator: {mods folder locator at D:\Ad_Astra\run\ExpressOne\mods}, reader: mod manifest] 
+[14:42:11.735] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "VNDialog-1.0.6-1.21.1.jar" [locator: {mods folder locator at D:\Ad_Astra\run\ExpressOne\mods}, reader: mod manifest] 
+[14:42:11.844] [main/INFO] [loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 8 dependencies adding them to mods collection 
+[14:42:11.844] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.3.jar" [parent: neoforge-21.1.236-universal.jar, locator: jarinjar, reader: mod manifest] 
+[14:42:11.844] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "yabn-1.0.3.jar" [parent: resourcefullib-neoforge-1.21-3.0.12.jar, locator: jarinjar] 
+[14:42:11.845] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "bytecodecs-1.1.2.jar" [parent: resourcefullib-neoforge-1.21-3.0.12.jar, locator: jarinjar] 
+[14:42:11.845] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "jlayer-1.0.1.jar" [parent: adastra-1.21.1-1.16.26-neoforge.jar, locator: jarinjar] 
+[14:42:11.845] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "common-storage-lib-data-neoforge-1.21.1-0.0.10.jar" [parent: common-storage-lib-neoforge-1.21.1-0.0.10.jar, locator: jarinjar, reader: mod manifest] 
+[14:42:11.845] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "common-storage-lib-lookup-neoforge-1.21.1-0.0.10.jar" [parent: common-storage-lib-neoforge-1.21.1-0.0.10.jar, locator: jarinjar, reader: mod manifest] 
+[14:42:11.845] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "common-storage-lib-resources-neoforge-1.21.1-0.0.10.jar" [parent: common-storage-lib-neoforge-1.21.1-0.0.10.jar, locator: jarinjar, reader: mod manifest] 
+[14:42:11.845] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.236.jar" [parent: neoforge-21.1.236-universal.jar, locator: jarinjar, reader: mod manifest] 
+[14:42:11.845] [main/INFO] [loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Ad Astra 1.16.26 (ad_astra)
+		Ad AstraÔºöÊòüÁ©πÈìÅÈÅì 0.1.0-dev (adastra_starrail)
+		Common Storage Lib: Core 0.0.10 (common_storage_lib)
+		Common Storage Lib: Data 0.0.10 (common_storage_lib_data)
+		Common Storage Lib: Lookup 0.0.10 (common_storage_lib_lookup)
+		Common Storage Lib: Resources 0.0.10 (common_storage_lib_resources)
+		Isolated Express acceptance checks 1 (express_checks)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.236 (neoforge)
+		Resourceful Lib 3.0.12 (resourcefullib)
+		Resourcefulconfig 3.0.11 (resourcefulconfig)
+		VNDialog 1.0.6-1.21.1 (dialog) 
+[14:42:12.332] [main/INFO] [mixin/]: Compatibility level set to JAVA_21 
+[14:42:12.345] [main/INFO] [LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclient' with arguments [--version, neoforge-21.1.236, --gameDir, D:\Ad_Astra\run\ExpressOne, --assetsDir, D:\Ad_Astra\run\independent-assets, --uuid, cd1eb3f5-ba2a-3d88-8db2-25c8d3751c9a, --assetIndex, 17, --accessToken, ‚ùÑ‚ùÑ‚ùÑ‚ùÑ‚ùÑ‚ùÑ‚ùÑ‚ùÑ, --username, ExpressOne, --userType, legacy, --width, 960, --height, 540, --quickPlayMultiplayer, 127.0.0.1:25585] 
+[14:42:12.463] [main/WARN] [mixin/]: Reference map 'dialog.refmap.json' for dialog.mixins.json could not be read. If this is a development environment you can ignore this message 
+[14:42:12.966] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3). 
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[14:42:14] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 229 Datafixer optimizations took 340 milliseconds
+[14:42:19] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/D:/Ad_Astra/run/independent-server/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23185!/assets/.mcassetsroot' uses unexpected schema
+[14:42:19] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/D:/Ad_Astra/run/independent-server/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23185!/data/.mcassetsroot' uses unexpected schema
+[14:42:19] [Render thread/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[14:42:19] [Render thread/INFO] [minecraft/Minecraft]: Setting user: ExpressOne
+[14:42:19] [Render thread/ERROR] [minecraft/Options]: Error parsing option value 4 for option Simulation Distance: Value 4 outside of range [5:33]
+[14:42:19] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.3+5
+[14:42:19] [modloading-worker-0/INFO] [common_storage_lib/]: Common Storage Library Initialized
+[14:42:19] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.236, for MC 1.21.1
+[14:42:24] [Download-1/WARN] [mojang/YggdrasilMinecraftSessionService]: Couldn't look up profile properties for cd1eb3f5-ba2a-3d88-8db2-25c8d3751c9a
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://sessionserver.mojang.com/session/minecraft/profile/cd1eb3f5ba2a3d888db225c8d3751c9a?unsigned=false due to Read timed out
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:108) ~[authlib-6.0.54.jar%2399!/:?] {}
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:57) ~[authlib-6.0.54.jar%2399!/:?] {}
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService.fetchProfileUncached(YggdrasilMinecraftSessionService.java:201) ~[authlib-6.0.54.jar%2399!/:?] {}
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService.fetchProfile(YggdrasilMinecraftSessionService.java:171) ~[authlib-6.0.54.jar%2399!/:?] {}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.lambda$new$1(Minecraft.java:426) ~[client-1.21.1-20240808.144430-srg.jar%23185!/:?] {re:mixin,pl:runtimedistcleaner:A,re:classloading,pl:mixin:A,pl:runtimedistcleaner:A}
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?] {}
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?] {}
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?] {}
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?] {}
+Caused by: java.net.SocketTimeoutException: Read timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:278) ~[?:?] {}
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:304) ~[?:?] {}
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346) ~[?:?] {}
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796) ~[?:?] {}
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketInputRecord.decode(SSLSocketInputRecord.java:160) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:111) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1505) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1420) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:455) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:426) ~[?:?] {}
+	at java.base/sun.net.www.protocol.https.HttpsClient.afterConnect(HttpsClient.java:593) ~[?:?] {}
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:190) ~[?:?] {}
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1707) ~[?:?] {}
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1632) ~[?:?] {}
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:531) ~[?:?] {}
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:307) ~[?:?] {}
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:84) ~[authlib-6.0.54.jar%2399!/:?] {}
+	... 8 more
+[14:42:24] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to Read timed out
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:108) ~[authlib-6.0.54.jar%2399!/:?] {}
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:57) ~[authlib-6.0.54.jar%2399!/:?] {}
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:114) ~[authlib-6.0.54.jar%2399!/:?] {}
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo$1.run(YggdrasilServicesKeyInfo.java:89) ~[authlib-6.0.54.jar%2399!/:?] {}
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?] {}
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?] {}
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[?:?] {}
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?] {}
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?] {}
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?] {}
+Caused by: java.net.SocketTimeoutException: Read timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:278) ~[?:?] {}
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:304) ~[?:?] {}
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346) ~[?:?] {}
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796) ~[?:?] {}
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketInputRecord.decode(SSLSocketInputRecord.java:160) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:111) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1505) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1420) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:455) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:426) ~[?:?] {}
+	at java.base/sun.net.www.protocol.https.HttpsClient.afterConnect(HttpsClient.java:593) ~[?:?] {}
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:190) ~[?:?] {}
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1707) ~[?:?] {}
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1632) ~[?:?] {}
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:531) ~[?:?] {}
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:307) ~[?:?] {}
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:84) ~[authlib-6.0.54.jar%2399!/:?] {}
+	... 9 more
+[14:42:27] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources, mod/dialog, mod/resourcefulconfig, mod/common_storage_lib, mod/resourcefullib, mod/express_checks, mod/common_storage_lib_data, mod/common_storage_lib_lookup, mod/neoforge, mod/common_storage_lib_resources, mod/ad_astra, mod/adastra_starrail
+[14:42:27] [Worker-Main-1/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.1.05.hex, loading
+[14:42:27] [Worker-Main-11/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-15.1.05.hex, loading
+[14:42:29] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play
+[14:42:29] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[14:42:29] [Render thread/INFO] [mojang/Library]: OpenAL initialized on device OpenAL Soft on FxSound Speakers (FxSound Audio Enhancer)
+[14:42:29] [Render thread/INFO] [minecraft/SoundEngine]: Sound engine started
+[14:42:30] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x4 minecraft:textures/atlas/blocks.png-atlas
+[14:42:30] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[14:42:30] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[14:42:30] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[14:42:30] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[14:42:30] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[14:42:30] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[14:42:30] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[14:42:30] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[14:42:30] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[14:42:30] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[14:42:30] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[14:42:30] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[14:42:30] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[14:42:30] [Render thread/WARN] [minecraft/ShaderInstance]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[14:42:30] [Render thread/INFO] [ne.ne.ne.cl.en.an.js.AnimationLoader/]: Loaded 0 entity animations
+[14:42:30] [Render thread/INFO] [minecraft/ConnectScreen]: Connecting to 127.0.0.1, 25585
+[14:42:37] [Render thread/WARN] [minecraft/ClientPacketListener]: Ignoring chat session from ExpressOne due to missing Services public key
+[14:42:37] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 2 advancements
+[14:42:37] [Render thread/INFO] [de.ad.ch.CheckClient/]: EXPRESS_CLIENT PASS loaded ExpressOne
+[14:42:39] [Render thread/INFO] [de.ad.ch.CheckClient/]: EXPRESS_CLIENT PASS source door used
+[14:42:40] [Render thread/INFO] [de.ad.ch.CheckClient/]: EXPRESS_CLIENT phase=2 screen=world player=(8.5, 65.0, 3.5)
+libpng warning: iCCP: known incorrect sRGB profile
+[14:42:50] [Render thread/INFO] [de.ad.ch.CheckClient/]: EXPRESS_CLIENT phase=2 screen=world player=(7.656678970924092, 65.0, 7.545372224317562)
+[14:43:00] [Render thread/INFO] [de.ad.ch.CheckClient/]: EXPRESS_CLIENT phase=2 screen=world player=(12.271156800008205, 65.0, 7.175835466253316)
+[14:43:10] [Render thread/INFO] [de.ad.ch.CheckClient/]: EXPRESS_CLIENT phase=2 screen=world player=(12.271156800008205, 65.0, 7.175835466253316)
+[14:43:20] [Render thread/INFO] [de.ad.ch.CheckClient/]: EXPRESS_CLIENT phase=2 screen=world player=(12.271156800008205, 65.0, 7.175835466253316)
+[14:43:30] [Render thread/INFO] [de.ad.ch.CheckClient/]: EXPRESS_CLIENT phase=2 screen=world player=(12.271156800008205, 65.0, 7.175835466253316)
+[14:43:32] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] ExpressTwoº”»Î¡À”Œœ∑
+[14:43:32] [Render thread/WARN] [minecraft/ClientPacketListener]: Ignoring chat session from ExpressTwo due to missing Services public key
+[14:43:34] [Render thread/INFO] [de.ad.ch.CheckClient/]: EXPRESS_CLIENT PASS arrived in shared train in adventure
+[14:43:35] [Render thread/INFO] [de.ad.ch.CheckClient/]: EXPRESS_CLIENT PASS interacted with Pom-Pom
+[14:43:35] [IO-Worker-1/INFO] [de.ad.ch.CheckClient/]: “—Ω´ΩÿÕº±£¥ÊŒ™train.png
+[14:43:36] [Render thread/INFO] [de.ad.ch.CheckClient/]: EXPRESS_CLIENT PASS selected dialogue option
+[14:43:36] [IO-Worker-1/INFO] [de.ad.ch.CheckClient/]: “—Ω´ΩÿÕº±£¥ÊŒ™dialogue.png
+[14:43:37] [Render thread/INFO] [de.ad.ch.CheckClient/]: EXPRESS_CLIENT PASS branch reply received
+[14:43:38] [Render thread/INFO] [de.ad.ch.CheckClient/]: EXPRESS_CLIENT PASS return door used
+[14:43:39] [Render thread/INFO] [de.ad.ch.CheckClient/]: EXPRESS_CLIENT PASS personal origin and game mode restored
+[14:43:39] [Render thread/INFO] [de.ad.ch.CheckClient/]: EXPRESS_CLIENT COMPLETE ExpressOne
+[14:43:39] [Render thread/INFO] [minecraft/Minecraft]: Stopping!

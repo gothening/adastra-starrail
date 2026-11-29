@@ -1,0 +1,43 @@
+[10:36:23.896] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.neoForgeVersion, 21.1.236, --fml.fmlVersion, 4.0.43, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --nogui] 
+[10:36:23.899] [main/INFO] [Launcher/MODLAUNCHER]: JVM identified as Oracle Corporation Java HotSpot(TM) 64-Bit Server VM 21.0.3+7-LTS-152 
+[10:36:23.901] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.3 by Oracle Corporation; OS Windows 11 arch amd64 version 10.0 
+[10:36:24.062] [main/INFO] [loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver 
+[10:36:24.132] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/D:/Ad_Astra/run/server/libraries/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar%2373!/ Service=ModLauncher Env=SERVER 
+[10:36:24.364] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "server-1.21.1-20240808.144430-srg.jar" [locator: production server provider +net.neoforged:neoforge:21.1.236:server] 
+[10:36:24.382] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.236-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[libraries\net\neoforged\neoforge\21.1.236\neoforge-21.1.236-universal.jar]], reader: mod manifest] 
+[10:36:24.392] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "adastra-1.21.1-1.16.26-neoforge.jar" [locator: {mods folder locator at D:\Ad_Astra\run\server\mods}, reader: mod manifest] 
+[10:36:24.399] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "adastra_starrail-0.1.0-dev.jar" [locator: {mods folder locator at D:\Ad_Astra\run\server\mods}, reader: mod manifest] 
+[10:36:24.404] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "common-storage-lib-neoforge-1.21.1-0.0.10.jar" [locator: {mods folder locator at D:\Ad_Astra\run\server\mods}, reader: mod manifest] 
+[10:36:24.408] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "resourcefulconfig-neoforge-1.21-3.0.11.jar" [locator: {mods folder locator at D:\Ad_Astra\run\server\mods}, reader: mod manifest] 
+[10:36:24.413] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "resourcefullib-neoforge-1.21-3.0.12.jar" [locator: {mods folder locator at D:\Ad_Astra\run\server\mods}, reader: mod manifest] 
+[10:36:24.418] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "VNDialog-1.0.6-1.21.1.jar" [locator: {mods folder locator at D:\Ad_Astra\run\server\mods}, reader: mod manifest] 
+[10:36:24.517] [main/INFO] [loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 8 dependencies adding them to mods collection 
+[10:36:24.517] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.3.jar" [parent: neoforge-21.1.236-universal.jar, locator: jarinjar, reader: mod manifest] 
+[10:36:24.517] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "yabn-1.0.3.jar" [parent: resourcefullib-neoforge-1.21-3.0.12.jar, locator: jarinjar] 
+[10:36:24.518] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "bytecodecs-1.1.2.jar" [parent: resourcefullib-neoforge-1.21-3.0.12.jar, locator: jarinjar] 
+[10:36:24.518] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "jlayer-1.0.1.jar" [parent: adastra-1.21.1-1.16.26-neoforge.jar, locator: jarinjar] 
+[10:36:24.518] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "common-storage-lib-data-neoforge-1.21.1-0.0.10.jar" [parent: common-storage-lib-neoforge-1.21.1-0.0.10.jar, locator: jarinjar, reader: mod manifest] 
+[10:36:24.518] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "common-storage-lib-lookup-neoforge-1.21.1-0.0.10.jar" [parent: common-storage-lib-neoforge-1.21.1-0.0.10.jar, locator: jarinjar, reader: mod manifest] 
+[10:36:24.518] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "common-storage-lib-resources-neoforge-1.21.1-0.0.10.jar" [parent: common-storage-lib-neoforge-1.21.1-0.0.10.jar, locator: jarinjar, reader: mod manifest] 
+[10:36:24.518] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.236.jar" [parent: neoforge-21.1.236-universal.jar, locator: jarinjar, reader: mod manifest] 
+[10:36:24.520] [main/INFO] [loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Ad Astra 1.16.26 (ad_astra)
+		Ad Astra：星穹铁道 0.1.0-dev (adastra_starrail)
+		Common Storage Lib: Core 0.0.10 (common_storage_lib)
+		Common Storage Lib: Data 0.0.10 (common_storage_lib_data)
+		Common Storage Lib: Lookup 0.0.10 (common_storage_lib_lookup)
+		Common Storage Lib: Resources 0.0.10 (common_storage_lib_resources)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.236 (neoforge)
+		Resourceful Lib 3.0.12 (resourcefullib)
+		Resourcefulconfig 3.0.11 (resourcefulconfig)
+		VNDialog 1.0.6-1.21.1 (dialog) 
+[10:36:25.047] [main/INFO] [mixin/]: Compatibility level set to JAVA_21 
+[10:36:25.059] [main/INFO] [LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [--nogui] 
+[10:36:33.126] [main/WARN] [mixin/]: Reference map 'dialog.refmap.json' for dialog.mixins.json could not be read. If this is a development environment you can ignore this message 
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[10:36:33] [main/WARN] [minecraft/Eula]: Failed to load eula.txt
+[10:36:33] [main/INFO] [minecraft/Main]: You need to agree to the EULA in order to run the server. Go to eula.txt for more info.

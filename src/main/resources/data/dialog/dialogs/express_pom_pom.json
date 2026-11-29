@@ -1,0 +1,121 @@
+{
+  "id": "express_pom_pom",
+  "title": "帕姆",
+  "description": "可重复原创中文闲谈；无命令、任务、奖励或剧情状态",
+  "start": "start",
+  "entries": [
+    {
+      "id": "start",
+      "speaker": {
+        "text": "帕姆"
+      },
+      "text": {
+        "text": "欢迎乘坐列车，帕！鞋底有没有沾着月球尘土？"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "列车有什么规矩？"
+          },
+          "target": "topic_0"
+        },
+        {
+          "text": {
+            "text": "沙发可以坐吗？"
+          },
+          "target": "topic_1"
+        },
+        {
+          "text": {
+            "text": "怎么回到我的空间站？"
+          },
+          "target": "topic_2"
+        },
+        {
+          "text": {
+            "text": "先聊到这里。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "topic_0",
+      "speaker": {
+        "text": "帕姆"
+      },
+      "text": {
+        "text": "不破坏地板，不堵住走廊，不往沙发缝里塞圆石！尤其是最后一条，帕！"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "再聊一个话题。"
+          },
+          "target": "start"
+        },
+        {
+          "text": {
+            "text": "下次再聊。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "topic_1",
+      "speaker": {
+        "text": "帕姆"
+      },
+      "text": {
+        "text": "当然！右键沙发就好，想站起来时按潜行键。请不要把它当成储物箱，帕。"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "再聊一个话题。"
+          },
+          "target": "start"
+        },
+        {
+          "text": {
+            "text": "下次再聊。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "topic_2",
+      "speaker": {
+        "text": "帕姆"
+      },
+      "text": {
+        "text": "使用进来时那扇列车门。每位乘客的返回记录各自保管，帕姆不会把你送到别人的站里。"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "再聊一个话题。"
+          },
+          "target": "start"
+        },
+        {
+          "text": {
+            "text": "下次再聊。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "goodbye",
+      "speaker": {
+        "text": "帕姆"
+      },
+      "text": {
+        "text": "愿你的下一段旅程平安顺利。"
+      }
+    }
+  ]
+}

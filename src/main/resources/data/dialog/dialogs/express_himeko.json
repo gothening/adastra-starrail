@@ -1,0 +1,121 @@
+{
+  "id": "express_himeko",
+  "title": "姬子",
+  "description": "可重复原创中文闲谈；无命令、任务、奖励或剧情状态",
+  "start": "start",
+  "entries": [
+    {
+      "id": "start",
+      "speaker": {
+        "text": "姬子"
+      },
+      "text": {
+        "text": "欢迎上车。咖啡刚煮好——放心，这杯没有用熔岩加热。"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "列车为什么停在空间站？"
+          },
+          "target": "topic_0"
+        },
+        {
+          "text": {
+            "text": "有什么建造建议？"
+          },
+          "target": "topic_1"
+        },
+        {
+          "text": {
+            "text": "咖啡真的能喝吗？"
+          },
+          "target": "topic_2"
+        },
+        {
+          "text": {
+            "text": "先聊到这里。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "topic_0",
+      "speaker": {
+        "text": "姬子"
+      },
+      "text": {
+        "text": "偶尔停下来也很好。窗外的星海值得慢慢看，空间站也需要一位细心的主人。"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "再聊一个话题。"
+          },
+          "target": "start"
+        },
+        {
+          "text": {
+            "text": "下次再聊。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "topic_1",
+      "speaker": {
+        "text": "姬子"
+      },
+      "text": {
+        "text": "先留出走廊和照明，再考虑装饰。再漂亮的大厅，若被箱子堵住，也会让旅途变得局促。"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "再聊一个话题。"
+          },
+          "target": "start"
+        },
+        {
+          "text": {
+            "text": "下次再聊。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "topic_2",
+      "speaker": {
+        "text": "姬子"
+      },
+      "text": {
+        "text": "当然可以想象它的香气。至于苦味，你可以把它当作第一次被苦力怕炸掉屋顶的回忆。"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "再聊一个话题。"
+          },
+          "target": "start"
+        },
+        {
+          "text": {
+            "text": "下次再聊。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "goodbye",
+      "speaker": {
+        "text": "姬子"
+      },
+      "text": {
+        "text": "愿你的下一段旅程平安顺利。"
+      }
+    }
+  ]
+}

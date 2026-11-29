@@ -1,0 +1,121 @@
+{
+  "id": "express_march_7th",
+  "title": "三月七",
+  "description": "可重复原创中文闲谈；无命令、任务、奖励或剧情状态",
+  "start": "start",
+  "entries": [
+    {
+      "id": "start",
+      "speaker": {
+        "text": "三月七"
+      },
+      "text": {
+        "text": "快看窗外！要是能把这一整片星空装进相册就好了！"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "帮我找个拍照角度。"
+          },
+          "target": "topic_0"
+        },
+        {
+          "text": {
+            "text": "我的房子又被炸了。"
+          },
+          "target": "topic_1"
+        },
+        {
+          "text": {
+            "text": "一起聊聊旅行吧。"
+          },
+          "target": "topic_2"
+        },
+        {
+          "text": {
+            "text": "先聊到这里。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "topic_0",
+      "speaker": {
+        "text": "三月七"
+      },
+      "text": {
+        "text": "站到窗边一点点——别贴着玻璃！让列车的灯光落在侧面，星星就像背景里的小火把。"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "再聊一个话题。"
+          },
+          "target": "start"
+        },
+        {
+          "text": {
+            "text": "下次再聊。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "topic_1",
+      "speaker": {
+        "text": "三月七"
+      },
+      "text": {
+        "text": "先抱抱你！再把院子照亮，给苦力怕留一块“禁止入内”的牌子。虽然它可能不识字。"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "再聊一个话题。"
+          },
+          "target": "start"
+        },
+        {
+          "text": {
+            "text": "下次再聊。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "topic_2",
+      "speaker": {
+        "text": "三月七"
+      },
+      "text": {
+        "text": "我最喜欢出发前那一刻：背包刚整理好，地图上还有好多空白。每一页都等着新故事呢！"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "再聊一个话题。"
+          },
+          "target": "start"
+        },
+        {
+          "text": {
+            "text": "下次再聊。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "goodbye",
+      "speaker": {
+        "text": "三月七"
+      },
+      "text": {
+        "text": "愿你的下一段旅程平安顺利。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3061 @@
+Classfile jar:file:///D:/Downloads/[VN�Ի�������]%20VNDialog-1.0.6-1.21.1.jar!/top/yourzi/dialog/model/DialogSequence.class
+  Last modified 2025��6��5��; size 2660 bytes
+  SHA-256 checksum 1ae33dc3838493100648ab81d466fdbf2f0f84c04d14a2bb3b16829ee0b12966
+  Compiled from "DialogSequence.java"
+public class top.yourzi.dialog.model.DialogSequence
+  minor version: 0
+  major version: 65
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #8                          // top/yourzi/dialog/model/DialogSequence
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 5, methods: 14, attributes: 1
+Constant pool:
+   #1 = Methodref          #2.#3          // java/lang/Object."<init>":()V
+   #2 = Class              #4             // java/lang/Object
+   #3 = NameAndType        #5:#6          // "<init>":()V
+   #4 = Utf8               java/lang/Object
+   #5 = Utf8               <init>
+   #6 = Utf8               ()V
+   #7 = Fieldref           #8.#9          // top/yourzi/dialog/model/DialogSequence.id:Ljava/lang/String;
+   #8 = Class              #10            // top/yourzi/dialog/model/DialogSequence
+   #9 = NameAndType        #11:#12        // id:Ljava/lang/String;
+  #10 = Utf8               top/yourzi/dialog/model/DialogSequence
+  #11 = Utf8               id
+  #12 = Utf8               Ljava/lang/String;
+  #13 = Fieldref           #8.#14         // top/yourzi/dialog/model/DialogSequence.title:Ljava/lang/String;
+  #14 = NameAndType        #15:#12        // title:Ljava/lang/String;
+  #15 = Utf8               title
+  #16 = Fieldref           #8.#17         // top/yourzi/dialog/model/DialogSequence.description:Ljava/lang/String;
+  #17 = NameAndType        #18:#12        // description:Ljava/lang/String;
+  #18 = Utf8               description
+  #19 = Fieldref           #8.#20         // top/yourzi/dialog/model/DialogSequence.entries:[Ltop/yourzi/dialog/model/DialogEntry;
+  #20 = NameAndType        #21:#22        // entries:[Ltop/yourzi/dialog/model/DialogEntry;
+  #21 = Utf8               entries
+  #22 = Utf8               [Ltop/yourzi/dialog/model/DialogEntry;
+  #23 = Fieldref           #8.#24         // top/yourzi/dialog/model/DialogSequence.startId:Ljava/lang/String;
+  #24 = NameAndType        #25:#12        // startId:Ljava/lang/String;
+  #25 = Utf8               startId
+  #26 = Methodref          #27.#28        // java/lang/String.isEmpty:()Z
+  #27 = Class              #29            // java/lang/String
+  #28 = NameAndType        #30:#31        // isEmpty:()Z
+  #29 = Utf8               java/lang/String
+  #30 = Utf8               isEmpty
+  #31 = Utf8               ()Z
+  #32 = Methodref          #33.#34        // top/yourzi/dialog/model/DialogEntry.getId:()Ljava/lang/String;
+  #33 = Class              #35            // top/yourzi/dialog/model/DialogEntry
+  #34 = NameAndType        #36:#37        // getId:()Ljava/lang/String;
+  #35 = Utf8               top/yourzi/dialog/model/DialogEntry
+  #36 = Utf8               getId
+  #37 = Utf8               ()Ljava/lang/String;
+  #38 = Methodref          #27.#39        // java/lang/String.equals:(Ljava/lang/Object;)Z
+  #39 = NameAndType        #40:#41        // equals:(Ljava/lang/Object;)Z
+  #40 = Utf8               equals
+  #41 = Utf8               (Ljava/lang/Object;)Z
+  #42 = Methodref          #33.#43        // top/yourzi/dialog/model/DialogEntry.getNextId:()Ljava/lang/String;
+  #43 = NameAndType        #44:#37        // getNextId:()Ljava/lang/String;
+  #44 = Utf8               getNextId
+  #45 = Methodref          #8.#46         // top/yourzi/dialog/model/DialogSequence.findEntryById:(Ljava/lang/String;)Ltop/yourzi/dialog/model/DialogEntry;
+  #46 = NameAndType        #47:#48        // findEntryById:(Ljava/lang/String;)Ltop/yourzi/dialog/model/DialogEntry;
+  #47 = Utf8               findEntryById
+  #48 = Utf8               (Ljava/lang/String;)Ltop/yourzi/dialog/model/DialogEntry;
+  #49 = Utf8               RuntimeVisibleAnnotations
+  #50 = Utf8               Lcom/google/gson/annotations/SerializedName;
+  #51 = Utf8               value
+  #52 = Utf8               start
+  #53 = Utf8               Code
+  #54 = Utf8               LineNumberTable
+  #55 = Utf8               LocalVariableTable
+  #56 = Utf8               this
+  #57 = Utf8               Ltop/yourzi/dialog/model/DialogSequence;
+  #58 = Utf8               setId
+  #59 = Utf8               (Ljava/lang/String;)V
+  #60 = Utf8               getTitle
+  #61 = Utf8               setTitle
+  #62 = Utf8               getDescription
+  #63 = Utf8               setDescription
+  #64 = Utf8               getEntries
+  #65 = Utf8               ()[Ltop/yourzi/dialog/model/DialogEntry;
+  #66 = Utf8               setEntries
+  #67 = Utf8               ([Ltop/yourzi/dialog/model/DialogEntry;)V
+  #68 = Utf8               getStartId
+  #69 = Utf8               setStartId
+  #70 = Utf8               getFirstEntry
+  #71 = Utf8               ()Ltop/yourzi/dialog/model/DialogEntry;
+  #72 = Utf8               entry
+  #73 = Utf8               Ltop/yourzi/dialog/model/DialogEntry;
+  #74 = Utf8               StackMapTable
+  #75 = Class              #22            // "[Ltop/yourzi/dialog/model/DialogEntry;"
+  #76 = Utf8               getNextEntry
+  #77 = Utf8               (Ltop/yourzi/dialog/model/DialogEntry;)Ltop/yourzi/dialog/model/DialogEntry;
+  #78 = Utf8               i
+  #79 = Utf8               I
+  #80 = Utf8               currentEntry
+  #81 = Utf8               SourceFile
+  #82 = Utf8               DialogSequence.java
+{
+  private java.lang.String id;
+    descriptor: Ljava/lang/String;
+    flags: (0x0002) ACC_PRIVATE
+
+  private java.lang.String title;
+    descriptor: Ljava/lang/String;
+    flags: (0x0002) ACC_PRIVATE
+
+  private java.lang.String description;
+    descriptor: Ljava/lang/String;
+    flags: (0x0002) ACC_PRIVATE
+
+  private top.yourzi.dialog.model.DialogEntry[] entries;
+    descriptor: [Ltop/yourzi/dialog/model/DialogEntry;
+    flags: (0x0002) ACC_PRIVATE
+
+  private java.lang.String startId;
+    descriptor: Ljava/lang/String;
+    flags: (0x0002) ACC_PRIVATE
+    RuntimeVisibleAnnotations:
+      0: #50(#51=s#52)
+        com.google.gson.annotations.SerializedName(
+          value="start"
+        )
+
+  public top.yourzi.dialog.model.DialogSequence();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 21: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogSequence;
+
+  public java.lang.String getId();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #7                  // Field id:Ljava/lang/String;
+         4: areturn
+      LineNumberTable:
+        line 24: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogSequence;
+
+  public void setId(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #7                  // Field id:Ljava/lang/String;
+         5: return
+      LineNumberTable:
+        line 28: 0
+        line 29: 5
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogSequence;
+            0       6     1    id   Ljava/lang/String;
+
+  public java.lang.String getTitle();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #13                 // Field title:Ljava/lang/String;
+         4: areturn
+      LineNumberTable:
+        line 32: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogSequence;
+
+  public void setTitle(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #13                 // Field title:Ljava/lang/String;
+         5: return
+      LineNumberTable:
+        line 36: 0
+        line 37: 5
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogSequence;
+            0       6     1 title   Ljava/lang/String;
+
+  public java.lang.String getDescription();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #16                 // Field description:Ljava/lang/String;
+         4: areturn
+      LineNumberTable:
+        line 40: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogSequence;
+
+  public void setDescription(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #16                 // Field description:Ljava/lang/String;
+         5: return
+      LineNumberTable:
+        line 44: 0
+        line 45: 5
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogSequence;
+            0       6     1 description   Ljava/lang/String;
+
+  public top.yourzi.dialog.model.DialogEntry[] getEntries();
+    descriptor: ()[Ltop/yourzi/dialog/model/DialogEntry;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #19                 // Field entries:[Ltop/yourzi/dialog/model/DialogEntry;
+         4: areturn
+      LineNumberTable:
+        line 48: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogSequence;
+
+  public void setEntries(top.yourzi.dialog.model.DialogEntry[]);
+    descriptor: ([Ltop/yourzi/dialog/model/DialogEntry;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #19                 // Field entries:[Ltop/yourzi/dialog/model/DialogEntry;
+         5: return
+      LineNumberTable:
+        line 52: 0
+        line 53: 5
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogSequence;
+            0       6     1 entries   [Ltop/yourzi/dialog/model/DialogEntry;
+
+  public java.lang.String getStartId();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #23                 // Field startId:Ljava/lang/String;
+         4: areturn
+      LineNumberTable:
+        line 56: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogSequence;
+
+  public void setStartId(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #23                 // Field startId:Ljava/lang/String;
+         5: return
+      LineNumberTable:
+        line 60: 0
+        line 61: 5
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogSequence;
+            0       6     1 startId   Ljava/lang/String;
+
+  public top.yourzi.dialog.model.DialogEntry getFirstEntry();
+    descriptor: ()Ltop/yourzi/dialog/model/DialogEntry;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=5, args_size=1
+         0: aload_0
+         1: getfield      #19                 // Field entries:[Ltop/yourzi/dialog/model/DialogEntry;
+         4: ifnull        15
+         7: aload_0
+         8: getfield      #19                 // Field entries:[Ltop/yourzi/dialog/model/DialogEntry;
+        11: arraylength
+        12: ifne          17
+        15: aconst_null
+        16: areturn
+        17: aload_0
+        18: getfield      #23                 // Field startId:Ljava/lang/String;
+        21: ifnull        78
+        24: aload_0
+        25: getfield      #23                 // Field startId:Ljava/lang/String;
+        28: invokevirtual #26                 // Method java/lang/String.isEmpty:()Z
+        31: ifne          78
+        34: aload_0
+        35: getfield      #19                 // Field entries:[Ltop/yourzi/dialog/model/DialogEntry;
+        38: astore_1
+        39: aload_1
+        40: arraylength
+        41: istore_2
+        42: iconst_0
+        43: istore_3
+        44: iload_3
+        45: iload_2
+        46: if_icmpge     78
+        49: aload_1
+        50: iload_3
+        51: aaload
+        52: astore        4
+        54: aload_0
+        55: getfield      #23                 // Field startId:Ljava/lang/String;
+        58: aload         4
+        60: invokevirtual #32                 // Method top/yourzi/dialog/model/DialogEntry.getId:()Ljava/lang/String;
+        63: invokevirtual #38                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+        66: ifeq          72
+        69: aload         4
+        71: areturn
+        72: iinc          3, 1
+        75: goto          44
+        78: aload_0
+        79: getfield      #19                 // Field entries:[Ltop/yourzi/dialog/model/DialogEntry;
+        82: iconst_0
+        83: aaload
+        84: areturn
+      LineNumberTable:
+        line 68: 0
+        line 69: 15
+        line 72: 17
+        line 73: 34
+        line 74: 54
+        line 75: 69
+        line 73: 72
+        line 80: 78
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           54      18     4 entry   Ltop/yourzi/dialog/model/DialogEntry;
+            0      85     0  this   Ltop/yourzi/dialog/model/DialogSequence;
+      StackMapTable: number_of_entries = 5
+        frame_type = 15 /* same */
+        frame_type = 1 /* same */
+        frame_type = 254 /* append */
+          offset_delta = 26
+          locals = [ class "[Ltop/yourzi/dialog/model/DialogEntry;", int, int ]
+        frame_type = 27 /* same */
+        frame_type = 248 /* chop */
+          offset_delta = 5
+
+  public top.yourzi.dialog.model.DialogEntry findEntryById(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ltop/yourzi/dialog/model/DialogEntry;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=6, args_size=2
+         0: aload_1
+         1: ifnull        18
+         4: aload_1
+         5: invokevirtual #26                 // Method java/lang/String.isEmpty:()Z
+         8: ifne          18
+        11: aload_0
+        12: getfield      #19                 // Field entries:[Ltop/yourzi/dialog/model/DialogEntry;
+        15: ifnonnull     20
+        18: aconst_null
+        19: areturn
+        20: aload_0
+        21: getfield      #19                 // Field entries:[Ltop/yourzi/dialog/model/DialogEntry;
+        24: astore_2
+        25: aload_2
+        26: arraylength
+        27: istore_3
+        28: iconst_0
+        29: istore        4
+        31: iload         4
+        33: iload_3
+        34: if_icmpge     64
+        37: aload_2
+        38: iload         4
+        40: aaload
+        41: astore        5
+        43: aload_1
+        44: aload         5
+        46: invokevirtual #32                 // Method top/yourzi/dialog/model/DialogEntry.getId:()Ljava/lang/String;
+        49: invokevirtual #38                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+        52: ifeq          58
+        55: aload         5
+        57: areturn
+        58: iinc          4, 1
+        61: goto          31
+        64: aconst_null
+        65: areturn
+      LineNumberTable:
+        line 89: 0
+        line 90: 18
+        line 93: 20
+        line 94: 43
+        line 95: 55
+        line 93: 58
+        line 99: 64
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           43      15     5 entry   Ltop/yourzi/dialog/model/DialogEntry;
+            0      66     0  this   Ltop/yourzi/dialog/model/DialogSequence;
+            0      66     1    id   Ljava/lang/String;
+      StackMapTable: number_of_entries = 5
+        frame_type = 18 /* same */
+        frame_type = 1 /* same */
+        frame_type = 254 /* append */
+          offset_delta = 10
+          locals = [ class "[Ltop/yourzi/dialog/model/DialogEntry;", int, int ]
+        frame_type = 26 /* same */
+        frame_type = 248 /* chop */
+          offset_delta = 5
+
+  public top.yourzi.dialog.model.DialogEntry getNextEntry(top.yourzi.dialog.model.DialogEntry);
+    descriptor: (Ltop/yourzi/dialog/model/DialogEntry;)Ltop/yourzi/dialog/model/DialogEntry;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=3, locals=3, args_size=2
+         0: aload_1
+         1: ifnull        19
+         4: aload_0
+         5: getfield      #19                 // Field entries:[Ltop/yourzi/dialog/model/DialogEntry;
+         8: ifnull        19
+        11: aload_0
+        12: getfield      #19                 // Field entries:[Ltop/yourzi/dialog/model/DialogEntry;
+        15: arraylength
+        16: ifne          21
+        19: aconst_null
+        20: areturn
+        21: aload_1
+        22: invokevirtual #42                 // Method top/yourzi/dialog/model/DialogEntry.getNextId:()Ljava/lang/String;
+        25: ifnull        47
+        28: aload_1
+        29: invokevirtual #42                 // Method top/yourzi/dialog/model/DialogEntry.getNextId:()Ljava/lang/String;
+        32: invokevirtual #26                 // Method java/lang/String.isEmpty:()Z
+        35: ifne          47
+        38: aload_0
+        39: aload_1
+        40: invokevirtual #42                 // Method top/yourzi/dialog/model/DialogEntry.getNextId:()Ljava/lang/String;
+        43: invokevirtual #45                 // Method findEntryById:(Ljava/lang/String;)Ltop/yourzi/dialog/model/DialogEntry;
+        46: areturn
+        47: iconst_0
+        48: istore_2
+        49: iload_2
+        50: aload_0
+        51: getfield      #19                 // Field entries:[Ltop/yourzi/dialog/model/DialogEntry;
+        54: arraylength
+        55: iconst_1
+        56: isub
+        57: if_icmpge     85
+        60: aload_0
+        61: getfield      #19                 // Field entries:[Ltop/yourzi/dialog/model/DialogEntry;
+        64: iload_2
+        65: aaload
+        66: aload_1
+        67: if_acmpne     79
+        70: aload_0
+        71: getfield      #19                 // Field entries:[Ltop/yourzi/dialog/model/DialogEntry;
+        74: iload_2
+        75: iconst_1
+        76: iadd
+        77: aaload
+        78: areturn
+        79: iinc          2, 1
+        82: goto          49
+        85: aconst_null
+        86: areturn
+      LineNumberTable:
+        line 108: 0
+        line 109: 19
+        line 113: 21
+        line 114: 38
+        line 118: 47
+        line 119: 60
+        line 120: 70
+        line 118: 79
+        line 124: 85
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           49      36     2     i   I
+            0      87     0  this   Ltop/yourzi/dialog/model/DialogSequence;
+            0      87     1 currentEntry   Ltop/yourzi/dialog/model/DialogEntry;
+      StackMapTable: number_of_entries = 6
+        frame_type = 19 /* same */
+        frame_type = 1 /* same */
+        frame_type = 25 /* same */
+        frame_type = 252 /* append */
+          offset_delta = 1
+          locals = [ int ]
+        frame_type = 29 /* same */
+        frame_type = 250 /* chop */
+          offset_delta = 5
+}
+SourceFile: "DialogSequence.java"
+Classfile jar:file:///D:/Downloads/[VN�Ի�������]%20VNDialog-1.0.6-1.21.1.jar!/top/yourzi/dialog/model/DialogEntry.class
+  Last modified 2025��6��5��; size 11200 bytes
+  SHA-256 checksum 795652fb15f4d35f5ecc3c2641f34bc25089a295f66427c8a928ddda78f45639
+  Compiled from "DialogEntry.java"
+public class top.yourzi.dialog.model.DialogEntry
+  minor version: 0
+  major version: 65
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #34                         // top/yourzi/dialog/model/DialogEntry
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 11, methods: 31, attributes: 3
+Constant pool:
+    #1 = Methodref          #2.#3         // java/lang/Object."<init>":()V
+    #2 = Class              #4            // java/lang/Object
+    #3 = NameAndType        #5:#6         // "<init>":()V
+    #4 = Utf8               java/lang/Object
+    #5 = Utf8               <init>
+    #6 = Utf8               ()V
+    #7 = Methodref          #8.#9         // com/google/gson/JsonElement.isJsonNull:()Z
+    #8 = Class              #10           // com/google/gson/JsonElement
+    #9 = NameAndType        #11:#12       // isJsonNull:()Z
+   #10 = Utf8               com/google/gson/JsonElement
+   #11 = Utf8               isJsonNull
+   #12 = Utf8               ()Z
+   #13 = InterfaceMethodref #14.#15       // net/minecraft/network/chat/Component.empty:()Lnet/minecraft/network/chat/MutableComponent;
+   #14 = Class              #16           // net/minecraft/network/chat/Component
+   #15 = NameAndType        #17:#18       // empty:()Lnet/minecraft/network/chat/MutableComponent;
+   #16 = Utf8               net/minecraft/network/chat/Component
+   #17 = Utf8               empty
+   #18 = Utf8               ()Lnet/minecraft/network/chat/MutableComponent;
+   #19 = String             #20           //
+   #20 = Utf8
+   #21 = Methodref          #8.#22        // com/google/gson/JsonElement.isJsonObject:()Z
+   #22 = NameAndType        #23:#12       // isJsonObject:()Z
+   #23 = Utf8               isJsonObject
+   #24 = Methodref          #8.#25        // com/google/gson/JsonElement.getAsJsonObject:()Lcom/google/gson/JsonObject;
+   #25 = NameAndType        #26:#27       // getAsJsonObject:()Lcom/google/gson/JsonObject;
+   #26 = Utf8               getAsJsonObject
+   #27 = Utf8               ()Lcom/google/gson/JsonObject;
+   #28 = Methodref          #29.#30       // com/google/gson/JsonObject.deepCopy:()Lcom/google/gson/JsonObject;
+   #29 = Class              #31           // com/google/gson/JsonObject
+   #30 = NameAndType        #32:#27       // deepCopy:()Lcom/google/gson/JsonObject;
+   #31 = Utf8               com/google/gson/JsonObject
+   #32 = Utf8               deepCopy
+   #33 = Methodref          #34.#35       // top/yourzi/dialog/model/DialogEntry.performDeepPlaceholderReplace:(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Z
+   #34 = Class              #36           // top/yourzi/dialog/model/DialogEntry
+   #35 = NameAndType        #37:#38       // performDeepPlaceholderReplace:(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Z
+   #36 = Utf8               top/yourzi/dialog/model/DialogEntry
+   #37 = Utf8               performDeepPlaceholderReplace
+   #38 = Utf8               (Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Z
+   #39 = Methodref          #40.#41       // net/minecraft/network/chat/Component$Serializer.fromJson:(Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/MutableComponent;
+   #40 = Class              #42           // net/minecraft/network/chat/Component$Serializer
+   #41 = NameAndType        #43:#44       // fromJson:(Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/MutableComponent;
+   #42 = Utf8               net/minecraft/network/chat/Component$Serializer
+   #43 = Utf8               fromJson
+   #44 = Utf8               (Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/MutableComponent;
+   #45 = Class              #46           // com/google/gson/JsonSyntaxException
+   #46 = Utf8               com/google/gson/JsonSyntaxException
+   #47 = Methodref          #34.#48       // top/yourzi/dialog/model/DialogEntry.replaceTextInComponent:(Lnet/minecraft/network/chat/Component;Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+   #48 = NameAndType        #49:#50       // replaceTextInComponent:(Lnet/minecraft/network/chat/Component;Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+   #49 = Utf8               replaceTextInComponent
+   #50 = Utf8               (Lnet/minecraft/network/chat/Component;Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+   #51 = Methodref          #8.#52        // com/google/gson/JsonElement.isJsonArray:()Z
+   #52 = NameAndType        #53:#12       // isJsonArray:()Z
+   #53 = Utf8               isJsonArray
+   #54 = Methodref          #8.#55        // com/google/gson/JsonElement.getAsJsonArray:()Lcom/google/gson/JsonArray;
+   #55 = NameAndType        #56:#57       // getAsJsonArray:()Lcom/google/gson/JsonArray;
+   #56 = Utf8               getAsJsonArray
+   #57 = Utf8               ()Lcom/google/gson/JsonArray;
+   #58 = Methodref          #59.#60       // com/google/gson/JsonArray.iterator:()Ljava/util/Iterator;
+   #59 = Class              #61           // com/google/gson/JsonArray
+   #60 = NameAndType        #62:#63       // iterator:()Ljava/util/Iterator;
+   #61 = Utf8               com/google/gson/JsonArray
+   #62 = Utf8               iterator
+   #63 = Utf8               ()Ljava/util/Iterator;
+   #64 = InterfaceMethodref #65.#66       // java/util/Iterator.hasNext:()Z
+   #65 = Class              #67           // java/util/Iterator
+   #66 = NameAndType        #68:#12       // hasNext:()Z
+   #67 = Utf8               java/util/Iterator
+   #68 = Utf8               hasNext
+   #69 = InterfaceMethodref #65.#70       // java/util/Iterator.next:()Ljava/lang/Object;
+   #70 = NameAndType        #71:#72       // next:()Ljava/lang/Object;
+   #71 = Utf8               next
+   #72 = Utf8               ()Ljava/lang/Object;
+   #73 = Methodref          #34.#74       // top/yourzi/dialog/model/DialogEntry.placeHolderReplace:(Ljava/lang/String;Ljava/lang/String;Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/Component;
+   #74 = NameAndType        #75:#76       // placeHolderReplace:(Ljava/lang/String;Ljava/lang/String;Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/Component;
+   #75 = Utf8               placeHolderReplace
+   #76 = Utf8               (Ljava/lang/String;Ljava/lang/String;Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/Component;
+   #77 = Methodref          #78.#79       // net/minecraft/network/chat/MutableComponent.append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+   #78 = Class              #80           // net/minecraft/network/chat/MutableComponent
+   #79 = NameAndType        #81:#82       // append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+   #80 = Utf8               net/minecraft/network/chat/MutableComponent
+   #81 = Utf8               append
+   #82 = Utf8               (Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+   #83 = Methodref          #8.#84        // com/google/gson/JsonElement.isJsonPrimitive:()Z
+   #84 = NameAndType        #85:#12       // isJsonPrimitive:()Z
+   #85 = Utf8               isJsonPrimitive
+   #86 = Methodref          #8.#87        // com/google/gson/JsonElement.getAsJsonPrimitive:()Lcom/google/gson/JsonPrimitive;
+   #87 = NameAndType        #88:#89       // getAsJsonPrimitive:()Lcom/google/gson/JsonPrimitive;
+   #88 = Utf8               getAsJsonPrimitive
+   #89 = Utf8               ()Lcom/google/gson/JsonPrimitive;
+   #90 = Methodref          #91.#92       // com/google/gson/JsonPrimitive.isString:()Z
+   #91 = Class              #93           // com/google/gson/JsonPrimitive
+   #92 = NameAndType        #94:#12       // isString:()Z
+   #93 = Utf8               com/google/gson/JsonPrimitive
+   #94 = Utf8               isString
+   #95 = Methodref          #8.#96        // com/google/gson/JsonElement.getAsString:()Ljava/lang/String;
+   #96 = NameAndType        #97:#98       // getAsString:()Ljava/lang/String;
+   #97 = Utf8               getAsString
+   #98 = Utf8               ()Ljava/lang/String;
+   #99 = Methodref          #100.#101     // java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+  #100 = Class              #102          // java/lang/String
+  #101 = NameAndType        #103:#104     // replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+  #102 = Utf8               java/lang/String
+  #103 = Utf8               replace
+  #104 = Utf8               (Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+  #105 = InterfaceMethodref #14.#106      // net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+  #106 = NameAndType        #107:#108     // literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+  #107 = Utf8               literal
+  #108 = Utf8               (Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+  #109 = InterfaceMethodref #14.#110      // net/minecraft/network/chat/Component.getStyle:()Lnet/minecraft/network/chat/Style;
+  #110 = NameAndType        #111:#112     // getStyle:()Lnet/minecraft/network/chat/Style;
+  #111 = Utf8               getStyle
+  #112 = Utf8               ()Lnet/minecraft/network/chat/Style;
+  #113 = Methodref          #78.#114      // net/minecraft/network/chat/MutableComponent.setStyle:(Lnet/minecraft/network/chat/Style;)Lnet/minecraft/network/chat/MutableComponent;
+  #114 = NameAndType        #115:#116     // setStyle:(Lnet/minecraft/network/chat/Style;)Lnet/minecraft/network/chat/MutableComponent;
+  #115 = Utf8               setStyle
+  #116 = Utf8               (Lnet/minecraft/network/chat/Style;)Lnet/minecraft/network/chat/MutableComponent;
+  #117 = InvokeDynamic      #0:#118       // #0:accept:(Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;)Lnet/minecraft/network/chat/FormattedText$StyledContentConsumer;
+  #118 = NameAndType        #119:#120     // accept:(Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;)Lnet/minecraft/network/chat/FormattedText$StyledContentConsumer;
+  #119 = Utf8               accept
+  #120 = Utf8               (Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;)Lnet/minecraft/network/chat/FormattedText$StyledContentConsumer;
+  #121 = Fieldref           #122.#123     // net/minecraft/network/chat/Style.EMPTY:Lnet/minecraft/network/chat/Style;
+  #122 = Class              #124          // net/minecraft/network/chat/Style
+  #123 = NameAndType        #125:#126     // EMPTY:Lnet/minecraft/network/chat/Style;
+  #124 = Utf8               net/minecraft/network/chat/Style
+  #125 = Utf8               EMPTY
+  #126 = Utf8               Lnet/minecraft/network/chat/Style;
+  #127 = InterfaceMethodref #14.#128      // net/minecraft/network/chat/Component.visit:(Lnet/minecraft/network/chat/FormattedText$StyledContentConsumer;Lnet/minecraft/network/chat/Style;)Ljava/util/Optional;
+  #128 = NameAndType        #129:#130     // visit:(Lnet/minecraft/network/chat/FormattedText$StyledContentConsumer;Lnet/minecraft/network/chat/Style;)Ljava/util/Optional;
+  #129 = Utf8               visit
+  #130 = Utf8               (Lnet/minecraft/network/chat/FormattedText$StyledContentConsumer;Lnet/minecraft/network/chat/Style;)Ljava/util/Optional;
+  #131 = Class              #132          // java/util/ArrayList
+  #132 = Utf8               java/util/ArrayList
+  #133 = Methodref          #29.#134      // com/google/gson/JsonObject.entrySet:()Ljava/util/Set;
+  #134 = NameAndType        #135:#136     // entrySet:()Ljava/util/Set;
+  #135 = Utf8               entrySet
+  #136 = Utf8               ()Ljava/util/Set;
+  #137 = Methodref          #131.#138     // java/util/ArrayList."<init>":(Ljava/util/Collection;)V
+  #138 = NameAndType        #5:#139       // "<init>":(Ljava/util/Collection;)V
+  #139 = Utf8               (Ljava/util/Collection;)V
+  #140 = Methodref          #131.#60      // java/util/ArrayList.iterator:()Ljava/util/Iterator;
+  #141 = Class              #142          // java/util/Map$Entry
+  #142 = Utf8               java/util/Map$Entry
+  #143 = InterfaceMethodref #141.#144     // java/util/Map$Entry.getKey:()Ljava/lang/Object;
+  #144 = NameAndType        #145:#72      // getKey:()Ljava/lang/Object;
+  #145 = Utf8               getKey
+  #146 = InterfaceMethodref #141.#147     // java/util/Map$Entry.getValue:()Ljava/lang/Object;
+  #147 = NameAndType        #148:#72      // getValue:()Ljava/lang/Object;
+  #148 = Utf8               getValue
+  #149 = Methodref          #100.#150     // java/lang/String.equals:(Ljava/lang/Object;)Z
+  #150 = NameAndType        #151:#152     // equals:(Ljava/lang/Object;)Z
+  #151 = Utf8               equals
+  #152 = Utf8               (Ljava/lang/Object;)Z
+  #153 = Methodref          #29.#154      // com/google/gson/JsonObject.addProperty:(Ljava/lang/String;Ljava/lang/String;)V
+  #154 = NameAndType        #155:#156     // addProperty:(Ljava/lang/String;Ljava/lang/String;)V
+  #155 = Utf8               addProperty
+  #156 = Utf8               (Ljava/lang/String;Ljava/lang/String;)V
+  #157 = Methodref          #34.#158      // top/yourzi/dialog/model/DialogEntry.performDeepPlaceholderReplaceInArray:(Lcom/google/gson/JsonArray;Ljava/lang/String;Ljava/lang/String;)Z
+  #158 = NameAndType        #159:#160     // performDeepPlaceholderReplaceInArray:(Lcom/google/gson/JsonArray;Ljava/lang/String;Ljava/lang/String;)Z
+  #159 = Utf8               performDeepPlaceholderReplaceInArray
+  #160 = Utf8               (Lcom/google/gson/JsonArray;Ljava/lang/String;Ljava/lang/String;)Z
+  #161 = Methodref          #59.#162      // com/google/gson/JsonArray.size:()I
+  #162 = NameAndType        #163:#164     // size:()I
+  #163 = Utf8               size
+  #164 = Utf8               ()I
+  #165 = Methodref          #59.#166      // com/google/gson/JsonArray.get:(I)Lcom/google/gson/JsonElement;
+  #166 = NameAndType        #167:#168     // get:(I)Lcom/google/gson/JsonElement;
+  #167 = Utf8               get
+  #168 = Utf8               (I)Lcom/google/gson/JsonElement;
+  #169 = Methodref          #91.#170      // com/google/gson/JsonPrimitive."<init>":(Ljava/lang/String;)V
+  #170 = NameAndType        #5:#171       // "<init>":(Ljava/lang/String;)V
+  #171 = Utf8               (Ljava/lang/String;)V
+  #172 = Methodref          #59.#173      // com/google/gson/JsonArray.set:(ILcom/google/gson/JsonElement;)Lcom/google/gson/JsonElement;
+  #173 = NameAndType        #174:#175     // set:(ILcom/google/gson/JsonElement;)Lcom/google/gson/JsonElement;
+  #174 = Utf8               set
+  #175 = Utf8               (ILcom/google/gson/JsonElement;)Lcom/google/gson/JsonElement;
+  #176 = String             #177          // @i
+  #177 = Utf8               @i
+  #178 = Fieldref           #34.#179      // top/yourzi/dialog/model/DialogEntry.text:Lcom/google/gson/JsonElement;
+  #179 = NameAndType        #180:#181     // text:Lcom/google/gson/JsonElement;
+  #180 = Utf8               text
+  #181 = Utf8               Lcom/google/gson/JsonElement;
+  #182 = Fieldref           #34.#183      // top/yourzi/dialog/model/DialogEntry.speaker:Lcom/google/gson/JsonElement;
+  #183 = NameAndType        #184:#181     // speaker:Lcom/google/gson/JsonElement;
+  #184 = Utf8               speaker
+  #185 = Fieldref           #34.#186      // top/yourzi/dialog/model/DialogEntry.options:[Ltop/yourzi/dialog/model/DialogOption;
+  #186 = NameAndType        #187:#188     // options:[Ltop/yourzi/dialog/model/DialogOption;
+  #187 = Utf8               options
+  #188 = Utf8               [Ltop/yourzi/dialog/model/DialogOption;
+  #189 = Fieldref           #34.#190      // top/yourzi/dialog/model/DialogEntry.portraits:Ljava/util/List;
+  #190 = NameAndType        #191:#192     // portraits:Ljava/util/List;
+  #191 = Utf8               portraits
+  #192 = Utf8               Ljava/util/List;
+  #193 = Fieldref           #34.#194      // top/yourzi/dialog/model/DialogEntry.id:Ljava/lang/String;
+  #194 = NameAndType        #195:#196     // id:Ljava/lang/String;
+  #195 = Utf8               id
+  #196 = Utf8               Ljava/lang/String;
+  #197 = Fieldref           #34.#198      // top/yourzi/dialog/model/DialogEntry.nextId:Ljava/lang/String;
+  #198 = NameAndType        #199:#196     // nextId:Ljava/lang/String;
+  #199 = Utf8               nextId
+  #200 = Fieldref           #34.#201      // top/yourzi/dialog/model/DialogEntry.selectedOptionText:Ljava/lang/String;
+  #201 = NameAndType        #202:#196     // selectedOptionText:Ljava/lang/String;
+  #202 = Utf8               selectedOptionText
+  #203 = Fieldref           #34.#204      // top/yourzi/dialog/model/DialogEntry.command:Ljava/util/List;
+  #204 = NameAndType        #205:#192     // command:Ljava/util/List;
+  #205 = Utf8               command
+  #206 = Fieldref           #34.#207      // top/yourzi/dialog/model/DialogEntry.visibilityCommand:Ljava/lang/String;
+  #207 = NameAndType        #208:#196     // visibilityCommand:Ljava/lang/String;
+  #208 = Utf8               visibilityCommand
+  #209 = Fieldref           #34.#210      // top/yourzi/dialog/model/DialogEntry.displayItems:Ljava/util/List;
+  #210 = NameAndType        #211:#192     // displayItems:Ljava/util/List;
+  #211 = Utf8               displayItems
+  #212 = Fieldref           #34.#213      // top/yourzi/dialog/model/DialogEntry.backgroundImage:Ltop/yourzi/dialog/model/BackgroundImageInfo;
+  #213 = NameAndType        #214:#215     // backgroundImage:Ltop/yourzi/dialog/model/BackgroundImageInfo;
+  #214 = Utf8               backgroundImage
+  #215 = Utf8               Ltop/yourzi/dialog/model/BackgroundImageInfo;
+  #216 = Methodref          #217.#218     // java/util/Optional.empty:()Ljava/util/Optional;
+  #217 = Class              #219          // java/util/Optional
+  #218 = NameAndType        #17:#220      // empty:()Ljava/util/Optional;
+  #219 = Utf8               java/util/Optional
+  #220 = Utf8               ()Ljava/util/Optional;
+  #221 = Utf8               Signature
+  #222 = Utf8               Ljava/util/List<Ltop/yourzi/dialog/model/PortraitInfo;>;
+  #223 = Utf8               RuntimeVisibleAnnotations
+  #224 = Utf8               Lcom/google/gson/annotations/SerializedName;
+  #225 = Utf8               value
+  #226 = Utf8               Ljava/util/List<Ljava/lang/String;>;
+  #227 = Utf8               commands
+  #228 = Utf8               visibility_command
+  #229 = Utf8               Ljava/util/List<Ltop/yourzi/dialog/model/DisplayItemInfo;>;
+  #230 = Utf8               display_items
+  #231 = Utf8               background_image
+  #232 = Utf8               Code
+  #233 = Utf8               LineNumberTable
+  #234 = Utf8               LocalVariableTable
+  #235 = Utf8               this
+  #236 = Utf8               Ltop/yourzi/dialog/model/DialogEntry;
+  #237 = Utf8               componentAfterJsonProcessing
+  #238 = Utf8               Lnet/minecraft/network/chat/Component;
+  #239 = Utf8               e2
+  #240 = Utf8               Lcom/google/gson/JsonSyntaxException;
+  #241 = Utf8               e
+  #242 = Utf8               jsonObjectCopy
+  #243 = Utf8               Lcom/google/gson/JsonObject;
+  #244 = Utf8               element
+  #245 = Utf8               combinedText
+  #246 = Utf8               Lnet/minecraft/network/chat/MutableComponent;
+  #247 = Utf8               jsonArray
+  #248 = Utf8               Lcom/google/gson/JsonArray;
+  #249 = Utf8               component
+  #250 = Utf8               fromString
+  #251 = Utf8               toString
+  #252 = Utf8               targetElement
+  #253 = Utf8               provider
+  #254 = Utf8               Lnet/minecraft/core/HolderLookup$Provider;
+  #255 = Utf8               pString
+  #256 = Utf8               StackMapTable
+  #257 = Class              #258          // net/minecraft/core/HolderLookup$Provider
+  #258 = Utf8               net/minecraft/core/HolderLookup$Provider
+  #259 = Utf8               placeholder
+  #260 = Utf8               replacement
+  #261 = Utf8               newComponent
+  #262 = Utf8               originalString
+  #263 = Utf8               replacedString
+  #264 = Utf8               key
+  #265 = Utf8               entry
+  #266 = Utf8               Ljava/util/Map$Entry;
+  #267 = Utf8               jsonObject
+  #268 = Utf8               modified
+  #269 = Utf8               Z
+  #270 = Utf8               LocalVariableTypeTable
+  #271 = Utf8               Ljava/util/Map$Entry<Ljava/lang/String;Lcom/google/gson/JsonElement;>;
+  #272 = Utf8               nestedObject
+  #273 = Utf8               elementModifiedInLoop
+  #274 = Utf8               i
+  #275 = Utf8               I
+  #276 = Utf8               overallArrayModified
+  #277 = Utf8               getText
+  #278 = Utf8               (Lnet/minecraft/core/HolderLookup$Provider;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+  #279 = Utf8               playerName
+  #280 = Utf8               getSpeaker
+  #281 = Utf8               getOptions
+  #282 = Utf8               ()[Ltop/yourzi/dialog/model/DialogOption;
+  #283 = Utf8               hasOptions
+  #284 = Utf8               setText
+  #285 = Utf8               (Lcom/google/gson/JsonElement;)V
+  #286 = Utf8               RuntimeInvisibleAnnotations
+  #287 = Utf8               Llombok/Generated;
+  #288 = Utf8               setSpeaker
+  #289 = Utf8               setPortraits
+  #290 = Utf8               (Ljava/util/List;)V
+  #291 = Utf8               (Ljava/util/List<Ltop/yourzi/dialog/model/PortraitInfo;>;)V
+  #292 = Utf8               setId
+  #293 = Utf8               setNextId
+  #294 = Utf8               setOptions
+  #295 = Utf8               ([Ltop/yourzi/dialog/model/DialogOption;)V
+  #296 = Utf8               setSelectedOptionText
+  #297 = Utf8               setCommand
+  #298 = Utf8               (Ljava/util/List<Ljava/lang/String;>;)V
+  #299 = Utf8               setVisibilityCommand
+  #300 = Utf8               setDisplayItems
+  #301 = Utf8               (Ljava/util/List<Ltop/yourzi/dialog/model/DisplayItemInfo;>;)V
+  #302 = Utf8               setBackgroundImage
+  #303 = Utf8               (Ltop/yourzi/dialog/model/BackgroundImageInfo;)V
+  #304 = Utf8               ()Lcom/google/gson/JsonElement;
+  #305 = Utf8               getPortraits
+  #306 = Utf8               ()Ljava/util/List;
+  #307 = Utf8               ()Ljava/util/List<Ltop/yourzi/dialog/model/PortraitInfo;>;
+  #308 = Utf8               getId
+  #309 = Utf8               getNextId
+  #310 = Utf8               getSelectedOptionText
+  #311 = Utf8               getCommand
+  #312 = Utf8               ()Ljava/util/List<Ljava/lang/String;>;
+  #313 = Utf8               getVisibilityCommand
+  #314 = Utf8               getDisplayItems
+  #315 = Utf8               ()Ljava/util/List<Ltop/yourzi/dialog/model/DisplayItemInfo;>;
+  #316 = Utf8               getBackgroundImage
+  #317 = Utf8               ()Ltop/yourzi/dialog/model/BackgroundImageInfo;
+  #318 = Utf8               lambda$replaceTextInComponent$0
+  #319 = Utf8               (Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+  #320 = Utf8               style
+  #321 = Utf8               replacedText
+  #322 = Utf8               SourceFile
+  #323 = Utf8               DialogEntry.java
+  #324 = Utf8               BootstrapMethods
+  #325 = MethodType         #326          //  (Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+  #326 = Utf8               (Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+  #327 = MethodHandle       6:#328        // REF_invokeStatic top/yourzi/dialog/model/DialogEntry.lambda$replaceTextInComponent$0:(Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+  #328 = Methodref          #34.#329      // top/yourzi/dialog/model/DialogEntry.lambda$replaceTextInComponent$0:(Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+  #329 = NameAndType        #318:#319     // lambda$replaceTextInComponent$0:(Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+  #330 = MethodHandle       6:#331        // REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #331 = Methodref          #332.#333     // java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #332 = Class              #334          // java/lang/invoke/LambdaMetafactory
+  #333 = NameAndType        #335:#336     // metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #334 = Utf8               java/lang/invoke/LambdaMetafactory
+  #335 = Utf8               metafactory
+  #336 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #337 = Utf8               InnerClasses
+  #338 = Utf8               Serializer
+  #339 = Class              #340          // net/minecraft/core/HolderLookup
+  #340 = Utf8               net/minecraft/core/HolderLookup
+  #341 = Utf8               Provider
+  #342 = Class              #343          // net/minecraft/network/chat/FormattedText$StyledContentConsumer
+  #343 = Utf8               net/minecraft/network/chat/FormattedText$StyledContentConsumer
+  #344 = Class              #345          // net/minecraft/network/chat/FormattedText
+  #345 = Utf8               net/minecraft/network/chat/FormattedText
+  #346 = Utf8               StyledContentConsumer
+  #347 = Class              #348          // java/util/Map
+  #348 = Utf8               java/util/Map
+  #349 = Utf8               Entry
+  #350 = Class              #351          // java/lang/invoke/MethodHandles$Lookup
+  #351 = Utf8               java/lang/invoke/MethodHandles$Lookup
+  #352 = Class              #353          // java/lang/invoke/MethodHandles
+  #353 = Utf8               java/lang/invoke/MethodHandles
+  #354 = Utf8               Lookup
+{
+  private com.google.gson.JsonElement text;
+    descriptor: Lcom/google/gson/JsonElement;
+    flags: (0x0002) ACC_PRIVATE
+
+  private com.google.gson.JsonElement speaker;
+    descriptor: Lcom/google/gson/JsonElement;
+    flags: (0x0002) ACC_PRIVATE
+
+  private java.util.List<top.yourzi.dialog.model.PortraitInfo> portraits;
+    descriptor: Ljava/util/List;
+    flags: (0x0002) ACC_PRIVATE
+    Signature: #222                         // Ljava/util/List<Ltop/yourzi/dialog/model/PortraitInfo;>;
+    RuntimeVisibleAnnotations:
+      0: #224(#225=s#191)
+        com.google.gson.annotations.SerializedName(
+          value="portraits"
+        )
+
+  private java.lang.String id;
+    descriptor: Ljava/lang/String;
+    flags: (0x0002) ACC_PRIVATE
+
+  private java.lang.String nextId;
+    descriptor: Ljava/lang/String;
+    flags: (0x0002) ACC_PRIVATE
+    RuntimeVisibleAnnotations:
+      0: #224(#225=s#71)
+        com.google.gson.annotations.SerializedName(
+          value="next"
+        )
+
+  private top.yourzi.dialog.model.DialogOption[] options;
+    descriptor: [Ltop/yourzi/dialog/model/DialogOption;
+    flags: (0x0002) ACC_PRIVATE
+
+  private java.lang.String selectedOptionText;
+    descriptor: Ljava/lang/String;
+    flags: (0x0002) ACC_PRIVATE
+
+  private java.util.List<java.lang.String> command;
+    descriptor: Ljava/util/List;
+    flags: (0x0002) ACC_PRIVATE
+    Signature: #226                         // Ljava/util/List<Ljava/lang/String;>;
+    RuntimeVisibleAnnotations:
+      0: #224(#225=s#227)
+        com.google.gson.annotations.SerializedName(
+          value="commands"
+        )
+
+  private java.lang.String visibilityCommand;
+    descriptor: Ljava/lang/String;
+    flags: (0x0002) ACC_PRIVATE
+    RuntimeVisibleAnnotations:
+      0: #224(#225=s#228)
+        com.google.gson.annotations.SerializedName(
+          value="visibility_command"
+        )
+
+  private java.util.List<top.yourzi.dialog.model.DisplayItemInfo> displayItems;
+    descriptor: Ljava/util/List;
+    flags: (0x0002) ACC_PRIVATE
+    Signature: #229                         // Ljava/util/List<Ltop/yourzi/dialog/model/DisplayItemInfo;>;
+    RuntimeVisibleAnnotations:
+      0: #224(#225=s#230)
+        com.google.gson.annotations.SerializedName(
+          value="display_items"
+        )
+
+  private top.yourzi.dialog.model.BackgroundImageInfo backgroundImage;
+    descriptor: Ltop/yourzi/dialog/model/BackgroundImageInfo;
+    flags: (0x0002) ACC_PRIVATE
+    RuntimeVisibleAnnotations:
+      0: #224(#225=s#231)
+        com.google.gson.annotations.SerializedName(
+          value="background_image"
+        )
+
+  public top.yourzi.dialog.model.DialogEntry();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 56: 0
+        line 57: 4
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+
+  public net.minecraft.network.chat.Component placeHolderReplace(java.lang.String, java.lang.String, com.google.gson.JsonElement, net.minecraft.core.HolderLookup$Provider);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/Component;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=6, locals=10, args_size=5
+         0: aload_3
+         1: ifnull        11
+         4: aload_3
+         5: invokevirtual #7                  // Method com/google/gson/JsonElement.isJsonNull:()Z
+         8: ifeq          15
+        11: invokestatic  #13                 // InterfaceMethod net/minecraft/network/chat/Component.empty:()Lnet/minecraft/network/chat/MutableComponent;
+        14: areturn
+        15: aload_2
+        16: ifnonnull     24
+        19: ldc           #19                 // String
+        21: goto          25
+        24: aload_2
+        25: astore        5
+        27: aload_3
+        28: invokevirtual #21                 // Method com/google/gson/JsonElement.isJsonObject:()Z
+        31: ifeq          94
+        34: aload_3
+        35: invokevirtual #24                 // Method com/google/gson/JsonElement.getAsJsonObject:()Lcom/google/gson/JsonObject;
+        38: invokevirtual #28                 // Method com/google/gson/JsonObject.deepCopy:()Lcom/google/gson/JsonObject;
+        41: astore        6
+        43: aload_0
+        44: aload         6
+        46: aload_1
+        47: aload         5
+        49: invokevirtual #33                 // Method performDeepPlaceholderReplace:(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Z
+        52: pop
+        53: aload         6
+        55: aload         4
+        57: invokestatic  #39                 // Method net/minecraft/network/chat/Component$Serializer.fromJson:(Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/MutableComponent;
+        60: astore        7
+        62: goto          84
+        65: astore        8
+        67: aload_3
+        68: aload         4
+        70: invokestatic  #39                 // Method net/minecraft/network/chat/Component$Serializer.fromJson:(Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/MutableComponent;
+        73: astore        7
+        75: goto          84
+        78: astore        9
+        80: invokestatic  #13                 // InterfaceMethod net/minecraft/network/chat/Component.empty:()Lnet/minecraft/network/chat/MutableComponent;
+        83: areturn
+        84: aload_0
+        85: aload         7
+        87: aload_1
+        88: aload         5
+        90: invokevirtual #47                 // Method replaceTextInComponent:(Lnet/minecraft/network/chat/Component;Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+        93: areturn
+        94: aload_3
+        95: invokevirtual #51                 // Method com/google/gson/JsonElement.isJsonArray:()Z
+        98: ifeq          164
+       101: invokestatic  #13                 // InterfaceMethod net/minecraft/network/chat/Component.empty:()Lnet/minecraft/network/chat/MutableComponent;
+       104: astore        6
+       106: aload_3
+       107: invokevirtual #54                 // Method com/google/gson/JsonElement.getAsJsonArray:()Lcom/google/gson/JsonArray;
+       110: astore        7
+       112: aload         7
+       114: invokevirtual #58                 // Method com/google/gson/JsonArray.iterator:()Ljava/util/Iterator;
+       117: astore        8
+       119: aload         8
+       121: invokeinterface #64,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+       126: ifeq          161
+       129: aload         8
+       131: invokeinterface #69,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+       136: checkcast     #8                  // class com/google/gson/JsonElement
+       139: astore        9
+       141: aload         6
+       143: aload_0
+       144: aload_1
+       145: aload         5
+       147: aload         9
+       149: aload         4
+       151: invokevirtual #73                 // Method placeHolderReplace:(Ljava/lang/String;Ljava/lang/String;Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/Component;
+       154: invokevirtual #77                 // Method net/minecraft/network/chat/MutableComponent.append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+       157: pop
+       158: goto          119
+       161: aload         6
+       163: areturn
+       164: aload_3
+       165: invokevirtual #83                 // Method com/google/gson/JsonElement.isJsonPrimitive:()Z
+       168: ifeq          195
+       171: aload_3
+       172: invokevirtual #86                 // Method com/google/gson/JsonElement.getAsJsonPrimitive:()Lcom/google/gson/JsonPrimitive;
+       175: invokevirtual #90                 // Method com/google/gson/JsonPrimitive.isString:()Z
+       178: ifeq          195
+       181: aload_3
+       182: invokevirtual #95                 // Method com/google/gson/JsonElement.getAsString:()Ljava/lang/String;
+       185: aload_1
+       186: aload         5
+       188: invokevirtual #99                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+       191: invokestatic  #105                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+       194: areturn
+       195: aload_3
+       196: aload         4
+       198: invokestatic  #39                 // Method net/minecraft/network/chat/Component$Serializer.fromJson:(Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/MutableComponent;
+       201: astore        6
+       203: aload_0
+       204: aload         6
+       206: aload_1
+       207: aload         5
+       209: invokevirtual #47                 // Method replaceTextInComponent:(Lnet/minecraft/network/chat/Component;Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+       212: areturn
+       213: astore        6
+       215: invokestatic  #13                 // InterfaceMethod net/minecraft/network/chat/Component.empty:()Lnet/minecraft/network/chat/MutableComponent;
+       218: areturn
+      Exception table:
+         from    to  target type
+            53    62    65   Class com/google/gson/JsonSyntaxException
+            67    75    78   Class com/google/gson/JsonSyntaxException
+           195   212   213   Class com/google/gson/JsonSyntaxException
+      LineNumberTable:
+        line 60: 0
+        line 61: 11
+        line 63: 15
+        line 66: 27
+        line 67: 34
+        line 68: 43
+        line 72: 53
+        line 79: 62
+        line 73: 65
+        line 75: 67
+        line 78: 75
+        line 76: 78
+        line 77: 80
+        line 80: 84
+        line 82: 94
+        line 83: 101
+        line 84: 106
+        line 85: 112
+        line 86: 141
+        line 87: 158
+        line 88: 161
+        line 89: 164
+        line 90: 181
+        line 94: 195
+        line 95: 203
+        line 96: 213
+        line 97: 215
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           62       3     7 componentAfterJsonProcessing   Lnet/minecraft/network/chat/Component;
+           75       3     7 componentAfterJsonProcessing   Lnet/minecraft/network/chat/Component;
+           80       4     9    e2   Lcom/google/gson/JsonSyntaxException;
+           67      17     8     e   Lcom/google/gson/JsonSyntaxException;
+           43      51     6 jsonObjectCopy   Lcom/google/gson/JsonObject;
+           84      10     7 componentAfterJsonProcessing   Lnet/minecraft/network/chat/Component;
+          141      17     9 element   Lcom/google/gson/JsonElement;
+          106      58     6 combinedText   Lnet/minecraft/network/chat/MutableComponent;
+          112      52     7 jsonArray   Lcom/google/gson/JsonArray;
+          203      10     6 component   Lnet/minecraft/network/chat/Component;
+          215       4     6     e   Lcom/google/gson/JsonSyntaxException;
+            0     219     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+            0     219     1 fromString   Ljava/lang/String;
+            0     219     2 toString   Ljava/lang/String;
+            0     219     3 targetElement   Lcom/google/gson/JsonElement;
+            0     219     4 provider   Lnet/minecraft/core/HolderLookup$Provider;
+           27     192     5 pString   Ljava/lang/String;
+      StackMapTable: number_of_entries = 13
+        frame_type = 11 /* same */
+        frame_type = 3 /* same */
+        frame_type = 8 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ class java/lang/String ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 39
+          locals = [ class top/yourzi/dialog/model/DialogEntry, class java/lang/String, class java/lang/String, class com/google/gson/JsonElement, class net/minecraft/core/HolderLookup$Provider, class java/lang/String, class com/google/gson/JsonObject ]
+          stack = [ class com/google/gson/JsonSyntaxException ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 12
+          locals = [ class top/yourzi/dialog/model/DialogEntry, class java/lang/String, class java/lang/String, class com/google/gson/JsonElement, class net/minecraft/core/HolderLookup$Provider, class java/lang/String, class com/google/gson/JsonObject, top, class com/google/gson/JsonSyntaxException ]
+          stack = [ class com/google/gson/JsonSyntaxException ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 5
+          locals = [ class top/yourzi/dialog/model/DialogEntry, class java/lang/String, class java/lang/String, class com/google/gson/JsonElement, class net/minecraft/core/HolderLookup$Provider, class java/lang/String, class com/google/gson/JsonObject, class net/minecraft/network/chat/Component ]
+          stack = []
+        frame_type = 249 /* chop */
+          offset_delta = 9
+        frame_type = 254 /* append */
+          offset_delta = 24
+          locals = [ class net/minecraft/network/chat/MutableComponent, class com/google/gson/JsonArray, class java/util/Iterator ]
+        frame_type = 250 /* chop */
+          offset_delta = 41
+        frame_type = 249 /* chop */
+          offset_delta = 2
+        frame_type = 30 /* same */
+        frame_type = 81 /* same_locals_1_stack_item */
+          stack = [ class com/google/gson/JsonSyntaxException ]
+
+  private net.minecraft.network.chat.Component replaceTextInComponent(net.minecraft.network.chat.Component, java.lang.String, java.lang.String);
+    descriptor: (Lnet/minecraft/network/chat/Component;Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+    flags: (0x0002) ACC_PRIVATE
+    Code:
+      stack=4, locals=5, args_size=4
+         0: aload_1
+         1: ifnonnull     8
+         4: invokestatic  #13                 // InterfaceMethod net/minecraft/network/chat/Component.empty:()Lnet/minecraft/network/chat/MutableComponent;
+         7: areturn
+         8: invokestatic  #13                 // InterfaceMethod net/minecraft/network/chat/Component.empty:()Lnet/minecraft/network/chat/MutableComponent;
+        11: astore        4
+        13: aload         4
+        15: aload_1
+        16: invokeinterface #109,  1          // InterfaceMethod net/minecraft/network/chat/Component.getStyle:()Lnet/minecraft/network/chat/Style;
+        21: invokevirtual #113                // Method net/minecraft/network/chat/MutableComponent.setStyle:(Lnet/minecraft/network/chat/Style;)Lnet/minecraft/network/chat/MutableComponent;
+        24: pop
+        25: aload_1
+        26: aload_2
+        27: aload_3
+        28: aload         4
+        30: invokedynamic #117,  0            // InvokeDynamic #0:accept:(Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;)Lnet/minecraft/network/chat/FormattedText$StyledContentConsumer;
+        35: getstatic     #121                // Field net/minecraft/network/chat/Style.EMPTY:Lnet/minecraft/network/chat/Style;
+        38: invokeinterface #127,  3          // InterfaceMethod net/minecraft/network/chat/Component.visit:(Lnet/minecraft/network/chat/FormattedText$StyledContentConsumer;Lnet/minecraft/network/chat/Style;)Ljava/util/Optional;
+        43: pop
+        44: aload         4
+        46: areturn
+      LineNumberTable:
+        line 102: 0
+        line 103: 4
+        line 106: 8
+        line 107: 13
+        line 109: 25
+        line 115: 44
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      47     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+            0      47     1 component   Lnet/minecraft/network/chat/Component;
+            0      47     2 placeholder   Ljava/lang/String;
+            0      47     3 replacement   Ljava/lang/String;
+           13      34     4 newComponent   Lnet/minecraft/network/chat/MutableComponent;
+      StackMapTable: number_of_entries = 1
+        frame_type = 8 /* same */
+
+  private boolean performDeepPlaceholderReplace(com.google.gson.JsonObject, java.lang.String, java.lang.String);
+    descriptor: (Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Z
+    flags: (0x0002) ACC_PRIVATE
+    Code:
+      stack=4, locals=11, args_size=4
+         0: iconst_0
+         1: istore        4
+         3: new           #131                // class java/util/ArrayList
+         6: dup
+         7: aload_1
+         8: invokevirtual #133                // Method com/google/gson/JsonObject.entrySet:()Ljava/util/Set;
+        11: invokespecial #137                // Method java/util/ArrayList."<init>":(Ljava/util/Collection;)V
+        14: invokevirtual #140                // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+        17: astore        5
+        19: aload         5
+        21: invokeinterface #64,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+        26: ifeq          184
+        29: aload         5
+        31: invokeinterface #69,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        36: checkcast     #141                // class java/util/Map$Entry
+        39: astore        6
+        41: aload         6
+        43: invokeinterface #143,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+        48: checkcast     #100                // class java/lang/String
+        51: astore        7
+        53: aload         6
+        55: invokeinterface #146,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+        60: checkcast     #8                  // class com/google/gson/JsonElement
+        63: astore        8
+        65: aload         8
+        67: invokevirtual #83                 // Method com/google/gson/JsonElement.isJsonPrimitive:()Z
+        70: ifeq          124
+        73: aload         8
+        75: invokevirtual #86                 // Method com/google/gson/JsonElement.getAsJsonPrimitive:()Lcom/google/gson/JsonPrimitive;
+        78: invokevirtual #90                 // Method com/google/gson/JsonPrimitive.isString:()Z
+        81: ifeq          124
+        84: aload         8
+        86: invokevirtual #95                 // Method com/google/gson/JsonElement.getAsString:()Ljava/lang/String;
+        89: astore        9
+        91: aload         9
+        93: aload_2
+        94: aload_3
+        95: invokevirtual #99                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+        98: astore        10
+       100: aload         9
+       102: aload         10
+       104: invokevirtual #149                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+       107: ifne          121
+       110: aload_1
+       111: aload         7
+       113: aload         10
+       115: invokevirtual #153                // Method com/google/gson/JsonObject.addProperty:(Ljava/lang/String;Ljava/lang/String;)V
+       118: iconst_1
+       119: istore        4
+       121: goto          181
+       124: aload         8
+       126: invokevirtual #21                 // Method com/google/gson/JsonElement.isJsonObject:()Z
+       129: ifeq          152
+       132: aload_0
+       133: aload         8
+       135: invokevirtual #24                 // Method com/google/gson/JsonElement.getAsJsonObject:()Lcom/google/gson/JsonObject;
+       138: aload_2
+       139: aload_3
+       140: invokevirtual #33                 // Method performDeepPlaceholderReplace:(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Z
+       143: ifeq          181
+       146: iconst_1
+       147: istore        4
+       149: goto          181
+       152: aload         8
+       154: invokevirtual #51                 // Method com/google/gson/JsonElement.isJsonArray:()Z
+       157: ifeq          181
+       160: aload         8
+       162: invokevirtual #54                 // Method com/google/gson/JsonElement.getAsJsonArray:()Lcom/google/gson/JsonArray;
+       165: astore        9
+       167: aload_0
+       168: aload         9
+       170: aload_2
+       171: aload_3
+       172: invokevirtual #157                // Method performDeepPlaceholderReplaceInArray:(Lcom/google/gson/JsonArray;Ljava/lang/String;Ljava/lang/String;)Z
+       175: ifeq          181
+       178: iconst_1
+       179: istore        4
+       181: goto          19
+       184: iload         4
+       186: ireturn
+      LineNumberTable:
+        line 119: 0
+        line 120: 3
+        line 121: 41
+        line 122: 53
+        line 124: 65
+        line 125: 84
+        line 126: 91
+        line 127: 100
+        line 128: 110
+        line 129: 118
+        line 131: 121
+        line 132: 132
+        line 133: 146
+        line 135: 152
+        line 136: 160
+        line 137: 167
+        line 138: 178
+        line 141: 181
+        line 142: 184
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           91      30     9 originalString   Ljava/lang/String;
+          100      21    10 replacedString   Ljava/lang/String;
+          167      14     9 jsonArray   Lcom/google/gson/JsonArray;
+           53     128     7   key   Ljava/lang/String;
+           65     116     8 value   Lcom/google/gson/JsonElement;
+           41     140     6 entry   Ljava/util/Map$Entry;
+            0     187     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+            0     187     1 jsonObject   Lcom/google/gson/JsonObject;
+            0     187     2 placeholder   Ljava/lang/String;
+            0     187     3 replacement   Ljava/lang/String;
+            3     184     4 modified   Z
+      LocalVariableTypeTable:
+        Start  Length  Slot  Name   Signature
+           41     140     6 entry   Ljava/util/Map$Entry<Ljava/lang/String;Lcom/google/gson/JsonElement;>;
+      StackMapTable: number_of_entries = 6
+        frame_type = 253 /* append */
+          offset_delta = 19
+          locals = [ int, class java/util/Iterator ]
+        frame_type = 254 /* append */
+          offset_delta = 101
+          locals = [ class java/util/Map$Entry, class java/lang/String, class com/google/gson/JsonElement ]
+        frame_type = 2 /* same */
+        frame_type = 27 /* same */
+        frame_type = 248 /* chop */
+          offset_delta = 28
+        frame_type = 250 /* chop */
+          offset_delta = 2
+
+  private boolean performDeepPlaceholderReplaceInArray(com.google.gson.JsonArray, java.lang.String, java.lang.String);
+    descriptor: (Lcom/google/gson/JsonArray;Ljava/lang/String;Ljava/lang/String;)Z
+    flags: (0x0002) ACC_PRIVATE
+    Code:
+      stack=5, locals=10, args_size=4
+         0: iconst_0
+         1: istore        4
+         3: iconst_0
+         4: istore        5
+         6: iload         5
+         8: aload_1
+         9: invokevirtual #161                // Method com/google/gson/JsonArray.size:()I
+        12: if_icmpge     164
+        15: aload_1
+        16: iload         5
+        18: invokevirtual #165                // Method com/google/gson/JsonArray.get:(I)Lcom/google/gson/JsonElement;
+        21: astore        6
+        23: iconst_0
+        24: istore        7
+        26: aload         6
+        28: invokevirtual #83                 // Method com/google/gson/JsonElement.isJsonPrimitive:()Z
+        31: ifeq          93
+        34: aload         6
+        36: invokevirtual #86                 // Method com/google/gson/JsonElement.getAsJsonPrimitive:()Lcom/google/gson/JsonPrimitive;
+        39: invokevirtual #90                 // Method com/google/gson/JsonPrimitive.isString:()Z
+        42: ifeq          93
+        45: aload         6
+        47: invokevirtual #95                 // Method com/google/gson/JsonElement.getAsString:()Ljava/lang/String;
+        50: astore        8
+        52: aload         8
+        54: aload_2
+        55: aload_3
+        56: invokevirtual #99                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+        59: astore        9
+        61: aload         8
+        63: aload         9
+        65: invokevirtual #149                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+        68: ifne          90
+        71: aload_1
+        72: iload         5
+        74: new           #91                 // class com/google/gson/JsonPrimitive
+        77: dup
+        78: aload         9
+        80: invokespecial #169                // Method com/google/gson/JsonPrimitive."<init>":(Ljava/lang/String;)V
+        83: invokevirtual #172                // Method com/google/gson/JsonArray.set:(ILcom/google/gson/JsonElement;)Lcom/google/gson/JsonElement;
+        86: pop
+        87: iconst_1
+        88: istore        7
+        90: goto          150
+        93: aload         6
+        95: invokevirtual #21                 // Method com/google/gson/JsonElement.isJsonObject:()Z
+        98: ifeq          125
+       101: aload         6
+       103: invokevirtual #24                 // Method com/google/gson/JsonElement.getAsJsonObject:()Lcom/google/gson/JsonObject;
+       106: astore        8
+       108: aload_0
+       109: aload         8
+       111: aload_2
+       112: aload_3
+       113: invokevirtual #33                 // Method performDeepPlaceholderReplace:(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Z
+       116: ifeq          122
+       119: iconst_1
+       120: istore        7
+       122: goto          150
+       125: aload         6
+       127: invokevirtual #51                 // Method com/google/gson/JsonElement.isJsonArray:()Z
+       130: ifeq          150
+       133: aload_0
+       134: aload         6
+       136: invokevirtual #54                 // Method com/google/gson/JsonElement.getAsJsonArray:()Lcom/google/gson/JsonArray;
+       139: aload_2
+       140: aload_3
+       141: invokevirtual #157                // Method performDeepPlaceholderReplaceInArray:(Lcom/google/gson/JsonArray;Ljava/lang/String;Ljava/lang/String;)Z
+       144: ifeq          150
+       147: iconst_1
+       148: istore        7
+       150: iload         7
+       152: ifeq          158
+       155: iconst_1
+       156: istore        4
+       158: iinc          5, 1
+       161: goto          6
+       164: iload         4
+       166: ireturn
+      LineNumberTable:
+        line 146: 0
+        line 147: 3
+        line 148: 15
+        line 149: 23
+        line 150: 26
+        line 151: 45
+        line 152: 52
+        line 153: 61
+        line 154: 71
+        line 155: 87
+        line 157: 90
+        line 158: 101
+        line 159: 108
+        line 160: 119
+        line 162: 122
+        line 163: 133
+        line 164: 147
+        line 167: 150
+        line 147: 158
+        line 169: 164
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           52      38     8 originalString   Ljava/lang/String;
+           61      29     9 replacedString   Ljava/lang/String;
+          108      14     8 nestedObject   Lcom/google/gson/JsonObject;
+           23     135     6 element   Lcom/google/gson/JsonElement;
+           26     132     7 elementModifiedInLoop   Z
+            6     158     5     i   I
+            0     167     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+            0     167     1 jsonArray   Lcom/google/gson/JsonArray;
+            0     167     2 placeholder   Ljava/lang/String;
+            0     167     3 replacement   Ljava/lang/String;
+            3     164     4 overallArrayModified   Z
+      StackMapTable: number_of_entries = 8
+        frame_type = 253 /* append */
+          offset_delta = 6
+          locals = [ int, int ]
+        frame_type = 253 /* append */
+          offset_delta = 83
+          locals = [ class com/google/gson/JsonElement, int ]
+        frame_type = 2 /* same */
+        frame_type = 28 /* same */
+        frame_type = 2 /* same */
+        frame_type = 24 /* same */
+        frame_type = 249 /* chop */
+          offset_delta = 7
+        frame_type = 250 /* chop */
+          offset_delta = 5
+
+  public net.minecraft.network.chat.Component getText(net.minecraft.core.HolderLookup$Provider, java.lang.String);
+    descriptor: (Lnet/minecraft/core/HolderLookup$Provider;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=5, locals=3, args_size=3
+         0: aload_0
+         1: ldc           #176                // String @i
+         3: aload_2
+         4: aload_0
+         5: getfield      #178                // Field text:Lcom/google/gson/JsonElement;
+         8: aload_1
+         9: invokevirtual #73                 // Method placeHolderReplace:(Ljava/lang/String;Ljava/lang/String;Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/Component;
+        12: areturn
+      LineNumberTable:
+        line 174: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      13     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+            0      13     1 provider   Lnet/minecraft/core/HolderLookup$Provider;
+            0      13     2 playerName   Ljava/lang/String;
+
+  public net.minecraft.network.chat.Component getSpeaker(net.minecraft.core.HolderLookup$Provider, java.lang.String);
+    descriptor: (Lnet/minecraft/core/HolderLookup$Provider;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=5, locals=3, args_size=3
+         0: aload_0
+         1: ldc           #176                // String @i
+         3: aload_2
+         4: aload_0
+         5: getfield      #182                // Field speaker:Lcom/google/gson/JsonElement;
+         8: aload_1
+         9: invokevirtual #73                 // Method placeHolderReplace:(Ljava/lang/String;Ljava/lang/String;Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/Component;
+        12: areturn
+      LineNumberTable:
+        line 178: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      13     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+            0      13     1 provider   Lnet/minecraft/core/HolderLookup$Provider;
+            0      13     2 playerName   Ljava/lang/String;
+
+  public top.yourzi.dialog.model.DialogOption[] getOptions();
+    descriptor: ()[Ltop/yourzi/dialog/model/DialogOption;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #185                // Field options:[Ltop/yourzi/dialog/model/DialogOption;
+         4: areturn
+      LineNumberTable:
+        line 182: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+
+  public boolean hasOptions();
+    descriptor: ()Z
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #185                // Field options:[Ltop/yourzi/dialog/model/DialogOption;
+         4: ifnull        19
+         7: aload_0
+         8: getfield      #185                // Field options:[Ltop/yourzi/dialog/model/DialogOption;
+        11: arraylength
+        12: ifle          19
+        15: iconst_1
+        16: goto          20
+        19: iconst_0
+        20: ireturn
+      LineNumberTable:
+        line 186: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      21     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+      StackMapTable: number_of_entries = 2
+        frame_type = 19 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ int ]
+
+  public void setText(com.google.gson.JsonElement);
+    descriptor: (Lcom/google/gson/JsonElement;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #178                // Field text:Lcom/google/gson/JsonElement;
+         5: return
+      LineNumberTable:
+        line 21: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+            0       6     1  text   Lcom/google/gson/JsonElement;
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public void setSpeaker(com.google.gson.JsonElement);
+    descriptor: (Lcom/google/gson/JsonElement;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #182                // Field speaker:Lcom/google/gson/JsonElement;
+         5: return
+      LineNumberTable:
+        line 21: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+            0       6     1 speaker   Lcom/google/gson/JsonElement;
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public void setPortraits(java.util.List<top.yourzi.dialog.model.PortraitInfo>);
+    descriptor: (Ljava/util/List;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #189                // Field portraits:Ljava/util/List;
+         5: return
+      LineNumberTable:
+        line 21: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+            0       6     1 portraits   Ljava/util/List;
+      LocalVariableTypeTable:
+        Start  Length  Slot  Name   Signature
+            0       6     1 portraits   Ljava/util/List<Ltop/yourzi/dialog/model/PortraitInfo;>;
+    Signature: #291                         // (Ljava/util/List<Ltop/yourzi/dialog/model/PortraitInfo;>;)V
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public void setId(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #193                // Field id:Ljava/lang/String;
+         5: return
+      LineNumberTable:
+        line 21: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+            0       6     1    id   Ljava/lang/String;
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public void setNextId(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #197                // Field nextId:Ljava/lang/String;
+         5: return
+      LineNumberTable:
+        line 21: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+            0       6     1 nextId   Ljava/lang/String;
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public void setOptions(top.yourzi.dialog.model.DialogOption[]);
+    descriptor: ([Ltop/yourzi/dialog/model/DialogOption;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #185                // Field options:[Ltop/yourzi/dialog/model/DialogOption;
+         5: return
+      LineNumberTable:
+        line 21: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+            0       6     1 options   [Ltop/yourzi/dialog/model/DialogOption;
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public void setSelectedOptionText(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #200                // Field selectedOptionText:Ljava/lang/String;
+         5: return
+      LineNumberTable:
+        line 21: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+            0       6     1 selectedOptionText   Ljava/lang/String;
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public void setCommand(java.util.List<java.lang.String>);
+    descriptor: (Ljava/util/List;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #203                // Field command:Ljava/util/List;
+         5: return
+      LineNumberTable:
+        line 21: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+            0       6     1 command   Ljava/util/List;
+      LocalVariableTypeTable:
+        Start  Length  Slot  Name   Signature
+            0       6     1 command   Ljava/util/List<Ljava/lang/String;>;
+    Signature: #298                         // (Ljava/util/List<Ljava/lang/String;>;)V
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public void setVisibilityCommand(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #206                // Field visibilityCommand:Ljava/lang/String;
+         5: return
+      LineNumberTable:
+        line 21: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+            0       6     1 visibilityCommand   Ljava/lang/String;
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public void setDisplayItems(java.util.List<top.yourzi.dialog.model.DisplayItemInfo>);
+    descriptor: (Ljava/util/List;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #209                // Field displayItems:Ljava/util/List;
+         5: return
+      LineNumberTable:
+        line 21: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+            0       6     1 displayItems   Ljava/util/List;
+      LocalVariableTypeTable:
+        Start  Length  Slot  Name   Signature
+            0       6     1 displayItems   Ljava/util/List<Ltop/yourzi/dialog/model/DisplayItemInfo;>;
+    Signature: #301                         // (Ljava/util/List<Ltop/yourzi/dialog/model/DisplayItemInfo;>;)V
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public void setBackgroundImage(top.yourzi.dialog.model.BackgroundImageInfo);
+    descriptor: (Ltop/yourzi/dialog/model/BackgroundImageInfo;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #212                // Field backgroundImage:Ltop/yourzi/dialog/model/BackgroundImageInfo;
+         5: return
+      LineNumberTable:
+        line 21: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+            0       6     1 backgroundImage   Ltop/yourzi/dialog/model/BackgroundImageInfo;
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public com.google.gson.JsonElement getText();
+    descriptor: ()Lcom/google/gson/JsonElement;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #178                // Field text:Lcom/google/gson/JsonElement;
+         4: areturn
+      LineNumberTable:
+        line 25: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public com.google.gson.JsonElement getSpeaker();
+    descriptor: ()Lcom/google/gson/JsonElement;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #182                // Field speaker:Lcom/google/gson/JsonElement;
+         4: areturn
+      LineNumberTable:
+        line 27: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public java.util.List<top.yourzi.dialog.model.PortraitInfo> getPortraits();
+    descriptor: ()Ljava/util/List;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #189                // Field portraits:Ljava/util/List;
+         4: areturn
+      LineNumberTable:
+        line 30: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+    Signature: #307                         // ()Ljava/util/List<Ltop/yourzi/dialog/model/PortraitInfo;>;
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public java.lang.String getId();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #193                // Field id:Ljava/lang/String;
+         4: areturn
+      LineNumberTable:
+        line 32: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public java.lang.String getNextId();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #197                // Field nextId:Ljava/lang/String;
+         4: areturn
+      LineNumberTable:
+        line 35: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public java.lang.String getSelectedOptionText();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #200                // Field selectedOptionText:Ljava/lang/String;
+         4: areturn
+      LineNumberTable:
+        line 39: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public java.util.List<java.lang.String> getCommand();
+    descriptor: ()Ljava/util/List;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #203                // Field command:Ljava/util/List;
+         4: areturn
+      LineNumberTable:
+        line 42: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+    Signature: #312                         // ()Ljava/util/List<Ljava/lang/String;>;
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public java.lang.String getVisibilityCommand();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #206                // Field visibilityCommand:Ljava/lang/String;
+         4: areturn
+      LineNumberTable:
+        line 46: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public java.util.List<top.yourzi.dialog.model.DisplayItemInfo> getDisplayItems();
+    descriptor: ()Ljava/util/List;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #209                // Field displayItems:Ljava/util/List;
+         4: areturn
+      LineNumberTable:
+        line 50: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+    Signature: #315                         // ()Ljava/util/List<Ltop/yourzi/dialog/model/DisplayItemInfo;>;
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  public top.yourzi.dialog.model.BackgroundImageInfo getBackgroundImage();
+    descriptor: ()Ltop/yourzi/dialog/model/BackgroundImageInfo;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #212                // Field backgroundImage:Ltop/yourzi/dialog/model/BackgroundImageInfo;
+         4: areturn
+      LineNumberTable:
+        line 54: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogEntry;
+    RuntimeInvisibleAnnotations:
+      0: #287()
+        lombok.Generated
+
+  private static java.util.Optional lambda$replaceTextInComponent$0(java.lang.String, java.lang.String, net.minecraft.network.chat.MutableComponent, net.minecraft.network.chat.Style, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+    flags: (0x100a) ACC_PRIVATE, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=3, locals=6, args_size=5
+         0: aload         4
+         2: aload_0
+         3: aload_1
+         4: invokevirtual #99                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+         7: astore        5
+         9: aload_2
+        10: aload         5
+        12: invokestatic  #105                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+        15: aload_3
+        16: invokevirtual #113                // Method net/minecraft/network/chat/MutableComponent.setStyle:(Lnet/minecraft/network/chat/Style;)Lnet/minecraft/network/chat/MutableComponent;
+        19: invokevirtual #77                 // Method net/minecraft/network/chat/MutableComponent.append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+        22: pop
+        23: invokestatic  #216                // Method java/util/Optional.empty:()Ljava/util/Optional;
+        26: areturn
+      LineNumberTable:
+        line 110: 0
+        line 111: 9
+        line 112: 23
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      27     0 placeholder   Ljava/lang/String;
+            0      27     1 replacement   Ljava/lang/String;
+            0      27     2 newComponent   Lnet/minecraft/network/chat/MutableComponent;
+            0      27     3 style   Lnet/minecraft/network/chat/Style;
+            0      27     4  text   Ljava/lang/String;
+            9      18     5 replacedText   Ljava/lang/String;
+}
+SourceFile: "DialogEntry.java"
+BootstrapMethods:
+  0: #330 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #325 (Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+      #327 REF_invokeStatic top/yourzi/dialog/model/DialogEntry.lambda$replaceTextInComponent$0:(Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+      #325 (Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+InnerClasses:
+  public static #338= #40 of #14;         // Serializer=class net/minecraft/network/chat/Component$Serializer of class net/minecraft/network/chat/Component
+  public static #341= #257 of #339;       // Provider=class net/minecraft/core/HolderLookup$Provider of class net/minecraft/core/HolderLookup
+  public static #346= #342 of #344;       // StyledContentConsumer=class net/minecraft/network/chat/FormattedText$StyledContentConsumer of class net/minecraft/network/chat/FormattedText
+  public static #349= #141 of #347;       // Entry=class java/util/Map$Entry of class java/util/Map
+  public static final #354= #350 of #352; // Lookup=class java/lang/invoke/MethodHandles$Lookup of class java/lang/invoke/MethodHandles
+Classfile jar:file:///D:/Downloads/[VN�Ի�������]%20VNDialog-1.0.6-1.21.1.jar!/top/yourzi/dialog/model/DialogOption.class
+  Last modified 2025��6��5��; size 8600 bytes
+  SHA-256 checksum 2e306c06eaac8b9c3de8089cc9b0a5549b371a06fab79ce9ef66060e53056cb9
+  Compiled from "DialogOption.java"
+public class top.yourzi.dialog.model.DialogOption
+  minor version: 0
+  major version: 65
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #10                         // top/yourzi/dialog/model/DialogOption
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 5, methods: 14, attributes: 3
+Constant pool:
+    #1 = Methodref          #2.#3         // java/lang/Object."<init>":()V
+    #2 = Class              #4            // java/lang/Object
+    #3 = NameAndType        #5:#6         // "<init>":()V
+    #4 = Utf8               java/lang/Object
+    #5 = Utf8               <init>
+    #6 = Utf8               ()V
+    #7 = String             #8            // @i
+    #8 = Utf8               @i
+    #9 = Fieldref           #10.#11       // top/yourzi/dialog/model/DialogOption.text:Lcom/google/gson/JsonElement;
+   #10 = Class              #12           // top/yourzi/dialog/model/DialogOption
+   #11 = NameAndType        #13:#14       // text:Lcom/google/gson/JsonElement;
+   #12 = Utf8               top/yourzi/dialog/model/DialogOption
+   #13 = Utf8               text
+   #14 = Utf8               Lcom/google/gson/JsonElement;
+   #15 = Methodref          #10.#16       // top/yourzi/dialog/model/DialogOption.placeHolderReplace:(Ljava/lang/String;Ljava/lang/String;Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/Component;
+   #16 = NameAndType        #17:#18       // placeHolderReplace:(Ljava/lang/String;Ljava/lang/String;Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/Component;
+   #17 = Utf8               placeHolderReplace
+   #18 = Utf8               (Ljava/lang/String;Ljava/lang/String;Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/Component;
+   #19 = Methodref          #20.#21       // com/google/gson/JsonElement.isJsonNull:()Z
+   #20 = Class              #22           // com/google/gson/JsonElement
+   #21 = NameAndType        #23:#24       // isJsonNull:()Z
+   #22 = Utf8               com/google/gson/JsonElement
+   #23 = Utf8               isJsonNull
+   #24 = Utf8               ()Z
+   #25 = InterfaceMethodref #26.#27       // net/minecraft/network/chat/Component.empty:()Lnet/minecraft/network/chat/MutableComponent;
+   #26 = Class              #28           // net/minecraft/network/chat/Component
+   #27 = NameAndType        #29:#30       // empty:()Lnet/minecraft/network/chat/MutableComponent;
+   #28 = Utf8               net/minecraft/network/chat/Component
+   #29 = Utf8               empty
+   #30 = Utf8               ()Lnet/minecraft/network/chat/MutableComponent;
+   #31 = String             #32           //
+   #32 = Utf8
+   #33 = Methodref          #20.#34       // com/google/gson/JsonElement.isJsonObject:()Z
+   #34 = NameAndType        #35:#24       // isJsonObject:()Z
+   #35 = Utf8               isJsonObject
+   #36 = Methodref          #20.#37       // com/google/gson/JsonElement.getAsJsonObject:()Lcom/google/gson/JsonObject;
+   #37 = NameAndType        #38:#39       // getAsJsonObject:()Lcom/google/gson/JsonObject;
+   #38 = Utf8               getAsJsonObject
+   #39 = Utf8               ()Lcom/google/gson/JsonObject;
+   #40 = Methodref          #41.#42       // com/google/gson/JsonObject.deepCopy:()Lcom/google/gson/JsonObject;
+   #41 = Class              #43           // com/google/gson/JsonObject
+   #42 = NameAndType        #44:#39       // deepCopy:()Lcom/google/gson/JsonObject;
+   #43 = Utf8               com/google/gson/JsonObject
+   #44 = Utf8               deepCopy
+   #45 = Methodref          #10.#46       // top/yourzi/dialog/model/DialogOption.performDeepPlaceholderReplace:(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Z
+   #46 = NameAndType        #47:#48       // performDeepPlaceholderReplace:(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Z
+   #47 = Utf8               performDeepPlaceholderReplace
+   #48 = Utf8               (Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Z
+   #49 = Methodref          #50.#51       // net/minecraft/network/chat/Component$Serializer.fromJson:(Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/MutableComponent;
+   #50 = Class              #52           // net/minecraft/network/chat/Component$Serializer
+   #51 = NameAndType        #53:#54       // fromJson:(Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/MutableComponent;
+   #52 = Utf8               net/minecraft/network/chat/Component$Serializer
+   #53 = Utf8               fromJson
+   #54 = Utf8               (Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/MutableComponent;
+   #55 = Class              #56           // com/google/gson/JsonSyntaxException
+   #56 = Utf8               com/google/gson/JsonSyntaxException
+   #57 = Methodref          #10.#58       // top/yourzi/dialog/model/DialogOption.replaceTextInComponent:(Lnet/minecraft/network/chat/Component;Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+   #58 = NameAndType        #59:#60       // replaceTextInComponent:(Lnet/minecraft/network/chat/Component;Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+   #59 = Utf8               replaceTextInComponent
+   #60 = Utf8               (Lnet/minecraft/network/chat/Component;Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+   #61 = Methodref          #20.#62       // com/google/gson/JsonElement.isJsonArray:()Z
+   #62 = NameAndType        #63:#24       // isJsonArray:()Z
+   #63 = Utf8               isJsonArray
+   #64 = Methodref          #20.#65       // com/google/gson/JsonElement.getAsJsonArray:()Lcom/google/gson/JsonArray;
+   #65 = NameAndType        #66:#67       // getAsJsonArray:()Lcom/google/gson/JsonArray;
+   #66 = Utf8               getAsJsonArray
+   #67 = Utf8               ()Lcom/google/gson/JsonArray;
+   #68 = Methodref          #69.#70       // com/google/gson/JsonArray.iterator:()Ljava/util/Iterator;
+   #69 = Class              #71           // com/google/gson/JsonArray
+   #70 = NameAndType        #72:#73       // iterator:()Ljava/util/Iterator;
+   #71 = Utf8               com/google/gson/JsonArray
+   #72 = Utf8               iterator
+   #73 = Utf8               ()Ljava/util/Iterator;
+   #74 = InterfaceMethodref #75.#76       // java/util/Iterator.hasNext:()Z
+   #75 = Class              #77           // java/util/Iterator
+   #76 = NameAndType        #78:#24       // hasNext:()Z
+   #77 = Utf8               java/util/Iterator
+   #78 = Utf8               hasNext
+   #79 = InterfaceMethodref #75.#80       // java/util/Iterator.next:()Ljava/lang/Object;
+   #80 = NameAndType        #81:#82       // next:()Ljava/lang/Object;
+   #81 = Utf8               next
+   #82 = Utf8               ()Ljava/lang/Object;
+   #83 = Methodref          #84.#85       // net/minecraft/network/chat/MutableComponent.append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+   #84 = Class              #86           // net/minecraft/network/chat/MutableComponent
+   #85 = NameAndType        #87:#88       // append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+   #86 = Utf8               net/minecraft/network/chat/MutableComponent
+   #87 = Utf8               append
+   #88 = Utf8               (Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+   #89 = Methodref          #20.#90       // com/google/gson/JsonElement.isJsonPrimitive:()Z
+   #90 = NameAndType        #91:#24       // isJsonPrimitive:()Z
+   #91 = Utf8               isJsonPrimitive
+   #92 = Methodref          #20.#93       // com/google/gson/JsonElement.getAsJsonPrimitive:()Lcom/google/gson/JsonPrimitive;
+   #93 = NameAndType        #94:#95       // getAsJsonPrimitive:()Lcom/google/gson/JsonPrimitive;
+   #94 = Utf8               getAsJsonPrimitive
+   #95 = Utf8               ()Lcom/google/gson/JsonPrimitive;
+   #96 = Methodref          #97.#98       // com/google/gson/JsonPrimitive.isString:()Z
+   #97 = Class              #99           // com/google/gson/JsonPrimitive
+   #98 = NameAndType        #100:#24      // isString:()Z
+   #99 = Utf8               com/google/gson/JsonPrimitive
+  #100 = Utf8               isString
+  #101 = Methodref          #20.#102      // com/google/gson/JsonElement.getAsString:()Ljava/lang/String;
+  #102 = NameAndType        #103:#104     // getAsString:()Ljava/lang/String;
+  #103 = Utf8               getAsString
+  #104 = Utf8               ()Ljava/lang/String;
+  #105 = Methodref          #106.#107     // java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+  #106 = Class              #108          // java/lang/String
+  #107 = NameAndType        #109:#110     // replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+  #108 = Utf8               java/lang/String
+  #109 = Utf8               replace
+  #110 = Utf8               (Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+  #111 = InterfaceMethodref #26.#112      // net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+  #112 = NameAndType        #113:#114     // literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+  #113 = Utf8               literal
+  #114 = Utf8               (Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+  #115 = InterfaceMethodref #26.#116      // net/minecraft/network/chat/Component.getStyle:()Lnet/minecraft/network/chat/Style;
+  #116 = NameAndType        #117:#118     // getStyle:()Lnet/minecraft/network/chat/Style;
+  #117 = Utf8               getStyle
+  #118 = Utf8               ()Lnet/minecraft/network/chat/Style;
+  #119 = Methodref          #84.#120      // net/minecraft/network/chat/MutableComponent.setStyle:(Lnet/minecraft/network/chat/Style;)Lnet/minecraft/network/chat/MutableComponent;
+  #120 = NameAndType        #121:#122     // setStyle:(Lnet/minecraft/network/chat/Style;)Lnet/minecraft/network/chat/MutableComponent;
+  #121 = Utf8               setStyle
+  #122 = Utf8               (Lnet/minecraft/network/chat/Style;)Lnet/minecraft/network/chat/MutableComponent;
+  #123 = InvokeDynamic      #0:#124       // #0:accept:(Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;)Lnet/minecraft/network/chat/FormattedText$StyledContentConsumer;
+  #124 = NameAndType        #125:#126     // accept:(Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;)Lnet/minecraft/network/chat/FormattedText$StyledContentConsumer;
+  #125 = Utf8               accept
+  #126 = Utf8               (Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;)Lnet/minecraft/network/chat/FormattedText$StyledContentConsumer;
+  #127 = Fieldref           #128.#129     // net/minecraft/network/chat/Style.EMPTY:Lnet/minecraft/network/chat/Style;
+  #128 = Class              #130          // net/minecraft/network/chat/Style
+  #129 = NameAndType        #131:#132     // EMPTY:Lnet/minecraft/network/chat/Style;
+  #130 = Utf8               net/minecraft/network/chat/Style
+  #131 = Utf8               EMPTY
+  #132 = Utf8               Lnet/minecraft/network/chat/Style;
+  #133 = InterfaceMethodref #26.#134      // net/minecraft/network/chat/Component.visit:(Lnet/minecraft/network/chat/FormattedText$StyledContentConsumer;Lnet/minecraft/network/chat/Style;)Ljava/util/Optional;
+  #134 = NameAndType        #135:#136     // visit:(Lnet/minecraft/network/chat/FormattedText$StyledContentConsumer;Lnet/minecraft/network/chat/Style;)Ljava/util/Optional;
+  #135 = Utf8               visit
+  #136 = Utf8               (Lnet/minecraft/network/chat/FormattedText$StyledContentConsumer;Lnet/minecraft/network/chat/Style;)Ljava/util/Optional;
+  #137 = Class              #138          // java/util/ArrayList
+  #138 = Utf8               java/util/ArrayList
+  #139 = Methodref          #41.#140      // com/google/gson/JsonObject.entrySet:()Ljava/util/Set;
+  #140 = NameAndType        #141:#142     // entrySet:()Ljava/util/Set;
+  #141 = Utf8               entrySet
+  #142 = Utf8               ()Ljava/util/Set;
+  #143 = Methodref          #137.#144     // java/util/ArrayList."<init>":(Ljava/util/Collection;)V
+  #144 = NameAndType        #5:#145       // "<init>":(Ljava/util/Collection;)V
+  #145 = Utf8               (Ljava/util/Collection;)V
+  #146 = Methodref          #137.#70      // java/util/ArrayList.iterator:()Ljava/util/Iterator;
+  #147 = Class              #148          // java/util/Map$Entry
+  #148 = Utf8               java/util/Map$Entry
+  #149 = InterfaceMethodref #147.#150     // java/util/Map$Entry.getKey:()Ljava/lang/Object;
+  #150 = NameAndType        #151:#82      // getKey:()Ljava/lang/Object;
+  #151 = Utf8               getKey
+  #152 = InterfaceMethodref #147.#153     // java/util/Map$Entry.getValue:()Ljava/lang/Object;
+  #153 = NameAndType        #154:#82      // getValue:()Ljava/lang/Object;
+  #154 = Utf8               getValue
+  #155 = Methodref          #106.#156     // java/lang/String.equals:(Ljava/lang/Object;)Z
+  #156 = NameAndType        #157:#158     // equals:(Ljava/lang/Object;)Z
+  #157 = Utf8               equals
+  #158 = Utf8               (Ljava/lang/Object;)Z
+  #159 = Methodref          #41.#160      // com/google/gson/JsonObject.addProperty:(Ljava/lang/String;Ljava/lang/String;)V
+  #160 = NameAndType        #161:#162     // addProperty:(Ljava/lang/String;Ljava/lang/String;)V
+  #161 = Utf8               addProperty
+  #162 = Utf8               (Ljava/lang/String;Ljava/lang/String;)V
+  #163 = Methodref          #10.#164      // top/yourzi/dialog/model/DialogOption.performDeepPlaceholderReplaceInArray:(Lcom/google/gson/JsonArray;Ljava/lang/String;Ljava/lang/String;)Z
+  #164 = NameAndType        #165:#166     // performDeepPlaceholderReplaceInArray:(Lcom/google/gson/JsonArray;Ljava/lang/String;Ljava/lang/String;)Z
+  #165 = Utf8               performDeepPlaceholderReplaceInArray
+  #166 = Utf8               (Lcom/google/gson/JsonArray;Ljava/lang/String;Ljava/lang/String;)Z
+  #167 = Methodref          #69.#168      // com/google/gson/JsonArray.size:()I
+  #168 = NameAndType        #169:#170     // size:()I
+  #169 = Utf8               size
+  #170 = Utf8               ()I
+  #171 = Methodref          #69.#172      // com/google/gson/JsonArray.get:(I)Lcom/google/gson/JsonElement;
+  #172 = NameAndType        #173:#174     // get:(I)Lcom/google/gson/JsonElement;
+  #173 = Utf8               get
+  #174 = Utf8               (I)Lcom/google/gson/JsonElement;
+  #175 = Methodref          #97.#176      // com/google/gson/JsonPrimitive."<init>":(Ljava/lang/String;)V
+  #176 = NameAndType        #5:#177       // "<init>":(Ljava/lang/String;)V
+  #177 = Utf8               (Ljava/lang/String;)V
+  #178 = Methodref          #69.#179      // com/google/gson/JsonArray.set:(ILcom/google/gson/JsonElement;)Lcom/google/gson/JsonElement;
+  #179 = NameAndType        #180:#181     // set:(ILcom/google/gson/JsonElement;)Lcom/google/gson/JsonElement;
+  #180 = Utf8               set
+  #181 = Utf8               (ILcom/google/gson/JsonElement;)Lcom/google/gson/JsonElement;
+  #182 = Fieldref           #10.#183      // top/yourzi/dialog/model/DialogOption.targetId:Ljava/lang/String;
+  #183 = NameAndType        #184:#185     // targetId:Ljava/lang/String;
+  #184 = Utf8               targetId
+  #185 = Utf8               Ljava/lang/String;
+  #186 = Fieldref           #10.#187      // top/yourzi/dialog/model/DialogOption.command:Ljava/util/List;
+  #187 = NameAndType        #188:#189     // command:Ljava/util/List;
+  #188 = Utf8               command
+  #189 = Utf8               Ljava/util/List;
+  #190 = Fieldref           #10.#191      // top/yourzi/dialog/model/DialogOption.visibilityCommand:Ljava/lang/String;
+  #191 = NameAndType        #192:#185     // visibilityCommand:Ljava/lang/String;
+  #192 = Utf8               visibilityCommand
+  #193 = Methodref          #194.#195     // java/util/Optional.empty:()Ljava/util/Optional;
+  #194 = Class              #196          // java/util/Optional
+  #195 = NameAndType        #29:#197      // empty:()Ljava/util/Optional;
+  #196 = Utf8               java/util/Optional
+  #197 = Utf8               ()Ljava/util/Optional;
+  #198 = Utf8               RuntimeVisibleAnnotations
+  #199 = Utf8               Lcom/google/gson/annotations/SerializedName;
+  #200 = Utf8               value
+  #201 = Utf8               target
+  #202 = Utf8               Signature
+  #203 = Utf8               Ljava/util/List<Ljava/lang/String;>;
+  #204 = Utf8               commands
+  #205 = Utf8               visibility_command
+  #206 = Utf8               cachedTextComponent
+  #207 = Utf8               Lnet/minecraft/network/chat/Component;
+  #208 = Utf8               Code
+  #209 = Utf8               LineNumberTable
+  #210 = Utf8               LocalVariableTable
+  #211 = Utf8               this
+  #212 = Utf8               Ltop/yourzi/dialog/model/DialogOption;
+  #213 = Utf8               getText
+  #214 = Utf8               (Lnet/minecraft/core/HolderLookup$Provider;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+  #215 = Utf8               provider
+  #216 = Utf8               Lnet/minecraft/core/HolderLookup$Provider;
+  #217 = Utf8               playerName
+  #218 = Utf8               componentAfterJsonProcessing
+  #219 = Utf8               e2
+  #220 = Utf8               Lcom/google/gson/JsonSyntaxException;
+  #221 = Utf8               e
+  #222 = Utf8               jsonObjectCopy
+  #223 = Utf8               Lcom/google/gson/JsonObject;
+  #224 = Utf8               element
+  #225 = Utf8               combinedText
+  #226 = Utf8               Lnet/minecraft/network/chat/MutableComponent;
+  #227 = Utf8               jsonArray
+  #228 = Utf8               Lcom/google/gson/JsonArray;
+  #229 = Utf8               component
+  #230 = Utf8               fromString
+  #231 = Utf8               toString
+  #232 = Utf8               targetElement
+  #233 = Utf8               pString
+  #234 = Utf8               StackMapTable
+  #235 = Class              #236          // net/minecraft/core/HolderLookup$Provider
+  #236 = Utf8               net/minecraft/core/HolderLookup$Provider
+  #237 = Utf8               placeholder
+  #238 = Utf8               replacement
+  #239 = Utf8               newComponent
+  #240 = Utf8               originalString
+  #241 = Utf8               replacedString
+  #242 = Utf8               key
+  #243 = Utf8               entry
+  #244 = Utf8               Ljava/util/Map$Entry;
+  #245 = Utf8               jsonObject
+  #246 = Utf8               modified
+  #247 = Utf8               Z
+  #248 = Utf8               LocalVariableTypeTable
+  #249 = Utf8               Ljava/util/Map$Entry<Ljava/lang/String;Lcom/google/gson/JsonElement;>;
+  #250 = Utf8               nestedObject
+  #251 = Utf8               elementModifiedInLoop
+  #252 = Utf8               i
+  #253 = Utf8               I
+  #254 = Utf8               overallArrayModified
+  #255 = Utf8               setText
+  #256 = Utf8               (Lcom/google/gson/JsonElement;)V
+  #257 = Utf8               RuntimeInvisibleAnnotations
+  #258 = Utf8               Llombok/Generated;
+  #259 = Utf8               getTargetId
+  #260 = Utf8               setTargetId
+  #261 = Utf8               getCommand
+  #262 = Utf8               ()Ljava/util/List;
+  #263 = Utf8               ()Ljava/util/List<Ljava/lang/String;>;
+  #264 = Utf8               setCommand
+  #265 = Utf8               (Ljava/util/List;)V
+  #266 = Utf8               (Ljava/util/List<Ljava/lang/String;>;)V
+  #267 = Utf8               getVisibilityCommand
+  #268 = Utf8               setVisibilityCommand
+  #269 = Utf8               lambda$replaceTextInComponent$0
+  #270 = Utf8               (Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+  #271 = Utf8               style
+  #272 = Utf8               replacedText
+  #273 = Utf8               SourceFile
+  #274 = Utf8               DialogOption.java
+  #275 = Utf8               BootstrapMethods
+  #276 = MethodType         #277          //  (Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+  #277 = Utf8               (Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+  #278 = MethodHandle       6:#279        // REF_invokeStatic top/yourzi/dialog/model/DialogOption.lambda$replaceTextInComponent$0:(Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+  #279 = Methodref          #10.#280      // top/yourzi/dialog/model/DialogOption.lambda$replaceTextInComponent$0:(Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+  #280 = NameAndType        #269:#270     // lambda$replaceTextInComponent$0:(Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+  #281 = MethodHandle       6:#282        // REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #282 = Methodref          #283.#284     // java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #283 = Class              #285          // java/lang/invoke/LambdaMetafactory
+  #284 = NameAndType        #286:#287     // metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #285 = Utf8               java/lang/invoke/LambdaMetafactory
+  #286 = Utf8               metafactory
+  #287 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #288 = Utf8               InnerClasses
+  #289 = Class              #290          // net/minecraft/core/HolderLookup
+  #290 = Utf8               net/minecraft/core/HolderLookup
+  #291 = Utf8               Provider
+  #292 = Utf8               Serializer
+  #293 = Class              #294          // net/minecraft/network/chat/FormattedText$StyledContentConsumer
+  #294 = Utf8               net/minecraft/network/chat/FormattedText$StyledContentConsumer
+  #295 = Class              #296          // net/minecraft/network/chat/FormattedText
+  #296 = Utf8               net/minecraft/network/chat/FormattedText
+  #297 = Utf8               StyledContentConsumer
+  #298 = Class              #299          // java/util/Map
+  #299 = Utf8               java/util/Map
+  #300 = Utf8               Entry
+  #301 = Class              #302          // java/lang/invoke/MethodHandles$Lookup
+  #302 = Utf8               java/lang/invoke/MethodHandles$Lookup
+  #303 = Class              #304          // java/lang/invoke/MethodHandles
+  #304 = Utf8               java/lang/invoke/MethodHandles
+  #305 = Utf8               Lookup
+{
+  private com.google.gson.JsonElement text;
+    descriptor: Lcom/google/gson/JsonElement;
+    flags: (0x0002) ACC_PRIVATE
+
+  private java.lang.String targetId;
+    descriptor: Ljava/lang/String;
+    flags: (0x0002) ACC_PRIVATE
+    RuntimeVisibleAnnotations:
+      0: #199(#200=s#201)
+        com.google.gson.annotations.SerializedName(
+          value="target"
+        )
+
+  private java.util.List<java.lang.String> command;
+    descriptor: Ljava/util/List;
+    flags: (0x0002) ACC_PRIVATE
+    Signature: #203                         // Ljava/util/List<Ljava/lang/String;>;
+    RuntimeVisibleAnnotations:
+      0: #199(#200=s#204)
+        com.google.gson.annotations.SerializedName(
+          value="commands"
+        )
+
+  private java.lang.String visibilityCommand;
+    descriptor: Ljava/lang/String;
+    flags: (0x0002) ACC_PRIVATE
+    RuntimeVisibleAnnotations:
+      0: #199(#200=s#205)
+        com.google.gson.annotations.SerializedName(
+          value="visibility_command"
+        )
+
+  private transient net.minecraft.network.chat.Component cachedTextComponent;
+    descriptor: Lnet/minecraft/network/chat/Component;
+    flags: (0x0082) ACC_PRIVATE, ACC_TRANSIENT
+
+  public top.yourzi.dialog.model.DialogOption();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 52: 0
+        line 53: 4
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogOption;
+
+  public net.minecraft.network.chat.Component getText(net.minecraft.core.HolderLookup$Provider, java.lang.String);
+    descriptor: (Lnet/minecraft/core/HolderLookup$Provider;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=5, locals=3, args_size=3
+         0: aload_0
+         1: ldc           #7                  // String @i
+         3: aload_2
+         4: aload_0
+         5: getfield      #9                  // Field text:Lcom/google/gson/JsonElement;
+         8: aload_1
+         9: invokevirtual #15                 // Method placeHolderReplace:(Ljava/lang/String;Ljava/lang/String;Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/Component;
+        12: areturn
+      LineNumberTable:
+        line 56: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      13     0  this   Ltop/yourzi/dialog/model/DialogOption;
+            0      13     1 provider   Lnet/minecraft/core/HolderLookup$Provider;
+            0      13     2 playerName   Ljava/lang/String;
+
+  public net.minecraft.network.chat.Component placeHolderReplace(java.lang.String, java.lang.String, com.google.gson.JsonElement, net.minecraft.core.HolderLookup$Provider);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/Component;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=6, locals=10, args_size=5
+         0: aload_3
+         1: ifnull        11
+         4: aload_3
+         5: invokevirtual #19                 // Method com/google/gson/JsonElement.isJsonNull:()Z
+         8: ifeq          15
+        11: invokestatic  #25                 // InterfaceMethod net/minecraft/network/chat/Component.empty:()Lnet/minecraft/network/chat/MutableComponent;
+        14: areturn
+        15: aload_2
+        16: ifnonnull     24
+        19: ldc           #31                 // String
+        21: goto          25
+        24: aload_2
+        25: astore        5
+        27: aload_3
+        28: invokevirtual #33                 // Method com/google/gson/JsonElement.isJsonObject:()Z
+        31: ifeq          94
+        34: aload_3
+        35: invokevirtual #36                 // Method com/google/gson/JsonElement.getAsJsonObject:()Lcom/google/gson/JsonObject;
+        38: invokevirtual #40                 // Method com/google/gson/JsonObject.deepCopy:()Lcom/google/gson/JsonObject;
+        41: astore        6
+        43: aload_0
+        44: aload         6
+        46: aload_1
+        47: aload         5
+        49: invokevirtual #45                 // Method performDeepPlaceholderReplace:(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Z
+        52: pop
+        53: aload         6
+        55: aload         4
+        57: invokestatic  #49                 // Method net/minecraft/network/chat/Component$Serializer.fromJson:(Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/MutableComponent;
+        60: astore        7
+        62: goto          84
+        65: astore        8
+        67: aload_3
+        68: aload         4
+        70: invokestatic  #49                 // Method net/minecraft/network/chat/Component$Serializer.fromJson:(Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/MutableComponent;
+        73: astore        7
+        75: goto          84
+        78: astore        9
+        80: invokestatic  #25                 // InterfaceMethod net/minecraft/network/chat/Component.empty:()Lnet/minecraft/network/chat/MutableComponent;
+        83: areturn
+        84: aload_0
+        85: aload         7
+        87: aload_1
+        88: aload         5
+        90: invokevirtual #57                 // Method replaceTextInComponent:(Lnet/minecraft/network/chat/Component;Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+        93: areturn
+        94: aload_3
+        95: invokevirtual #61                 // Method com/google/gson/JsonElement.isJsonArray:()Z
+        98: ifeq          164
+       101: invokestatic  #25                 // InterfaceMethod net/minecraft/network/chat/Component.empty:()Lnet/minecraft/network/chat/MutableComponent;
+       104: astore        6
+       106: aload_3
+       107: invokevirtual #64                 // Method com/google/gson/JsonElement.getAsJsonArray:()Lcom/google/gson/JsonArray;
+       110: astore        7
+       112: aload         7
+       114: invokevirtual #68                 // Method com/google/gson/JsonArray.iterator:()Ljava/util/Iterator;
+       117: astore        8
+       119: aload         8
+       121: invokeinterface #74,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+       126: ifeq          161
+       129: aload         8
+       131: invokeinterface #79,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+       136: checkcast     #20                 // class com/google/gson/JsonElement
+       139: astore        9
+       141: aload         6
+       143: aload_0
+       144: aload_1
+       145: aload         5
+       147: aload         9
+       149: aload         4
+       151: invokevirtual #15                 // Method placeHolderReplace:(Ljava/lang/String;Ljava/lang/String;Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/Component;
+       154: invokevirtual #83                 // Method net/minecraft/network/chat/MutableComponent.append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+       157: pop
+       158: goto          119
+       161: aload         6
+       163: areturn
+       164: aload_3
+       165: invokevirtual #89                 // Method com/google/gson/JsonElement.isJsonPrimitive:()Z
+       168: ifeq          195
+       171: aload_3
+       172: invokevirtual #92                 // Method com/google/gson/JsonElement.getAsJsonPrimitive:()Lcom/google/gson/JsonPrimitive;
+       175: invokevirtual #96                 // Method com/google/gson/JsonPrimitive.isString:()Z
+       178: ifeq          195
+       181: aload_3
+       182: invokevirtual #101                // Method com/google/gson/JsonElement.getAsString:()Ljava/lang/String;
+       185: aload_1
+       186: aload         5
+       188: invokevirtual #105                // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+       191: invokestatic  #111                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+       194: areturn
+       195: aload_3
+       196: aload         4
+       198: invokestatic  #49                 // Method net/minecraft/network/chat/Component$Serializer.fromJson:(Lcom/google/gson/JsonElement;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/network/chat/MutableComponent;
+       201: astore        6
+       203: aload_0
+       204: aload         6
+       206: aload_1
+       207: aload         5
+       209: invokevirtual #57                 // Method replaceTextInComponent:(Lnet/minecraft/network/chat/Component;Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+       212: areturn
+       213: astore        6
+       215: invokestatic  #25                 // InterfaceMethod net/minecraft/network/chat/Component.empty:()Lnet/minecraft/network/chat/MutableComponent;
+       218: areturn
+      Exception table:
+         from    to  target type
+            53    62    65   Class com/google/gson/JsonSyntaxException
+            67    75    78   Class com/google/gson/JsonSyntaxException
+           195   212   213   Class com/google/gson/JsonSyntaxException
+      LineNumberTable:
+        line 61: 0
+        line 62: 11
+        line 64: 15
+        line 67: 27
+        line 68: 34
+        line 69: 43
+        line 73: 53
+        line 80: 62
+        line 74: 65
+        line 76: 67
+        line 79: 75
+        line 77: 78
+        line 78: 80
+        line 81: 84
+        line 83: 94
+        line 84: 101
+        line 85: 106
+        line 86: 112
+        line 87: 141
+        line 88: 158
+        line 89: 161
+        line 90: 164
+        line 91: 181
+        line 95: 195
+        line 96: 203
+        line 97: 213
+        line 98: 215
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           62       3     7 componentAfterJsonProcessing   Lnet/minecraft/network/chat/Component;
+           75       3     7 componentAfterJsonProcessing   Lnet/minecraft/network/chat/Component;
+           80       4     9    e2   Lcom/google/gson/JsonSyntaxException;
+           67      17     8     e   Lcom/google/gson/JsonSyntaxException;
+           43      51     6 jsonObjectCopy   Lcom/google/gson/JsonObject;
+           84      10     7 componentAfterJsonProcessing   Lnet/minecraft/network/chat/Component;
+          141      17     9 element   Lcom/google/gson/JsonElement;
+          106      58     6 combinedText   Lnet/minecraft/network/chat/MutableComponent;
+          112      52     7 jsonArray   Lcom/google/gson/JsonArray;
+          203      10     6 component   Lnet/minecraft/network/chat/Component;
+          215       4     6     e   Lcom/google/gson/JsonSyntaxException;
+            0     219     0  this   Ltop/yourzi/dialog/model/DialogOption;
+            0     219     1 fromString   Ljava/lang/String;
+            0     219     2 toString   Ljava/lang/String;
+            0     219     3 targetElement   Lcom/google/gson/JsonElement;
+            0     219     4 provider   Lnet/minecraft/core/HolderLookup$Provider;
+           27     192     5 pString   Ljava/lang/String;
+      StackMapTable: number_of_entries = 13
+        frame_type = 11 /* same */
+        frame_type = 3 /* same */
+        frame_type = 8 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ class java/lang/String ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 39
+          locals = [ class top/yourzi/dialog/model/DialogOption, class java/lang/String, class java/lang/String, class com/google/gson/JsonElement, class net/minecraft/core/HolderLookup$Provider, class java/lang/String, class com/google/gson/JsonObject ]
+          stack = [ class com/google/gson/JsonSyntaxException ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 12
+          locals = [ class top/yourzi/dialog/model/DialogOption, class java/lang/String, class java/lang/String, class com/google/gson/JsonElement, class net/minecraft/core/HolderLookup$Provider, class java/lang/String, class com/google/gson/JsonObject, top, class com/google/gson/JsonSyntaxException ]
+          stack = [ class com/google/gson/JsonSyntaxException ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 5
+          locals = [ class top/yourzi/dialog/model/DialogOption, class java/lang/String, class java/lang/String, class com/google/gson/JsonElement, class net/minecraft/core/HolderLookup$Provider, class java/lang/String, class com/google/gson/JsonObject, class net/minecraft/network/chat/Component ]
+          stack = []
+        frame_type = 249 /* chop */
+          offset_delta = 9
+        frame_type = 254 /* append */
+          offset_delta = 24
+          locals = [ class net/minecraft/network/chat/MutableComponent, class com/google/gson/JsonArray, class java/util/Iterator ]
+        frame_type = 250 /* chop */
+          offset_delta = 41
+        frame_type = 249 /* chop */
+          offset_delta = 2
+        frame_type = 30 /* same */
+        frame_type = 81 /* same_locals_1_stack_item */
+          stack = [ class com/google/gson/JsonSyntaxException ]
+
+  private net.minecraft.network.chat.Component replaceTextInComponent(net.minecraft.network.chat.Component, java.lang.String, java.lang.String);
+    descriptor: (Lnet/minecraft/network/chat/Component;Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;
+    flags: (0x0002) ACC_PRIVATE
+    Code:
+      stack=4, locals=5, args_size=4
+         0: aload_1
+         1: ifnonnull     8
+         4: invokestatic  #25                 // InterfaceMethod net/minecraft/network/chat/Component.empty:()Lnet/minecraft/network/chat/MutableComponent;
+         7: areturn
+         8: invokestatic  #25                 // InterfaceMethod net/minecraft/network/chat/Component.empty:()Lnet/minecraft/network/chat/MutableComponent;
+        11: astore        4
+        13: aload         4
+        15: aload_1
+        16: invokeinterface #115,  1          // InterfaceMethod net/minecraft/network/chat/Component.getStyle:()Lnet/minecraft/network/chat/Style;
+        21: invokevirtual #119                // Method net/minecraft/network/chat/MutableComponent.setStyle:(Lnet/minecraft/network/chat/Style;)Lnet/minecraft/network/chat/MutableComponent;
+        24: pop
+        25: aload_1
+        26: aload_2
+        27: aload_3
+        28: aload         4
+        30: invokedynamic #123,  0            // InvokeDynamic #0:accept:(Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;)Lnet/minecraft/network/chat/FormattedText$StyledContentConsumer;
+        35: getstatic     #127                // Field net/minecraft/network/chat/Style.EMPTY:Lnet/minecraft/network/chat/Style;
+        38: invokeinterface #133,  3          // InterfaceMethod net/minecraft/network/chat/Component.visit:(Lnet/minecraft/network/chat/FormattedText$StyledContentConsumer;Lnet/minecraft/network/chat/Style;)Ljava/util/Optional;
+        43: pop
+        44: aload         4
+        46: areturn
+      LineNumberTable:
+        line 103: 0
+        line 104: 4
+        line 107: 8
+        line 108: 13
+        line 110: 25
+        line 116: 44
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      47     0  this   Ltop/yourzi/dialog/model/DialogOption;
+            0      47     1 component   Lnet/minecraft/network/chat/Component;
+            0      47     2 placeholder   Ljava/lang/String;
+            0      47     3 replacement   Ljava/lang/String;
+           13      34     4 newComponent   Lnet/minecraft/network/chat/MutableComponent;
+      StackMapTable: number_of_entries = 1
+        frame_type = 8 /* same */
+
+  private boolean performDeepPlaceholderReplace(com.google.gson.JsonObject, java.lang.String, java.lang.String);
+    descriptor: (Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Z
+    flags: (0x0002) ACC_PRIVATE
+    Code:
+      stack=4, locals=11, args_size=4
+         0: iconst_0
+         1: istore        4
+         3: new           #137                // class java/util/ArrayList
+         6: dup
+         7: aload_1
+         8: invokevirtual #139                // Method com/google/gson/JsonObject.entrySet:()Ljava/util/Set;
+        11: invokespecial #143                // Method java/util/ArrayList."<init>":(Ljava/util/Collection;)V
+        14: invokevirtual #146                // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+        17: astore        5
+        19: aload         5
+        21: invokeinterface #74,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+        26: ifeq          184
+        29: aload         5
+        31: invokeinterface #79,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        36: checkcast     #147                // class java/util/Map$Entry
+        39: astore        6
+        41: aload         6
+        43: invokeinterface #149,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+        48: checkcast     #106                // class java/lang/String
+        51: astore        7
+        53: aload         6
+        55: invokeinterface #152,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+        60: checkcast     #20                 // class com/google/gson/JsonElement
+        63: astore        8
+        65: aload         8
+        67: invokevirtual #89                 // Method com/google/gson/JsonElement.isJsonPrimitive:()Z
+        70: ifeq          124
+        73: aload         8
+        75: invokevirtual #92                 // Method com/google/gson/JsonElement.getAsJsonPrimitive:()Lcom/google/gson/JsonPrimitive;
+        78: invokevirtual #96                 // Method com/google/gson/JsonPrimitive.isString:()Z
+        81: ifeq          124
+        84: aload         8
+        86: invokevirtual #101                // Method com/google/gson/JsonElement.getAsString:()Ljava/lang/String;
+        89: astore        9
+        91: aload         9
+        93: aload_2
+        94: aload_3
+        95: invokevirtual #105                // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+        98: astore        10
+       100: aload         9
+       102: aload         10
+       104: invokevirtual #155                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+       107: ifne          121
+       110: aload_1
+       111: aload         7
+       113: aload         10
+       115: invokevirtual #159                // Method com/google/gson/JsonObject.addProperty:(Ljava/lang/String;Ljava/lang/String;)V
+       118: iconst_1
+       119: istore        4
+       121: goto          181
+       124: aload         8
+       126: invokevirtual #33                 // Method com/google/gson/JsonElement.isJsonObject:()Z
+       129: ifeq          152
+       132: aload_0
+       133: aload         8
+       135: invokevirtual #36                 // Method com/google/gson/JsonElement.getAsJsonObject:()Lcom/google/gson/JsonObject;
+       138: aload_2
+       139: aload_3
+       140: invokevirtual #45                 // Method performDeepPlaceholderReplace:(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Z
+       143: ifeq          181
+       146: iconst_1
+       147: istore        4
+       149: goto          181
+       152: aload         8
+       154: invokevirtual #61                 // Method com/google/gson/JsonElement.isJsonArray:()Z
+       157: ifeq          181
+       160: aload         8
+       162: invokevirtual #64                 // Method com/google/gson/JsonElement.getAsJsonArray:()Lcom/google/gson/JsonArray;
+       165: astore        9
+       167: aload_0
+       168: aload         9
+       170: aload_2
+       171: aload_3
+       172: invokevirtual #163                // Method performDeepPlaceholderReplaceInArray:(Lcom/google/gson/JsonArray;Ljava/lang/String;Ljava/lang/String;)Z
+       175: ifeq          181
+       178: iconst_1
+       179: istore        4
+       181: goto          19
+       184: iload         4
+       186: ireturn
+      LineNumberTable:
+        line 120: 0
+        line 121: 3
+        line 122: 41
+        line 123: 53
+        line 125: 65
+        line 126: 84
+        line 127: 91
+        line 128: 100
+        line 129: 110
+        line 130: 118
+        line 132: 121
+        line 133: 132
+        line 134: 146
+        line 136: 152
+        line 137: 160
+        line 138: 167
+        line 139: 178
+        line 142: 181
+        line 143: 184
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           91      30     9 originalString   Ljava/lang/String;
+          100      21    10 replacedString   Ljava/lang/String;
+          167      14     9 jsonArray   Lcom/google/gson/JsonArray;
+           53     128     7   key   Ljava/lang/String;
+           65     116     8 value   Lcom/google/gson/JsonElement;
+           41     140     6 entry   Ljava/util/Map$Entry;
+            0     187     0  this   Ltop/yourzi/dialog/model/DialogOption;
+            0     187     1 jsonObject   Lcom/google/gson/JsonObject;
+            0     187     2 placeholder   Ljava/lang/String;
+            0     187     3 replacement   Ljava/lang/String;
+            3     184     4 modified   Z
+      LocalVariableTypeTable:
+        Start  Length  Slot  Name   Signature
+           41     140     6 entry   Ljava/util/Map$Entry<Ljava/lang/String;Lcom/google/gson/JsonElement;>;
+      StackMapTable: number_of_entries = 6
+        frame_type = 253 /* append */
+          offset_delta = 19
+          locals = [ int, class java/util/Iterator ]
+        frame_type = 254 /* append */
+          offset_delta = 101
+          locals = [ class java/util/Map$Entry, class java/lang/String, class com/google/gson/JsonElement ]
+        frame_type = 2 /* same */
+        frame_type = 27 /* same */
+        frame_type = 248 /* chop */
+          offset_delta = 28
+        frame_type = 250 /* chop */
+          offset_delta = 2
+
+  private boolean performDeepPlaceholderReplaceInArray(com.google.gson.JsonArray, java.lang.String, java.lang.String);
+    descriptor: (Lcom/google/gson/JsonArray;Ljava/lang/String;Ljava/lang/String;)Z
+    flags: (0x0002) ACC_PRIVATE
+    Code:
+      stack=5, locals=10, args_size=4
+         0: iconst_0
+         1: istore        4
+         3: iconst_0
+         4: istore        5
+         6: iload         5
+         8: aload_1
+         9: invokevirtual #167                // Method com/google/gson/JsonArray.size:()I
+        12: if_icmpge     164
+        15: aload_1
+        16: iload         5
+        18: invokevirtual #171                // Method com/google/gson/JsonArray.get:(I)Lcom/google/gson/JsonElement;
+        21: astore        6
+        23: iconst_0
+        24: istore        7
+        26: aload         6
+        28: invokevirtual #89                 // Method com/google/gson/JsonElement.isJsonPrimitive:()Z
+        31: ifeq          93
+        34: aload         6
+        36: invokevirtual #92                 // Method com/google/gson/JsonElement.getAsJsonPrimitive:()Lcom/google/gson/JsonPrimitive;
+        39: invokevirtual #96                 // Method com/google/gson/JsonPrimitive.isString:()Z
+        42: ifeq          93
+        45: aload         6
+        47: invokevirtual #101                // Method com/google/gson/JsonElement.getAsString:()Ljava/lang/String;
+        50: astore        8
+        52: aload         8
+        54: aload_2
+        55: aload_3
+        56: invokevirtual #105                // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+        59: astore        9
+        61: aload         8
+        63: aload         9
+        65: invokevirtual #155                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+        68: ifne          90
+        71: aload_1
+        72: iload         5
+        74: new           #97                 // class com/google/gson/JsonPrimitive
+        77: dup
+        78: aload         9
+        80: invokespecial #175                // Method com/google/gson/JsonPrimitive."<init>":(Ljava/lang/String;)V
+        83: invokevirtual #178                // Method com/google/gson/JsonArray.set:(ILcom/google/gson/JsonElement;)Lcom/google/gson/JsonElement;
+        86: pop
+        87: iconst_1
+        88: istore        7
+        90: goto          150
+        93: aload         6
+        95: invokevirtual #33                 // Method com/google/gson/JsonElement.isJsonObject:()Z
+        98: ifeq          125
+       101: aload         6
+       103: invokevirtual #36                 // Method com/google/gson/JsonElement.getAsJsonObject:()Lcom/google/gson/JsonObject;
+       106: astore        8
+       108: aload_0
+       109: aload         8
+       111: aload_2
+       112: aload_3
+       113: invokevirtual #45                 // Method performDeepPlaceholderReplace:(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Z
+       116: ifeq          122
+       119: iconst_1
+       120: istore        7
+       122: goto          150
+       125: aload         6
+       127: invokevirtual #61                 // Method com/google/gson/JsonElement.isJsonArray:()Z
+       130: ifeq          150
+       133: aload_0
+       134: aload         6
+       136: invokevirtual #64                 // Method com/google/gson/JsonElement.getAsJsonArray:()Lcom/google/gson/JsonArray;
+       139: aload_2
+       140: aload_3
+       141: invokevirtual #163                // Method performDeepPlaceholderReplaceInArray:(Lcom/google/gson/JsonArray;Ljava/lang/String;Ljava/lang/String;)Z
+       144: ifeq          150
+       147: iconst_1
+       148: istore        7
+       150: iload         7
+       152: ifeq          158
+       155: iconst_1
+       156: istore        4
+       158: iinc          5, 1
+       161: goto          6
+       164: iload         4
+       166: ireturn
+      LineNumberTable:
+        line 147: 0
+        line 148: 3
+        line 149: 15
+        line 150: 23
+        line 151: 26
+        line 152: 45
+        line 153: 52
+        line 154: 61
+        line 155: 71
+        line 156: 87
+        line 158: 90
+        line 159: 101
+        line 160: 108
+        line 161: 119
+        line 163: 122
+        line 164: 133
+        line 165: 147
+        line 168: 150
+        line 148: 158
+        line 170: 164
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           52      38     8 originalString   Ljava/lang/String;
+           61      29     9 replacedString   Ljava/lang/String;
+          108      14     8 nestedObject   Lcom/google/gson/JsonObject;
+           23     135     6 element   Lcom/google/gson/JsonElement;
+           26     132     7 elementModifiedInLoop   Z
+            6     158     5     i   I
+            0     167     0  this   Ltop/yourzi/dialog/model/DialogOption;
+            0     167     1 jsonArray   Lcom/google/gson/JsonArray;
+            0     167     2 placeholder   Ljava/lang/String;
+            0     167     3 replacement   Ljava/lang/String;
+            3     164     4 overallArrayModified   Z
+      StackMapTable: number_of_entries = 8
+        frame_type = 253 /* append */
+          offset_delta = 6
+          locals = [ int, int ]
+        frame_type = 253 /* append */
+          offset_delta = 83
+          locals = [ class com/google/gson/JsonElement, int ]
+        frame_type = 2 /* same */
+        frame_type = 28 /* same */
+        frame_type = 2 /* same */
+        frame_type = 24 /* same */
+        frame_type = 249 /* chop */
+          offset_delta = 7
+        frame_type = 250 /* chop */
+          offset_delta = 5
+
+  public void setText(com.google.gson.JsonElement);
+    descriptor: (Lcom/google/gson/JsonElement;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #9                  // Field text:Lcom/google/gson/JsonElement;
+         5: return
+      LineNumberTable:
+        line 28: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogOption;
+            0       6     1  text   Lcom/google/gson/JsonElement;
+    RuntimeInvisibleAnnotations:
+      0: #258()
+        lombok.Generated
+
+  public java.lang.String getTargetId();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #182                // Field targetId:Ljava/lang/String;
+         4: areturn
+      LineNumberTable:
+        line 32: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogOption;
+    RuntimeInvisibleAnnotations:
+      0: #258()
+        lombok.Generated
+
+  public void setTargetId(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #182                // Field targetId:Ljava/lang/String;
+         5: return
+      LineNumberTable:
+        line 33: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogOption;
+            0       6     1 targetId   Ljava/lang/String;
+    RuntimeInvisibleAnnotations:
+      0: #258()
+        lombok.Generated
+
+  public java.util.List<java.lang.String> getCommand();
+    descriptor: ()Ljava/util/List;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #186                // Field command:Ljava/util/List;
+         4: areturn
+      LineNumberTable:
+        line 38: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogOption;
+    Signature: #263                         // ()Ljava/util/List<Ljava/lang/String;>;
+    RuntimeInvisibleAnnotations:
+      0: #258()
+        lombok.Generated
+
+  public void setCommand(java.util.List<java.lang.String>);
+    descriptor: (Ljava/util/List;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #186                // Field command:Ljava/util/List;
+         5: return
+      LineNumberTable:
+        line 39: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogOption;
+            0       6     1 command   Ljava/util/List;
+      LocalVariableTypeTable:
+        Start  Length  Slot  Name   Signature
+            0       6     1 command   Ljava/util/List<Ljava/lang/String;>;
+    Signature: #266                         // (Ljava/util/List<Ljava/lang/String;>;)V
+    RuntimeInvisibleAnnotations:
+      0: #258()
+        lombok.Generated
+
+  public java.lang.String getVisibilityCommand();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #190                // Field visibilityCommand:Ljava/lang/String;
+         4: areturn
+      LineNumberTable:
+        line 44: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0  this   Ltop/yourzi/dialog/model/DialogOption;
+    RuntimeInvisibleAnnotations:
+      0: #258()
+        lombok.Generated
+
+  public void setVisibilityCommand(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: putfield      #190                // Field visibilityCommand:Ljava/lang/String;
+         5: return
+      LineNumberTable:
+        line 45: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       6     0  this   Ltop/yourzi/dialog/model/DialogOption;
+            0       6     1 visibilityCommand   Ljava/lang/String;
+    RuntimeInvisibleAnnotations:
+      0: #258()
+        lombok.Generated
+
+  private static java.util.Optional lambda$replaceTextInComponent$0(java.lang.String, java.lang.String, net.minecraft.network.chat.MutableComponent, net.minecraft.network.chat.Style, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+    flags: (0x100a) ACC_PRIVATE, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=3, locals=6, args_size=5
+         0: aload         4
+         2: aload_0
+         3: aload_1
+         4: invokevirtual #105                // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+         7: astore        5
+         9: aload_2
+        10: aload         5
+        12: invokestatic  #111                // InterfaceMethod net/minecraft/network/chat/Component.literal:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+        15: aload_3
+        16: invokevirtual #119                // Method net/minecraft/network/chat/MutableComponent.setStyle:(Lnet/minecraft/network/chat/Style;)Lnet/minecraft/network/chat/MutableComponent;
+        19: invokevirtual #83                 // Method net/minecraft/network/chat/MutableComponent.append:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+        22: pop
+        23: invokestatic  #193                // Method java/util/Optional.empty:()Ljava/util/Optional;
+        26: areturn
+      LineNumberTable:
+        line 111: 0
+        line 112: 9
+        line 113: 23
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      27     0 placeholder   Ljava/lang/String;
+            0      27     1 replacement   Ljava/lang/String;
+            0      27     2 newComponent   Lnet/minecraft/network/chat/MutableComponent;
+            0      27     3 style   Lnet/minecraft/network/chat/Style;
+            0      27     4  text   Ljava/lang/String;
+            9      18     5 replacedText   Ljava/lang/String;
+}
+SourceFile: "DialogOption.java"
+BootstrapMethods:
+  0: #281 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #276 (Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+      #278 REF_invokeStatic top/yourzi/dialog/model/DialogOption.lambda$replaceTextInComponent$0:(Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/network/chat/MutableComponent;Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+      #276 (Lnet/minecraft/network/chat/Style;Ljava/lang/String;)Ljava/util/Optional;
+InnerClasses:
+  public static #291= #235 of #289;       // Provider=class net/minecraft/core/HolderLookup$Provider of class net/minecraft/core/HolderLookup
+  public static #292= #50 of #26;         // Serializer=class net/minecraft/network/chat/Component$Serializer of class net/minecraft/network/chat/Component
+  public static #297= #293 of #295;       // StyledContentConsumer=class net/minecraft/network/chat/FormattedText$StyledContentConsumer of class net/minecraft/network/chat/FormattedText
+  public static #300= #147 of #298;       // Entry=class java/util/Map$Entry of class java/util/Map
+  public static final #305= #301 of #303; // Lookup=class java/lang/invoke/MethodHandles$Lookup of class java/lang/invoke/MethodHandles

@@ -1,0 +1,45 @@
+Picked up JAVA_TOOL_OPTIONS: -Dhttp.proxyHost=127.0.0.1 -Dhttp.proxyPort=7897 -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=7897 -Djava.net.preferIPv4Stack=true
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :createMinecraftArtifacts
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':createMinecraftArtifacts'.
+> Task :createMinecraftArtifacts FAILED
+> Error while evaluating property 'artifactManifestEntries' of task ':createMinecraftArtifacts'.
+   > Could not resolve all artifacts for configuration ':neoFormRuntimeDependenciesCompileClasspath'.
+      > Could not find com.mojang:blocklist:1.0.10.
+        Searched in the following locations:
+          - https://maven.neoforged.net/releases/com/mojang/blocklist/1.0.10/blocklist-1.0.10.pom
+          - https://repo.maven.apache.org/maven2/com/mojang/blocklist/1.0.10/blocklist-1.0.10.pom
+          - file:/D:/%E6%96%B0%E8%92%B8%E7%A8%8B/%E4%BD%A0%E5%A5%BD%E6%96%B0%E8%92%B8%E7%A8%8B1.7.2-Server/libraries/com/mojang/blocklist/1.0.10/blocklist-1.0.10.pom
+          - file:/D:/%E6%96%B0%E8%92%B8%E7%A8%8B/%E4%BD%A0%E5%A5%BD%E6%96%B0%E8%92%B8%E7%A8%8B1.7.2-Server/libraries/com/mojang/blocklist/1.0.10/blocklist-1.0.10.jar
+        Required by:
+            root project 'adastra_starrail' > net.neoforged:neoforge:21.1.236 > net.neoforged:neoform:1.21.1-20240808.144430 > net.neoforged:minecraft-dependencies:1.21.1
+      > Could not find com.mojang:patchy:2.2.10.
+        Searched in the following locations:
+          - https://maven.neoforged.net/releases/com/mojang/patchy/2.2.10/patchy-2.2.10.pom
+          - https://repo.maven.apache.org/maven2/com/mojang/patchy/2.2.10/patchy-2.2.10.pom
+          - file:/D:/%E6%96%B0%E8%92%B8%E7%A8%8B/%E4%BD%A0%E5%A5%BD%E6%96%B0%E8%92%B8%E7%A8%8B1.7.2-Server/libraries/com/mojang/patchy/2.2.10/patchy-2.2.10.pom
+          - file:/D:/%E6%96%B0%E8%92%B8%E7%A8%8B/%E4%BD%A0%E5%A5%BD%E6%96%B0%E8%92%B8%E7%A8%8B1.7.2-Server/libraries/com/mojang/patchy/2.2.10/patchy-2.2.10.jar
+        Required by:
+            root project 'adastra_starrail' > net.neoforged:neoforge:21.1.236 > net.neoforged:neoform:1.21.1-20240808.144430 > net.neoforged:minecraft-dependencies:1.21.1
+      > Could not find com.mojang:text2speech:1.17.9.
+        Searched in the following locations:
+          - https://maven.neoforged.net/releases/com/mojang/text2speech/1.17.9/text2speech-1.17.9.pom
+          - https://repo.maven.apache.org/maven2/com/mojang/text2speech/1.17.9/text2speech-1.17.9.pom
+          - file:/D:/%E6%96%B0%E8%92%B8%E7%A8%8B/%E4%BD%A0%E5%A5%BD%E6%96%B0%E8%92%B8%E7%A8%8B1.7.2-Server/libraries/com/mojang/text2speech/1.17.9/text2speech-1.17.9.pom
+          - file:/D:/%E6%96%B0%E8%92%B8%E7%A8%8B/%E4%BD%A0%E5%A5%BD%E6%96%B0%E8%92%B8%E7%A8%8B1.7.2-Server/libraries/com/mojang/text2speech/1.17.9/text2speech-1.17.9.jar
+        Required by:
+            root project 'adastra_starrail' > net.neoforged:neoforge:21.1.236 > net.neoforged:neoform:1.21.1-20240808.144430 > net.neoforged:minecraft-dependencies:1.21.1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 3m 12s
+1 actionable task: 1 executed

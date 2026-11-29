@@ -1,0 +1,110 @@
+[14:36:21.175] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.neoForgeVersion, 21.1.236, --fml.fmlVersion, 4.0.43, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, nogui] 
+[14:36:21.179] [main/INFO] [Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.13+9-LTS 
+[14:36:21.180] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.13 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0 
+[14:36:21.336] [main/INFO] [loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver 
+[14:36:21.447] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/D:/Ad_Astra/run/independent-server/libraries/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar%2373!/ Service=ModLauncher Env=SERVER 
+[14:36:21.793] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "server-1.21.1-20240808.144430-srg.jar" [locator: production server provider +net.neoforged:neoforge:21.1.236:server] 
+[14:36:21.833] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.236-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[D:\Ad_Astra\run\independent-server\libraries\net\neoforged\neoforge\21.1.236\neoforge-21.1.236-universal.jar]], reader: mod manifest] 
+[14:36:21.847] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "adastra-1.21.1-1.16.26-neoforge.jar" [locator: {mods folder locator at D:\Ad_Astra\run\independent-clients\mods}, reader: mod manifest] 
+[14:36:21.855] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "adastra_starrail-0.1.0-dev.jar" [locator: {mods folder locator at D:\Ad_Astra\run\independent-clients\mods}, reader: mod manifest] 
+[14:36:21.861] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "common-storage-lib-neoforge-1.21.1-0.0.10.jar" [locator: {mods folder locator at D:\Ad_Astra\run\independent-clients\mods}, reader: mod manifest] 
+[14:36:21.865] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "express_client_checks.jar" [locator: {mods folder locator at D:\Ad_Astra\run\independent-clients\mods}, reader: mod manifest] 
+[14:36:21.871] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "resourcefulconfig-neoforge-1.21-3.0.11.jar" [locator: {mods folder locator at D:\Ad_Astra\run\independent-clients\mods}, reader: mod manifest] 
+[14:36:21.877] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "resourcefullib-neoforge-1.21-3.0.12.jar" [locator: {mods folder locator at D:\Ad_Astra\run\independent-clients\mods}, reader: mod manifest] 
+[14:36:21.883] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "VNDialog-1.0.6-1.21.1.jar" [locator: {mods folder locator at D:\Ad_Astra\run\independent-clients\mods}, reader: mod manifest] 
+[14:36:22.025] [main/INFO] [loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 8 dependencies adding them to mods collection 
+[14:36:22.025] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.3.jar" [parent: neoforge-21.1.236-universal.jar, locator: jarinjar, reader: mod manifest] 
+[14:36:22.025] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "yabn-1.0.3.jar" [parent: resourcefullib-neoforge-1.21-3.0.12.jar, locator: jarinjar] 
+[14:36:22.025] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "bytecodecs-1.1.2.jar" [parent: resourcefullib-neoforge-1.21-3.0.12.jar, locator: jarinjar] 
+[14:36:22.027] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "jlayer-1.0.1.jar" [parent: adastra-1.21.1-1.16.26-neoforge.jar, locator: jarinjar] 
+[14:36:22.027] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "common-storage-lib-data-neoforge-1.21.1-0.0.10.jar" [parent: common-storage-lib-neoforge-1.21.1-0.0.10.jar, locator: jarinjar, reader: mod manifest] 
+[14:36:22.027] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "common-storage-lib-lookup-neoforge-1.21.1-0.0.10.jar" [parent: common-storage-lib-neoforge-1.21.1-0.0.10.jar, locator: jarinjar, reader: mod manifest] 
+[14:36:22.028] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "common-storage-lib-resources-neoforge-1.21.1-0.0.10.jar" [parent: common-storage-lib-neoforge-1.21.1-0.0.10.jar, locator: jarinjar, reader: mod manifest] 
+[14:36:22.028] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.1.236.jar" [parent: neoforge-21.1.236-universal.jar, locator: jarinjar, reader: mod manifest] 
+[14:36:22.030] [main/INFO] [loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Ad Astra 1.16.26 (ad_astra)
+		Ad Astra：星穹铁道 0.1.0-dev (adastra_starrail)
+		Common Storage Lib: Core 0.0.10 (common_storage_lib)
+		Common Storage Lib: Data 0.0.10 (common_storage_lib_data)
+		Common Storage Lib: Lookup 0.0.10 (common_storage_lib_lookup)
+		Common Storage Lib: Resources 0.0.10 (common_storage_lib_resources)
+		Isolated Express acceptance checks 1 (express_checks)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.236 (neoforge)
+		Resourceful Lib 3.0.12 (resourcefullib)
+		Resourcefulconfig 3.0.11 (resourcefulconfig)
+		VNDialog 1.0.6-1.21.1 (dialog) 
+[14:36:22.693] [main/INFO] [mixin/]: Compatibility level set to JAVA_21 
+[14:36:22.715] [main/INFO] [LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui] 
+[14:36:22.895] [main/WARN] [mixin/]: Reference map 'dialog.refmap.json' for dialog.mixins.json could not be read. If this is a development environment you can ignore this message 
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[14:36:25] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[14:36:32] [modloading-worker-0/INFO] [common_storage_lib/]: Common Storage Library Initialized
+[14:36:32] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.236, for MC 1.21.1
+[14:36:41] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[14:36:41] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/D:/Ad_Astra/run/independent-server/libraries/net/minecraft/server/1.21.1-20240808.144430/server-1.21.1-20240808.144430-srg.jar%23124!/assets/.mcassetsroot' uses unexpected schema
+[14:36:41] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/D:/Ad_Astra/run/independent-server/libraries/net/minecraft/server/1.21.1-20240808.144430/server-1.21.1-20240808.144430-srg.jar%23124!/data/.mcassetsroot' uses unexpected schema
+[14:36:42] [main/INFO] [minecraft/Main]: No existing world data, creating new world
+[14:36:44] [main/INFO] [minecraft/RecipeManager]: Loaded 1823 recipes
+[14:36:44] [main/INFO] [minecraft/AdvancementTree]: Loaded 1961 advancements
+[14:36:46] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.21.1
+[14:36:46] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[14:36:46] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[14:36:46] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[14:36:46] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.MinecraftClientException: Failed to read from https://api.minecraftservices.com/publickeys due to Read timed out
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:108) ~[authlib-6.0.54.jar%2398!/:?] {}
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:57) ~[authlib-6.0.54.jar%2398!/:?] {}
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:114) ~[authlib-6.0.54.jar%2398!/:?] {}
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo$1.run(YggdrasilServicesKeyInfo.java:89) ~[authlib-6.0.54.jar%2398!/:?] {}
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[?:?] {}
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?] {}
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[?:?] {}
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?] {}
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?] {}
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?] {}
+Caused by: java.net.SocketTimeoutException: Read timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:278) ~[?:?] {}
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:304) ~[?:?] {}
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346) ~[?:?] {}
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796) ~[?:?] {}
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketInputRecord.decode(SSLSocketInputRecord.java:160) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:111) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1505) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1420) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:455) ~[?:?] {}
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:426) ~[?:?] {}
+	at java.base/sun.net.www.protocol.https.HttpsClient.afterConnect(HttpsClient.java:593) ~[?:?] {}
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:190) ~[?:?] {}
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1707) ~[?:?] {}
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1632) ~[?:?] {}
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:531) ~[?:?] {}
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:307) ~[?:?] {}
+	at MC-BOOTSTRAP/authlib@6.0.54/com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:84) ~[authlib-6.0.54.jar%2398!/:?] {}
+	... 9 more
+[14:36:46] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on 127.0.0.1:25585
+[14:36:47] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using default channel type
+[14:36:48] [Server thread/WARN] [minecraft/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[14:36:48] [Server thread/WARN] [minecraft/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
+[14:36:48] [Server thread/WARN] [minecraft/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[14:36:48] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
+[14:36:48] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "validation"
+[14:36:52] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[14:36:52] [Worker-Main-13/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
+[14:36:52] [Worker-Main-14/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
+[14:36:53] [Worker-Main-7/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
+[14:36:53] [Worker-Main-14/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
+[14:36:54] [Worker-Main-26/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 18%
+[14:36:54] [Worker-Main-18/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 18%
+[14:36:55] [Worker-Main-21/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 51%
+[14:36:55] [Worker-Main-20/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 51%
+[14:36:56] [Worker-Main-28/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 83%
+[14:36:56] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 4159 ms
+[14:36:56] [Server thread/INFO] [minecraft/DedicatedServer]: Done (8.454s)! For help, type "help"
+[14:36:56] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler

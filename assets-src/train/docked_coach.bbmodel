@@ -1,0 +1,9517 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free",
+    "box_uv": false
+  },
+  "name": "Docked observation coach",
+  "resolution": {
+    "width": 1,
+    "height": 1
+  },
+  "elements": [
+    {
+      "name": "polished_blackstone",
+      "from": [
+        0,
+        1,
+        1
+      ],
+      "to": [
+        21,
+        2,
+        2
+      ],
+      "uuid": "48db66a4-0ae2-5496-b1d1-7884bdf94921",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        0,
+        1,
+        2
+      ],
+      "to": [
+        21,
+        2,
+        3
+      ],
+      "uuid": "6ffa9063-4616-5927-b897-dcfd8e90d1f4",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        0,
+        1,
+        3
+      ],
+      "to": [
+        21,
+        2,
+        4
+      ],
+      "uuid": "f3a6182f-971e-5be0-94fb-0564277fc898",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        0,
+        1,
+        4
+      ],
+      "to": [
+        21,
+        2,
+        5
+      ],
+      "uuid": "3a351200-a950-5608-a937-e6c6cee07799",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        0,
+        1,
+        5
+      ],
+      "to": [
+        21,
+        2,
+        6
+      ],
+      "uuid": "12e6d882-4c53-5dd0-8186-d5a8498bbbf6",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "cut_copper",
+      "from": [
+        0,
+        2,
+        0
+      ],
+      "to": [
+        20,
+        3,
+        1
+      ],
+      "uuid": "84c8f810-41c1-5775-8e7b-2f98c7237d69",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        }
+      }
+    },
+    {
+      "name": "cut_copper",
+      "from": [
+        0,
+        2,
+        1
+      ],
+      "to": [
+        20,
+        3,
+        2
+      ],
+      "uuid": "0fe85438-1393-5d17-999b-cdd521c58d84",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        }
+      }
+    },
+    {
+      "name": "cut_copper",
+      "from": [
+        0,
+        2,
+        2
+      ],
+      "to": [
+        20,
+        3,
+        3
+      ],
+      "uuid": "617a8cea-0c63-532d-a77b-fe19913d9b5e",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        }
+      }
+    },
+    {
+      "name": "cut_copper",
+      "from": [
+        0,
+        2,
+        3
+      ],
+      "to": [
+        20,
+        3,
+        4
+      ],
+      "uuid": "904916a7-0a3c-5614-a26a-f68b7b865433",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        }
+      }
+    },
+    {
+      "name": "cut_copper",
+      "from": [
+        0,
+        2,
+        4
+      ],
+      "to": [
+        20,
+        3,
+        5
+      ],
+      "uuid": "28b80bb9-4cb4-554f-8fe2-e4a42ae8cd1e",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        }
+      }
+    },
+    {
+      "name": "cut_copper",
+      "from": [
+        0,
+        2,
+        5
+      ],
+      "to": [
+        20,
+        3,
+        6
+      ],
+      "uuid": "f71c6988-8f38-5811-88a1-313a427cd05b",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        }
+      }
+    },
+    {
+      "name": "cut_copper",
+      "from": [
+        0,
+        2,
+        6
+      ],
+      "to": [
+        20,
+        3,
+        7
+      ],
+      "uuid": "067f2fb9-8122-577a-94dd-be25615b8527",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 2
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        0,
+        3,
+        0
+      ],
+      "to": [
+        2,
+        4,
+        1
+      ],
+      "uuid": "4c5d7dd9-24b7-54a8-a1eb-075ec6a4a39b",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        0,
+        3,
+        1
+      ],
+      "to": [
+        2,
+        4,
+        2
+      ],
+      "uuid": "6600ace1-7aa0-5b67-a9e2-1ad81166e6e6",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        0,
+        3,
+        2
+      ],
+      "to": [
+        22,
+        4,
+        3
+      ],
+      "uuid": "32683c8f-23d9-5182-837d-3d6bfeb5705b",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        0,
+        3,
+        3
+      ],
+      "to": [
+        22,
+        4,
+        4
+      ],
+      "uuid": "972c668b-ce32-5a36-b3c3-4640f5afaed4",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        0,
+        3,
+        4
+      ],
+      "to": [
+        22,
+        4,
+        5
+      ],
+      "uuid": "6c737148-9214-5377-a099-ba7874ea30c2",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        0,
+        3,
+        5
+      ],
+      "to": [
+        2,
+        4,
+        6
+      ],
+      "uuid": "98001753-b7b6-54aa-9f72-f288aceb0f15",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        0,
+        3,
+        6
+      ],
+      "to": [
+        2,
+        4,
+        7
+      ],
+      "uuid": "ff48c347-c5b9-5170-a502-a5c943e3b959",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        0,
+        4,
+        0
+      ],
+      "to": [
+        2,
+        5,
+        1
+      ],
+      "uuid": "8e225ba9-6269-54b4-931e-7fbb8f12b8a1",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        0,
+        4,
+        1
+      ],
+      "to": [
+        2,
+        5,
+        2
+      ],
+      "uuid": "c1f28946-972a-5bbe-85ef-feb9e4baadde",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        0,
+        4,
+        2
+      ],
+      "to": [
+        22,
+        5,
+        3
+      ],
+      "uuid": "7180b872-f77e-5058-970c-eae47b7f16d6",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        0,
+        4,
+        3
+      ],
+      "to": [
+        22,
+        5,
+        4
+      ],
+      "uuid": "318efedf-30a4-5d46-b862-86d4841ac33f",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        0,
+        4,
+        4
+      ],
+      "to": [
+        22,
+        5,
+        5
+      ],
+      "uuid": "eff7064b-2e66-55ea-9d46-663ae9b555a1",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        0,
+        4,
+        5
+      ],
+      "to": [
+        2,
+        5,
+        6
+      ],
+      "uuid": "aa49b3a7-ca72-567f-a1b2-7c412143e1f9",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        0,
+        4,
+        6
+      ],
+      "to": [
+        2,
+        5,
+        7
+      ],
+      "uuid": "888f3b8c-e70c-5f52-bf7a-ac5527a8516e",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "polished_deepslate",
+      "from": [
+        0,
+        5,
+        0
+      ],
+      "to": [
+        20,
+        6,
+        1
+      ],
+      "uuid": "98db8bd0-2219-5ef7-b1ee-c78a27b8c61a",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        }
+      }
+    },
+    {
+      "name": "polished_deepslate",
+      "from": [
+        0,
+        5,
+        1
+      ],
+      "to": [
+        20,
+        6,
+        2
+      ],
+      "uuid": "136d8a43-9ed4-593d-a176-a5631f56260a",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        }
+      }
+    },
+    {
+      "name": "polished_deepslate",
+      "from": [
+        0,
+        5,
+        2
+      ],
+      "to": [
+        22,
+        6,
+        3
+      ],
+      "uuid": "343daaf6-4221-52b5-bfa1-8320d0d1e3eb",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        }
+      }
+    },
+    {
+      "name": "polished_deepslate",
+      "from": [
+        0,
+        5,
+        3
+      ],
+      "to": [
+        22,
+        6,
+        4
+      ],
+      "uuid": "a627ebeb-4050-5543-926a-685ac130a79d",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        }
+      }
+    },
+    {
+      "name": "polished_deepslate",
+      "from": [
+        0,
+        5,
+        4
+      ],
+      "to": [
+        22,
+        6,
+        5
+      ],
+      "uuid": "dcecfb55-4b40-5b99-8d4e-fabb1e9f8354",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        }
+      }
+    },
+    {
+      "name": "polished_deepslate",
+      "from": [
+        0,
+        5,
+        5
+      ],
+      "to": [
+        20,
+        6,
+        6
+      ],
+      "uuid": "3834a85a-2794-5728-a4b7-c50bb33c0c1c",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        }
+      }
+    },
+    {
+      "name": "polished_deepslate",
+      "from": [
+        0,
+        5,
+        6
+      ],
+      "to": [
+        20,
+        6,
+        7
+      ],
+      "uuid": "80386f9b-6c51-5438-a0d7-f868da74053b",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 3
+        }
+      }
+    },
+    {
+      "name": "smooth_stone",
+      "from": [
+        0,
+        6,
+        1
+      ],
+      "to": [
+        20,
+        7,
+        2
+      ],
+      "uuid": "9d62e22c-3273-5c8d-b79b-532029bf0984",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        }
+      }
+    },
+    {
+      "name": "smooth_stone",
+      "from": [
+        0,
+        6,
+        2
+      ],
+      "to": [
+        20,
+        7,
+        3
+      ],
+      "uuid": "27a8c9e5-cf63-500b-8f5a-b20edf2ac33d",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        }
+      }
+    },
+    {
+      "name": "smooth_stone",
+      "from": [
+        0,
+        6,
+        3
+      ],
+      "to": [
+        20,
+        7,
+        4
+      ],
+      "uuid": "709f8274-7d91-5397-a45a-c1425a2bee4d",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        }
+      }
+    },
+    {
+      "name": "smooth_stone",
+      "from": [
+        0,
+        6,
+        4
+      ],
+      "to": [
+        20,
+        7,
+        5
+      ],
+      "uuid": "05703c96-d3fb-597d-b21a-d06137f63103",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        }
+      }
+    },
+    {
+      "name": "smooth_stone",
+      "from": [
+        0,
+        6,
+        5
+      ],
+      "to": [
+        20,
+        7,
+        6
+      ],
+      "uuid": "377813d8-ef6b-5907-b478-f963e4caca04",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 4
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        2,
+        0,
+        1
+      ],
+      "to": [
+        3,
+        1,
+        2
+      ],
+      "uuid": "74d1bbe6-039a-5875-9462-70d46374ebcd",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        3,
+        1,
+        3
+      ],
+      "uuid": "72ecd8ce-c4c5-5c58-9743-2beabdaf1ed0",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        2,
+        0,
+        3
+      ],
+      "to": [
+        3,
+        1,
+        4
+      ],
+      "uuid": "3499519c-53a7-504a-9445-16392f324cbc",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        2,
+        0,
+        4
+      ],
+      "to": [
+        3,
+        1,
+        5
+      ],
+      "uuid": "d3000a08-cad5-5512-806d-0e97fd9a9147",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        2,
+        0,
+        5
+      ],
+      "to": [
+        3,
+        1,
+        6
+      ],
+      "uuid": "5f0e0120-2b31-573f-ab97-e4e3618b7426",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "light_blue_stained_glass",
+      "from": [
+        2,
+        3,
+        0
+      ],
+      "to": [
+        4,
+        4,
+        1
+      ],
+      "uuid": "98d5bad1-af06-582f-b5a9-fd2ba4bfd918",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        }
+      }
+    },
+    {
+      "name": "ochre_froglight",
+      "from": [
+        2,
+        3,
+        1
+      ],
+      "to": [
+        4,
+        4,
+        2
+      ],
+      "uuid": "c948d7cb-635c-5016-b44c-84b38d0686fa",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        }
+      }
+    },
+    {
+      "name": "ochre_froglight",
+      "from": [
+        2,
+        3,
+        5
+      ],
+      "to": [
+        4,
+        4,
+        6
+      ],
+      "uuid": "7630f547-7abe-51c5-bb58-a154c4751b14",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        }
+      }
+    },
+    {
+      "name": "light_blue_stained_glass",
+      "from": [
+        2,
+        3,
+        6
+      ],
+      "to": [
+        4,
+        4,
+        7
+      ],
+      "uuid": "55ebbc42-f8d3-5437-8bad-cb7cce5d63fc",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        }
+      }
+    },
+    {
+      "name": "light_blue_stained_glass",
+      "from": [
+        2,
+        4,
+        0
+      ],
+      "to": [
+        4,
+        5,
+        1
+      ],
+      "uuid": "7822e6b5-c844-5d69-80e0-4b5d07334cf7",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        }
+      }
+    },
+    {
+      "name": "ochre_froglight",
+      "from": [
+        2,
+        4,
+        1
+      ],
+      "to": [
+        4,
+        5,
+        2
+      ],
+      "uuid": "98236e4b-b3f0-5246-b66e-a7434f8ee96e",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        }
+      }
+    },
+    {
+      "name": "ochre_froglight",
+      "from": [
+        2,
+        4,
+        5
+      ],
+      "to": [
+        4,
+        5,
+        6
+      ],
+      "uuid": "3e92e610-e3d8-5e18-acfc-3bacc611c4ca",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        }
+      }
+    },
+    {
+      "name": "light_blue_stained_glass",
+      "from": [
+        2,
+        4,
+        6
+      ],
+      "to": [
+        4,
+        5,
+        7
+      ],
+      "uuid": "44c69d57-3609-59ce-b70a-2e06f506ef49",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        4,
+        0,
+        1
+      ],
+      "to": [
+        5,
+        1,
+        2
+      ],
+      "uuid": "1e209ae2-5714-5d94-8883-8e9c394d9656",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        4,
+        0,
+        2
+      ],
+      "to": [
+        5,
+        1,
+        3
+      ],
+      "uuid": "3959de5a-912f-59e0-8579-9286aba8ab5f",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        4,
+        0,
+        3
+      ],
+      "to": [
+        5,
+        1,
+        4
+      ],
+      "uuid": "de4c9a74-a8fc-5e37-b81a-3285fc56d041",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        4,
+        0,
+        4
+      ],
+      "to": [
+        5,
+        1,
+        5
+      ],
+      "uuid": "2bd2f39b-e0a9-5041-ad6b-6736cb7186af",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        4,
+        0,
+        5
+      ],
+      "to": [
+        5,
+        1,
+        6
+      ],
+      "uuid": "733b81b5-2c5d-5632-aec3-00d5bc59bfa8",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        4,
+        3,
+        0
+      ],
+      "to": [
+        7,
+        4,
+        1
+      ],
+      "uuid": "fe70a0fb-9275-5223-b3df-c4ada1d5b3cc",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        4,
+        3,
+        1
+      ],
+      "to": [
+        7,
+        4,
+        2
+      ],
+      "uuid": "4c4673bd-bd4b-5dde-b233-8c1b2f06773f",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        4,
+        3,
+        5
+      ],
+      "to": [
+        7,
+        4,
+        6
+      ],
+      "uuid": "a554c05a-69e4-5c90-a566-6dd6125e894d",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        4,
+        3,
+        6
+      ],
+      "to": [
+        7,
+        4,
+        7
+      ],
+      "uuid": "6d9352ac-9356-509c-a36f-dc726830711e",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        4,
+        4,
+        0
+      ],
+      "to": [
+        7,
+        5,
+        1
+      ],
+      "uuid": "6727eefe-5500-5c4b-8ffb-cc44bee6550f",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        4,
+        4,
+        1
+      ],
+      "to": [
+        7,
+        5,
+        2
+      ],
+      "uuid": "d047c01f-7e56-5932-b911-79fe26650a24",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        4,
+        4,
+        5
+      ],
+      "to": [
+        7,
+        5,
+        6
+      ],
+      "uuid": "b0fa992a-0fc0-5983-a939-6c28b807b787",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        4,
+        4,
+        6
+      ],
+      "to": [
+        7,
+        5,
+        7
+      ],
+      "uuid": "8fb47893-5ef6-5573-83d0-3973ada75d1c",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "light_blue_stained_glass",
+      "from": [
+        7,
+        3,
+        0
+      ],
+      "to": [
+        9,
+        4,
+        1
+      ],
+      "uuid": "ba2a5508-2ca2-5af7-9b19-03d956341268",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        }
+      }
+    },
+    {
+      "name": "ochre_froglight",
+      "from": [
+        7,
+        3,
+        1
+      ],
+      "to": [
+        9,
+        4,
+        2
+      ],
+      "uuid": "3f6a9ae6-6dc9-5997-a9ee-acbba15b33be",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        }
+      }
+    },
+    {
+      "name": "ochre_froglight",
+      "from": [
+        7,
+        3,
+        5
+      ],
+      "to": [
+        9,
+        4,
+        6
+      ],
+      "uuid": "6d61dd7b-8bb0-56af-84b6-0d31bc1384fc",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        }
+      }
+    },
+    {
+      "name": "light_blue_stained_glass",
+      "from": [
+        7,
+        3,
+        6
+      ],
+      "to": [
+        9,
+        4,
+        7
+      ],
+      "uuid": "e6f06350-2524-5810-adb5-b6d989a3bfdb",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        }
+      }
+    },
+    {
+      "name": "light_blue_stained_glass",
+      "from": [
+        7,
+        4,
+        0
+      ],
+      "to": [
+        9,
+        5,
+        1
+      ],
+      "uuid": "f12bd75b-eb4a-57a8-86be-4284f2346aee",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        }
+      }
+    },
+    {
+      "name": "ochre_froglight",
+      "from": [
+        7,
+        4,
+        1
+      ],
+      "to": [
+        9,
+        5,
+        2
+      ],
+      "uuid": "c6412b44-9eec-5c72-b19b-ca97adf1a3d8",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        }
+      }
+    },
+    {
+      "name": "ochre_froglight",
+      "from": [
+        7,
+        4,
+        5
+      ],
+      "to": [
+        9,
+        5,
+        6
+      ],
+      "uuid": "e91b4a27-d705-5c1a-a59f-96de24a18155",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        }
+      }
+    },
+    {
+      "name": "light_blue_stained_glass",
+      "from": [
+        7,
+        4,
+        6
+      ],
+      "to": [
+        9,
+        5,
+        7
+      ],
+      "uuid": "25bf1411-bd4c-55d4-92d7-9f79477e378f",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        9,
+        3,
+        0
+      ],
+      "to": [
+        12,
+        4,
+        1
+      ],
+      "uuid": "edbc72a6-3d79-5293-813c-121736b27dab",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        9,
+        3,
+        1
+      ],
+      "to": [
+        12,
+        4,
+        2
+      ],
+      "uuid": "2405cf9e-59f0-50d4-99f8-84562314949e",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        9,
+        3,
+        5
+      ],
+      "to": [
+        12,
+        4,
+        6
+      ],
+      "uuid": "2c75cff8-3afb-5692-94ba-ccbe39d39963",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        9,
+        3,
+        6
+      ],
+      "to": [
+        12,
+        4,
+        7
+      ],
+      "uuid": "351de189-ddd6-58fe-afa0-ba5e754b32ac",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        9,
+        4,
+        0
+      ],
+      "to": [
+        12,
+        5,
+        1
+      ],
+      "uuid": "6682f20e-2535-5f16-9321-a0176d03032b",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        9,
+        4,
+        1
+      ],
+      "to": [
+        12,
+        5,
+        2
+      ],
+      "uuid": "332e0718-19bf-5710-8120-b76e59e19687",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        9,
+        4,
+        5
+      ],
+      "to": [
+        12,
+        5,
+        6
+      ],
+      "uuid": "e505b5f8-5ae4-52f2-b5c0-7dd4879f473c",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        9,
+        4,
+        6
+      ],
+      "to": [
+        12,
+        5,
+        7
+      ],
+      "uuid": "a87cdcde-208c-51df-a1da-b19d6f45df43",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "light_blue_stained_glass",
+      "from": [
+        12,
+        3,
+        0
+      ],
+      "to": [
+        14,
+        4,
+        1
+      ],
+      "uuid": "adfca5b1-8eac-5f10-8fa9-7d65159b0759",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        }
+      }
+    },
+    {
+      "name": "ochre_froglight",
+      "from": [
+        12,
+        3,
+        1
+      ],
+      "to": [
+        14,
+        4,
+        2
+      ],
+      "uuid": "d11ba3ff-1c5c-53d9-b949-696cc12eac06",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        }
+      }
+    },
+    {
+      "name": "ochre_froglight",
+      "from": [
+        12,
+        3,
+        5
+      ],
+      "to": [
+        14,
+        4,
+        6
+      ],
+      "uuid": "dea28d13-1344-54bb-bd15-0edc23227644",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        }
+      }
+    },
+    {
+      "name": "light_blue_stained_glass",
+      "from": [
+        12,
+        3,
+        6
+      ],
+      "to": [
+        14,
+        4,
+        7
+      ],
+      "uuid": "eaae6b90-d468-57ea-a21d-0964ac5a3383",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        }
+      }
+    },
+    {
+      "name": "light_blue_stained_glass",
+      "from": [
+        12,
+        4,
+        0
+      ],
+      "to": [
+        14,
+        5,
+        1
+      ],
+      "uuid": "4b8382f7-e6fb-597c-ae22-0fb7c1fb5e2d",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        }
+      }
+    },
+    {
+      "name": "ochre_froglight",
+      "from": [
+        12,
+        4,
+        1
+      ],
+      "to": [
+        14,
+        5,
+        2
+      ],
+      "uuid": "630a0d8e-dc97-59c8-93f7-f0de9eaf1566",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        }
+      }
+    },
+    {
+      "name": "ochre_froglight",
+      "from": [
+        12,
+        4,
+        5
+      ],
+      "to": [
+        14,
+        5,
+        6
+      ],
+      "uuid": "86084a39-327f-5c94-ac43-dcfeae62486c",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        }
+      }
+    },
+    {
+      "name": "light_blue_stained_glass",
+      "from": [
+        12,
+        4,
+        6
+      ],
+      "to": [
+        14,
+        5,
+        7
+      ],
+      "uuid": "4654a92f-9df1-5c95-8444-35df8e5d130c",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        14,
+        3,
+        0
+      ],
+      "to": [
+        17,
+        4,
+        1
+      ],
+      "uuid": "5d44c2ba-ed48-5eed-b7bc-1a84d873d27c",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        14,
+        3,
+        1
+      ],
+      "to": [
+        17,
+        4,
+        2
+      ],
+      "uuid": "f32b254d-0110-5a84-b87c-29b94f11b46d",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        14,
+        3,
+        5
+      ],
+      "to": [
+        17,
+        4,
+        6
+      ],
+      "uuid": "0526029c-7262-53c7-a44e-bee2d47ca7ab",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        14,
+        3,
+        6
+      ],
+      "to": [
+        17,
+        4,
+        7
+      ],
+      "uuid": "98ab92c6-48f0-503c-8600-748596905986",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        14,
+        4,
+        0
+      ],
+      "to": [
+        17,
+        5,
+        1
+      ],
+      "uuid": "eb9bee12-1780-55cf-8fb1-0db4fe611d0b",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        14,
+        4,
+        1
+      ],
+      "to": [
+        17,
+        5,
+        2
+      ],
+      "uuid": "55efb714-5c93-5224-bfa3-4f7952b08dec",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        14,
+        4,
+        5
+      ],
+      "to": [
+        17,
+        5,
+        6
+      ],
+      "uuid": "0f94b436-1f2f-530e-b424-082e57c9e624",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        14,
+        4,
+        6
+      ],
+      "to": [
+        17,
+        5,
+        7
+      ],
+      "uuid": "b319e2ca-dc1f-5d44-8934-f434b5330fce",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        15,
+        0,
+        1
+      ],
+      "to": [
+        16,
+        1,
+        2
+      ],
+      "uuid": "b5030bcc-ba24-5415-9d61-8ee8970a740a",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        15,
+        0,
+        2
+      ],
+      "to": [
+        16,
+        1,
+        3
+      ],
+      "uuid": "19ea95a8-78f3-52bb-8818-ac13ffccf74c",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        15,
+        0,
+        3
+      ],
+      "to": [
+        16,
+        1,
+        4
+      ],
+      "uuid": "c0087a00-0c7b-59f4-aa42-62e446afe77d",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        15,
+        0,
+        4
+      ],
+      "to": [
+        16,
+        1,
+        5
+      ],
+      "uuid": "9dde3e07-fd73-51b7-a8f4-e20f2777d0e9",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        15,
+        0,
+        5
+      ],
+      "to": [
+        16,
+        1,
+        6
+      ],
+      "uuid": "59d8e0e8-2f28-567d-83e6-d4e578396ea0",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        17,
+        0,
+        1
+      ],
+      "to": [
+        18,
+        1,
+        2
+      ],
+      "uuid": "b610844d-773a-54fb-b15e-cdfc6c0a67ea",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        17,
+        0,
+        2
+      ],
+      "to": [
+        18,
+        1,
+        3
+      ],
+      "uuid": "b4e8a129-d210-5be3-b4e2-c49732553e4d",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        17,
+        0,
+        3
+      ],
+      "to": [
+        18,
+        1,
+        4
+      ],
+      "uuid": "c2228abb-5ada-55b7-8dd3-879e1b957dbe",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        17,
+        0,
+        4
+      ],
+      "to": [
+        18,
+        1,
+        5
+      ],
+      "uuid": "49c876ed-1c98-5c47-b984-c806ef8bf458",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        17,
+        0,
+        5
+      ],
+      "to": [
+        18,
+        1,
+        6
+      ],
+      "uuid": "a6795e17-de17-5eea-b72b-a3ebde58b0f5",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "light_blue_stained_glass",
+      "from": [
+        17,
+        3,
+        0
+      ],
+      "to": [
+        19,
+        4,
+        1
+      ],
+      "uuid": "91595e40-7c68-51bc-9f06-63c7b9106635",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        }
+      }
+    },
+    {
+      "name": "ochre_froglight",
+      "from": [
+        17,
+        3,
+        1
+      ],
+      "to": [
+        19,
+        4,
+        2
+      ],
+      "uuid": "7a1bf27d-ade7-5745-8ee6-e902c64cece2",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        }
+      }
+    },
+    {
+      "name": "ochre_froglight",
+      "from": [
+        17,
+        3,
+        5
+      ],
+      "to": [
+        19,
+        4,
+        6
+      ],
+      "uuid": "acd119e4-0f71-5cfe-854d-7bc73d9b59b5",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        }
+      }
+    },
+    {
+      "name": "light_blue_stained_glass",
+      "from": [
+        17,
+        3,
+        6
+      ],
+      "to": [
+        19,
+        4,
+        7
+      ],
+      "uuid": "eb00fd3c-bac6-532d-b4b8-b7b8f7748445",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        }
+      }
+    },
+    {
+      "name": "light_blue_stained_glass",
+      "from": [
+        17,
+        4,
+        0
+      ],
+      "to": [
+        19,
+        5,
+        1
+      ],
+      "uuid": "e19d19d7-cad6-51fc-8b94-09b294561419",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        }
+      }
+    },
+    {
+      "name": "ochre_froglight",
+      "from": [
+        17,
+        4,
+        1
+      ],
+      "to": [
+        19,
+        5,
+        2
+      ],
+      "uuid": "7ae0d6a6-bcf1-5a3f-8071-0aad4d63d0ad",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        }
+      }
+    },
+    {
+      "name": "ochre_froglight",
+      "from": [
+        17,
+        4,
+        5
+      ],
+      "to": [
+        19,
+        5,
+        6
+      ],
+      "uuid": "185c8959-0fff-5e91-94dc-94d779250d6c",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 7
+        }
+      }
+    },
+    {
+      "name": "light_blue_stained_glass",
+      "from": [
+        17,
+        4,
+        6
+      ],
+      "to": [
+        19,
+        5,
+        7
+      ],
+      "uuid": "ad53e466-2ab4-59e1-84e3-017dbca89afa",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 6
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        19,
+        3,
+        0
+      ],
+      "to": [
+        20,
+        4,
+        1
+      ],
+      "uuid": "11fbc085-24b3-5a7e-a6aa-3d87409a68a1",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        19,
+        3,
+        1
+      ],
+      "to": [
+        22,
+        4,
+        2
+      ],
+      "uuid": "e4893b23-8231-5f1a-97c3-19a90c2f37b6",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        19,
+        3,
+        5
+      ],
+      "to": [
+        22,
+        4,
+        6
+      ],
+      "uuid": "40761c32-c9b8-583b-bf63-1c6936ac31d3",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        19,
+        3,
+        6
+      ],
+      "to": [
+        20,
+        4,
+        7
+      ],
+      "uuid": "371475db-bc16-57a7-8a15-7b817a0c46f4",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        19,
+        4,
+        0
+      ],
+      "to": [
+        20,
+        5,
+        1
+      ],
+      "uuid": "e59d0282-1e7c-5f0a-aee2-a809d8ab9a16",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        19,
+        4,
+        1
+      ],
+      "to": [
+        22,
+        5,
+        2
+      ],
+      "uuid": "f525e5f3-c67f-56f4-b6d3-c37b38f1155e",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        19,
+        4,
+        5
+      ],
+      "to": [
+        22,
+        5,
+        6
+      ],
+      "uuid": "8e44d08b-3f1e-53eb-abf8-e5d1d63e1818",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        19,
+        4,
+        6
+      ],
+      "to": [
+        20,
+        5,
+        7
+      ],
+      "uuid": "cab8b0e1-68bc-5c34-bbbd-b74395e6b55a",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        20,
+        2,
+        1
+      ],
+      "to": [
+        22,
+        3,
+        2
+      ],
+      "uuid": "f155a103-6962-53d1-9e53-c45a46120c1e",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        20,
+        2,
+        2
+      ],
+      "to": [
+        22,
+        3,
+        3
+      ],
+      "uuid": "f4ba499c-2330-5a53-a01d-bff6d9a555a4",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        20,
+        2,
+        3
+      ],
+      "to": [
+        22,
+        3,
+        4
+      ],
+      "uuid": "c44778cd-9287-5667-9d41-da82bc1c52d2",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        20,
+        2,
+        4
+      ],
+      "to": [
+        22,
+        3,
+        5
+      ],
+      "uuid": "83fd6f59-5aa8-54d6-82b9-a4a715454602",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "blue_terracotta",
+      "from": [
+        20,
+        2,
+        5
+      ],
+      "to": [
+        22,
+        3,
+        6
+      ],
+      "uuid": "f2bab7e4-350e-579e-9937-ba512580b539",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 1
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        22,
+        2,
+        2
+      ],
+      "to": [
+        23,
+        3,
+        3
+      ],
+      "uuid": "954fd869-d42b-5670-b112-323193f3a7ec",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        22,
+        2,
+        3
+      ],
+      "to": [
+        23,
+        3,
+        4
+      ],
+      "uuid": "753c6f7d-2f3a-5594-b750-3a84a7b83cc1",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        22,
+        2,
+        4
+      ],
+      "to": [
+        23,
+        3,
+        5
+      ],
+      "uuid": "6cdd842f-f715-5c4c-8749-4df486b88817",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        22,
+        3,
+        2
+      ],
+      "to": [
+        23,
+        4,
+        3
+      ],
+      "uuid": "3bbb2047-56c5-537c-916f-ccf26b61ca77",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "sea_lantern",
+      "from": [
+        22,
+        3,
+        3
+      ],
+      "to": [
+        23,
+        4,
+        4
+      ],
+      "uuid": "72f9ecb3-b54c-5fa2-9466-18da5d6c2e9d",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 5
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 5
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 5
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 5
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 5
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 5
+        }
+      }
+    },
+    {
+      "name": "polished_blackstone",
+      "from": [
+        22,
+        3,
+        4
+      ],
+      "to": [
+        23,
+        4,
+        5
+      ],
+      "uuid": "c5eac55d-2478-5b10-8ae6-9953c58513da",
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      }
+    }
+  ],
+  "outliner": [
+    "48db66a4-0ae2-5496-b1d1-7884bdf94921",
+    "6ffa9063-4616-5927-b897-dcfd8e90d1f4",
+    "f3a6182f-971e-5be0-94fb-0564277fc898",
+    "3a351200-a950-5608-a937-e6c6cee07799",
+    "12e6d882-4c53-5dd0-8186-d5a8498bbbf6",
+    "84c8f810-41c1-5775-8e7b-2f98c7237d69",
+    "0fe85438-1393-5d17-999b-cdd521c58d84",
+    "617a8cea-0c63-532d-a77b-fe19913d9b5e",
+    "904916a7-0a3c-5614-a26a-f68b7b865433",
+    "28b80bb9-4cb4-554f-8fe2-e4a42ae8cd1e",
+    "f71c6988-8f38-5811-88a1-313a427cd05b",
+    "067f2fb9-8122-577a-94dd-be25615b8527",
+    "4c5d7dd9-24b7-54a8-a1eb-075ec6a4a39b",
+    "6600ace1-7aa0-5b67-a9e2-1ad81166e6e6",
+    "32683c8f-23d9-5182-837d-3d6bfeb5705b",
+    "972c668b-ce32-5a36-b3c3-4640f5afaed4",
+    "6c737148-9214-5377-a099-ba7874ea30c2",
+    "98001753-b7b6-54aa-9f72-f288aceb0f15",
+    "ff48c347-c5b9-5170-a502-a5c943e3b959",
+    "8e225ba9-6269-54b4-931e-7fbb8f12b8a1",
+    "c1f28946-972a-5bbe-85ef-feb9e4baadde",
+    "7180b872-f77e-5058-970c-eae47b7f16d6",
+    "318efedf-30a4-5d46-b862-86d4841ac33f",
+    "eff7064b-2e66-55ea-9d46-663ae9b555a1",
+    "aa49b3a7-ca72-567f-a1b2-7c412143e1f9",
+    "888f3b8c-e70c-5f52-bf7a-ac5527a8516e",
+    "98db8bd0-2219-5ef7-b1ee-c78a27b8c61a",
+    "136d8a43-9ed4-593d-a176-a5631f56260a",
+    "343daaf6-4221-52b5-bfa1-8320d0d1e3eb",
+    "a627ebeb-4050-5543-926a-685ac130a79d",
+    "dcecfb55-4b40-5b99-8d4e-fabb1e9f8354",
+    "3834a85a-2794-5728-a4b7-c50bb33c0c1c",
+    "80386f9b-6c51-5438-a0d7-f868da74053b",
+    "9d62e22c-3273-5c8d-b79b-532029bf0984",
+    "27a8c9e5-cf63-500b-8f5a-b20edf2ac33d",
+    "709f8274-7d91-5397-a45a-c1425a2bee4d",
+    "05703c96-d3fb-597d-b21a-d06137f63103",
+    "377813d8-ef6b-5907-b478-f963e4caca04",
+    "74d1bbe6-039a-5875-9462-70d46374ebcd",
+    "72ecd8ce-c4c5-5c58-9743-2beabdaf1ed0",
+    "3499519c-53a7-504a-9445-16392f324cbc",
+    "d3000a08-cad5-5512-806d-0e97fd9a9147",
+    "5f0e0120-2b31-573f-ab97-e4e3618b7426",
+    "98d5bad1-af06-582f-b5a9-fd2ba4bfd918",
+    "c948d7cb-635c-5016-b44c-84b38d0686fa",
+    "7630f547-7abe-51c5-bb58-a154c4751b14",
+    "55ebbc42-f8d3-5437-8bad-cb7cce5d63fc",
+    "7822e6b5-c844-5d69-80e0-4b5d07334cf7",
+    "98236e4b-b3f0-5246-b66e-a7434f8ee96e",
+    "3e92e610-e3d8-5e18-acfc-3bacc611c4ca",
+    "44c69d57-3609-59ce-b70a-2e06f506ef49",
+    "1e209ae2-5714-5d94-8883-8e9c394d9656",
+    "3959de5a-912f-59e0-8579-9286aba8ab5f",
+    "de4c9a74-a8fc-5e37-b81a-3285fc56d041",
+    "2bd2f39b-e0a9-5041-ad6b-6736cb7186af",
+    "733b81b5-2c5d-5632-aec3-00d5bc59bfa8",
+    "fe70a0fb-9275-5223-b3df-c4ada1d5b3cc",
+    "4c4673bd-bd4b-5dde-b233-8c1b2f06773f",
+    "a554c05a-69e4-5c90-a566-6dd6125e894d",
+    "6d9352ac-9356-509c-a36f-dc726830711e",
+    "6727eefe-5500-5c4b-8ffb-cc44bee6550f",
+    "d047c01f-7e56-5932-b911-79fe26650a24",
+    "b0fa992a-0fc0-5983-a939-6c28b807b787",
+    "8fb47893-5ef6-5573-83d0-3973ada75d1c",
+    "ba2a5508-2ca2-5af7-9b19-03d956341268",
+    "3f6a9ae6-6dc9-5997-a9ee-acbba15b33be",
+    "6d61dd7b-8bb0-56af-84b6-0d31bc1384fc",
+    "e6f06350-2524-5810-adb5-b6d989a3bfdb",
+    "f12bd75b-eb4a-57a8-86be-4284f2346aee",
+    "c6412b44-9eec-5c72-b19b-ca97adf1a3d8",
+    "e91b4a27-d705-5c1a-a59f-96de24a18155",
+    "25bf1411-bd4c-55d4-92d7-9f79477e378f",
+    "edbc72a6-3d79-5293-813c-121736b27dab",
+    "2405cf9e-59f0-50d4-99f8-84562314949e",
+    "2c75cff8-3afb-5692-94ba-ccbe39d39963",
+    "351de189-ddd6-58fe-afa0-ba5e754b32ac",
+    "6682f20e-2535-5f16-9321-a0176d03032b",
+    "332e0718-19bf-5710-8120-b76e59e19687",
+    "e505b5f8-5ae4-52f2-b5c0-7dd4879f473c",
+    "a87cdcde-208c-51df-a1da-b19d6f45df43",
+    "adfca5b1-8eac-5f10-8fa9-7d65159b0759",
+    "d11ba3ff-1c5c-53d9-b949-696cc12eac06",
+    "dea28d13-1344-54bb-bd15-0edc23227644",
+    "eaae6b90-d468-57ea-a21d-0964ac5a3383",
+    "4b8382f7-e6fb-597c-ae22-0fb7c1fb5e2d",
+    "630a0d8e-dc97-59c8-93f7-f0de9eaf1566",
+    "86084a39-327f-5c94-ac43-dcfeae62486c",
+    "4654a92f-9df1-5c95-8444-35df8e5d130c",
+    "5d44c2ba-ed48-5eed-b7bc-1a84d873d27c",
+    "f32b254d-0110-5a84-b87c-29b94f11b46d",
+    "0526029c-7262-53c7-a44e-bee2d47ca7ab",
+    "98ab92c6-48f0-503c-8600-748596905986",
+    "eb9bee12-1780-55cf-8fb1-0db4fe611d0b",
+    "55efb714-5c93-5224-bfa3-4f7952b08dec",
+    "0f94b436-1f2f-530e-b424-082e57c9e624",
+    "b319e2ca-dc1f-5d44-8934-f434b5330fce",
+    "b5030bcc-ba24-5415-9d61-8ee8970a740a",
+    "19ea95a8-78f3-52bb-8818-ac13ffccf74c",
+    "c0087a00-0c7b-59f4-aa42-62e446afe77d",
+    "9dde3e07-fd73-51b7-a8f4-e20f2777d0e9",
+    "59d8e0e8-2f28-567d-83e6-d4e578396ea0",
+    "b610844d-773a-54fb-b15e-cdfc6c0a67ea",
+    "b4e8a129-d210-5be3-b4e2-c49732553e4d",
+    "c2228abb-5ada-55b7-8dd3-879e1b957dbe",
+    "49c876ed-1c98-5c47-b984-c806ef8bf458",
+    "a6795e17-de17-5eea-b72b-a3ebde58b0f5",
+    "91595e40-7c68-51bc-9f06-63c7b9106635",
+    "7a1bf27d-ade7-5745-8ee6-e902c64cece2",
+    "acd119e4-0f71-5cfe-854d-7bc73d9b59b5",
+    "eb00fd3c-bac6-532d-b4b8-b7b8f7748445",
+    "e19d19d7-cad6-51fc-8b94-09b294561419",
+    "7ae0d6a6-bcf1-5a3f-8071-0aad4d63d0ad",
+    "185c8959-0fff-5e91-94dc-94d779250d6c",
+    "ad53e466-2ab4-59e1-84e3-017dbca89afa",
+    "11fbc085-24b3-5a7e-a6aa-3d87409a68a1",
+    "e4893b23-8231-5f1a-97c3-19a90c2f37b6",
+    "40761c32-c9b8-583b-bf63-1c6936ac31d3",
+    "371475db-bc16-57a7-8a15-7b817a0c46f4",
+    "e59d0282-1e7c-5f0a-aee2-a809d8ab9a16",
+    "f525e5f3-c67f-56f4-b6d3-c37b38f1155e",
+    "8e44d08b-3f1e-53eb-abf8-e5d1d63e1818",
+    "cab8b0e1-68bc-5c34-bbbd-b74395e6b55a",
+    "f155a103-6962-53d1-9e53-c45a46120c1e",
+    "f4ba499c-2330-5a53-a01d-bff6d9a555a4",
+    "c44778cd-9287-5667-9d41-da82bc1c52d2",
+    "83fd6f59-5aa8-54d6-82b9-a4a715454602",
+    "f2bab7e4-350e-579e-9937-ba512580b539",
+    "954fd869-d42b-5670-b112-323193f3a7ec",
+    "753c6f7d-2f3a-5594-b750-3a84a7b83cc1",
+    "6cdd842f-f715-5c4c-8749-4df486b88817",
+    "3bbb2047-56c5-537c-916f-ccf26b61ca77",
+    "72f9ecb3-b54c-5fa2-9466-18da5d6c2e9d",
+    "c5eac55d-2478-5b10-8ae6-9953c58513da"
+  ],
+  "textures": [
+    {
+      "name": "polished_blackstone",
+      "id": "0",
+      "width": 1,
+      "height": 1,
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mPQ0zD8DwAClgGHQTOkHAAAAABJRU5ErkJggg=="
+    },
+    {
+      "name": "blue_terracotta",
+      "id": "1",
+      "width": 1,
+      "height": 1,
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNw8E79DwADrwHwEd3FWAAAAABJRU5ErkJggg=="
+    },
+    {
+      "name": "cut_copper",
+      "id": "2",
+      "width": 1,
+      "height": 1,
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mPYnOX9HwAFpAJoGTP8BAAAAABJRU5ErkJggg=="
+    },
+    {
+      "name": "polished_deepslate",
+      "id": "3",
+      "width": 1,
+      "height": 1,
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNwcvb8DwADZwHOpMfxZAAAAABJRU5ErkJggg=="
+    },
+    {
+      "name": "smooth_stone",
+      "id": "4",
+      "width": 1,
+      "height": 1,
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mOYPXfBfwAGhwLYnRv6IAAAAABJRU5ErkJggg=="
+    },
+    {
+      "name": "sea_lantern",
+      "id": "5",
+      "width": 1,
+      "height": 1,
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mO49OnufwAI3AOhdSnt7gAAAABJRU5ErkJggg=="
+    },
+    {
+      "name": "light_blue_stained_glass",
+      "id": "6",
+      "width": 1,
+      "height": 1,
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mMo3XzqPwAGhQLybmyWFgAAAABJRU5ErkJggg=="
+    },
+    {
+      "name": "ochre_froglight",
+      "id": "7",
+      "width": 1,
+      "height": 1,
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN4earzPwAIGAM8LNfnXgAAAABJRU5ErkJggg=="
+    }
+  ]
+}

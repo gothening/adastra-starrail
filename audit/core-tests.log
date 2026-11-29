@@ -1,0 +1,12 @@
+PASS reserve-air conflict prevents every write
+PASS permission veto on first cell prevents writes
+PASS journal failure prevents mutation
+PASS changed state before journal rejected
+PASS successful commit follows full-volume preflight
+PASS exception after first write rolls back failing cell
+PASS exception after second write rolls back reverse order
+PASS commit failure rolls back world
+PASS rollback failure retains durable recovery journal
+PASS rotation four turns is identity for full non-square volume
+PASS rotated reserved extents include negative corners
+CORE REGRESSION: 11 passed

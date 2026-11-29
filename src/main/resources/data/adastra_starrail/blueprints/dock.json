@@ -1,0 +1,257 @@
+{
+  "version": 5,
+  "size": [
+    36,
+    7,
+    7
+  ],
+  "fills": [
+    {
+      "from": [
+        2,
+        1,
+        2
+      ],
+      "to": [
+        3,
+        1,
+        4
+      ],
+      "block": "ad_astra:iron_plating"
+    }
+  ],
+  "sweep": [
+    {
+      "from": [
+        2,
+        0,
+        0
+      ],
+      "to": [
+        12,
+        6,
+        6
+      ]
+    },
+    {
+      "from": [
+        0,
+        0,
+        1
+      ],
+      "to": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "from": [
+        0,
+        0,
+        5
+      ],
+      "to": [
+        0,
+        0,
+        5
+      ]
+    }
+  ],
+  "preserve": [
+    {
+      "pos": [
+        1,
+        0,
+        0
+      ],
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "pos": [
+        1,
+        0,
+        1
+      ],
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "pos": [
+        1,
+        0,
+        2
+      ],
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "pos": [
+        1,
+        0,
+        3
+      ],
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "pos": [
+        1,
+        0,
+        4
+      ],
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "pos": [
+        1,
+        0,
+        5
+      ],
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "pos": [
+        1,
+        0,
+        6
+      ],
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "pos": [
+        1,
+        1,
+        0
+      ],
+      "block": "ad_astra:iron_plating"
+    },
+    {
+      "pos": [
+        1,
+        1,
+        1
+      ],
+      "block": "ad_astra:iron_plating"
+    },
+    {
+      "pos": [
+        1,
+        1,
+        2
+      ],
+      "block": "ad_astra:iron_plating"
+    },
+    {
+      "pos": [
+        1,
+        1,
+        3
+      ],
+      "block": "ad_astra:iron_plating"
+    },
+    {
+      "pos": [
+        1,
+        1,
+        4
+      ],
+      "block": "ad_astra:iron_plating"
+    },
+    {
+      "pos": [
+        1,
+        1,
+        5
+      ],
+      "block": "ad_astra:iron_plating"
+    },
+    {
+      "pos": [
+        1,
+        1,
+        6
+      ],
+      "block": "ad_astra:iron_plating"
+    },
+    {
+      "pos": [
+        0,
+        0,
+        2
+      ],
+      "block": "ad_astra:iron_pillar",
+      "properties": {
+        "axis": "x"
+      }
+    },
+    {
+      "pos": [
+        0,
+        0,
+        4
+      ],
+      "block": "ad_astra:iron_pillar",
+      "properties": {
+        "axis": "x"
+      }
+    },
+    {
+      "pos": [
+        0,
+        1,
+        3
+      ],
+      "block": "ad_astra:iron_plating"
+    }
+  ],
+  "support": "audited native 31x32x31 template: immutable edge support cells must match exactly; no writes to them",
+  "door": [
+    4,
+    2,
+    3
+  ],
+  "safe_point": [
+    2.5,
+    2,
+    3.5
+  ],
+  "waystone_reservation": [
+    4,
+    2,
+    2
+  ],
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "rotation": "quarter turns about origin on Y; positive X rotates to positive Z",
+  "reservation": "every cell inside size, including air; declared preserve cells read-only",
+  "collision": "only the 2x3 boarding pad keeps block collision; the train body collides through the adastra_starrail:train_collider proxies, one per 16-block section",
+  "train": {
+    "model": "adastra_starrail:train/model.bin",
+    "anchor_local": [
+      2.8443,
+      2.0,
+      3.5
+    ],
+    "scale": 0.095238,
+    "bbox_local": [
+      3.32,
+      0.504,
+      1.974,
+      7.595,
+      6.213,
+      50.942
+    ],
+    "door_local": [
+      4.0,
+      2.0,
+      3.043,
+      4.229,
+      4.0,
+      3.957
+    ],
+    "collision": "adastra_starrail:train_collider, one 16-long box per chunk section, no per-part boxes",
+    "interaction": "minecraft:interaction proxy, 0.914 wide x 2.0 tall, tagged adastra_starrail_train_door"
+  },
+  "asset_status": "v5 removed the built platform: only a 2x3 boarding pad remains, the square-built carriages are gone, and the native-space-station edge now meets the train door face at dock-local x 4.0"
+}

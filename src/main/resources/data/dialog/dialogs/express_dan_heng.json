@@ -1,0 +1,121 @@
+{
+  "id": "express_dan_heng",
+  "title": "丹恒",
+  "description": "可重复原创中文闲谈；无命令、任务、奖励或剧情状态",
+  "start": "start",
+  "entries": [
+    {
+      "id": "start",
+      "speaker": {
+        "text": "丹恒"
+      },
+      "text": {
+        "text": "资料室很安静。有什么想了解的？"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "如何整理探险记录？"
+          },
+          "target": "topic_0"
+        },
+        {
+          "text": {
+            "text": "有什么观察星空的方法？"
+          },
+          "target": "topic_1"
+        },
+        {
+          "text": {
+            "text": "可以在这里休息吗？"
+          },
+          "target": "topic_2"
+        },
+        {
+          "text": {
+            "text": "先聊到这里。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "topic_0",
+      "speaker": {
+        "text": "丹恒"
+      },
+      "text": {
+        "text": "坐标、维度、返程路线。把这三项放在最前面，感想可以慢慢补。"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "再聊一个话题。"
+          },
+          "target": "start"
+        },
+        {
+          "text": {
+            "text": "下次再聊。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "topic_1",
+      "speaker": {
+        "text": "丹恒"
+      },
+      "text": {
+        "text": "先记下固定的参照，再比较变化。不要把玻璃上的反光也算成新发现。"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "再聊一个话题。"
+          },
+          "target": "start"
+        },
+        {
+          "text": {
+            "text": "下次再聊。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "topic_2",
+      "speaker": {
+        "text": "丹恒"
+      },
+      "text": {
+        "text": "可以。把装备放稳，别挡住通道。安静并不意味着你必须离开。"
+      },
+      "options": [
+        {
+          "text": {
+            "text": "再聊一个话题。"
+          },
+          "target": "start"
+        },
+        {
+          "text": {
+            "text": "下次再聊。"
+          },
+          "target": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "goodbye",
+      "speaker": {
+        "text": "丹恒"
+      },
+      "text": {
+        "text": "愿你的下一段旅程平安顺利。"
+      }
+    }
+  ]
+}

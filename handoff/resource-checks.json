@@ -1,0 +1,143 @@
+[
+  {
+    "name": "adastra-1.21.1-1.16.26-neoforge.jar",
+    "paths": [
+      "libs/adastra-1.21.1-1.16.26-neoforge.jar",
+      "adastra-1.21.1-1.16.26-neoforge.jar"
+    ],
+    "algorithm": "SHA256",
+    "hash": "b8d1441e284db2e1e8ce5ffe739452633c90725312e476db8d8a0a4b64126856",
+    "size": 7301791
+  },
+  {
+    "name": "common-storage-lib-neoforge-1.21.1-0.0.10.jar",
+    "paths": [
+      "libs/common-storage-lib-neoforge-1.21.1-0.0.10.jar",
+      "common-storage-lib-neoforge-1.21.1-0.0.10.jar"
+    ],
+    "algorithm": "SHA256",
+    "hash": "921bd8d255a65b5e21a5c74aa661d1ea4ed034febcfbb5939da054ce08f9d109",
+    "size": 309860
+  },
+  {
+    "name": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+    "paths": [
+      "libs/resourcefulconfig-neoforge-1.21-3.0.11.jar",
+      "resourcefulconfig-neoforge-1.21-3.0.11.jar"
+    ],
+    "algorithm": "SHA256",
+    "hash": "25b4f3502d25c535004acd4a9420272fff01d2f1e2df352239fec93fdab005d4",
+    "size": 341009
+  },
+  {
+    "name": "resourcefullib-neoforge-1.21-3.0.12.jar",
+    "paths": [
+      "libs/resourcefullib-neoforge-1.21-3.0.12.jar",
+      "resourcefullib-neoforge-1.21-3.0.12.jar"
+    ],
+    "algorithm": "SHA256",
+    "hash": "5e36f2c69de008dc5795f730c84ab767688f15c810944b585485349a0c911261",
+    "size": 484332
+  },
+  {
+    "name": "VNDialog-1.0.6-1.21.1.jar",
+    "paths": [
+      "libs/VNDialog-1.0.6-1.21.1.jar",
+      "VNDialog-1.0.6-1.21.1.jar"
+    ],
+    "algorithm": "SHA256",
+    "hash": "743bd04532c77a33877c54c22a3f564444ccd1e05b07df62951a83ff810386cb",
+    "size": 1209440
+  },
+  {
+    "name": "balm-neoforge-1.21.1-21.0.63.jar",
+    "paths": [
+      "libs/optional/balm-neoforge-1.21.1-21.0.63.jar",
+      "balm-neoforge-1.21.1-21.0.63.jar"
+    ],
+    "algorithm": "SHA256",
+    "hash": "b2fb37cbd47cdbd80300c2328e42c1440cfaa9ccc8635d2867b9373792f621f5",
+    "size": 782380
+  },
+  {
+    "name": "waystones-neoforge-1.21.1-21.1.37.jar",
+    "paths": [
+      "libs/optional/waystones-neoforge-1.21.1-21.1.37.jar",
+      "waystones-neoforge-1.21.1-21.1.37.jar"
+    ],
+    "algorithm": "SHA256",
+    "hash": "f7864120e9474519140beb6f136314d0a3d9a5e8ab45b5951359e22049d0a14b",
+    "size": 1201931
+  },
+  {
+    "name": "neoforge-installer.jar",
+    "paths": [
+      ".toolchain/neoforge-installer.jar",
+      "neoforge-installer.jar"
+    ],
+    "algorithm": "SHA256",
+    "hash": "d28391536577dac1613a617216fec6f5c6b7fa6d439e27ca55e833b027f5a5cf",
+    "size": 6966001
+  },
+  {
+    "name": "gradle-wrapper.jar",
+    "paths": [
+      "gradle/wrapper/gradle-wrapper.jar",
+      "gradle-wrapper.jar"
+    ],
+    "algorithm": "SHA256",
+    "hash": "423cb469ccc0ecc31f0e4e1c309976198ccb734cdcbb7029d4bda0f18f57e8d9",
+    "size": 45633
+  },
+  {
+    "name": "asset-index-17.json",
+    "paths": [
+      ".toolchain/asset-index-17.json",
+      "asset-index-17.json",
+      "handoff/metadata/asset-index-17.json"
+    ],
+    "algorithm": "SHA256",
+    "hash": "d197dd36d3d8bd75292b47e3d0478a5187e2f89ad1f033ed65b168a183c22ee9",
+    "size": 449557
+  },
+  {
+    "name": "Minecraft client",
+    "paths": [
+      "audit/build-mirror/client.jar",
+      "client.jar"
+    ],
+    "algorithm": "SHA1",
+    "hash": "30c73b1c5da787909b2f73340419fdf13b9def88",
+    "size": 26836906
+  },
+  {
+    "name": "Minecraft client_mappings",
+    "paths": [
+      "audit/build-mirror/client_mappings.txt",
+      "client_mappings.txt"
+    ],
+    "algorithm": "SHA1",
+    "hash": "2244b6f072256667bcd9a73df124d6c58de77992",
+    "size": 9598610
+  },
+  {
+    "name": "Minecraft server",
+    "paths": [
+      "audit/build-mirror/server.jar",
+      "server.jar"
+    ],
+    "algorithm": "SHA1",
+    "hash": "59353fb40c36d304f2035d51e7d6e6baa98dc05c",
+    "size": 51627615
+  },
+  {
+    "name": "Minecraft server_mappings",
+    "paths": [
+      "audit/build-mirror/server_mappings.txt",
+      "server_mappings.txt"
+    ],
+    "algorithm": "SHA1",
+    "hash": "03f8985492bda0afc0898465341eb0acef35f570",
+    "size": 7456063
+  }
+]
